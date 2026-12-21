@@ -26,7 +26,8 @@ FIELDS = ["slug", "status", "pillar", "format", "score", "title", "source", "sli
           "gift", "keyword", "ai_generated", "media_id", "instagram_url", "posted_at",
           "followers_at_post", "reach_24h", "likes_24h", "comments_24h", "saved_24h", "shares_24h",
           "followers_24h", "reach_7d", "likes_7d", "comments_7d", "saved_7d", "shares_7d",
-          "followers_7d", "dm_sent", "updated_at", "notes_utilisateur"]
+          "followers_7d", "views_24h", "follows_24h", "profile_visits_24h",
+          "views_7d", "follows_7d", "profile_visits_7d", "dm_sent", "updated_at", "notes_utilisateur"]
 QUEUE_FIELDS = ["added_at", "title", "score", "source", "decision"]
 
 
