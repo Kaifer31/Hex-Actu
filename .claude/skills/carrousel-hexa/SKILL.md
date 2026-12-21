@@ -67,6 +67,7 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 - Ouvrir la source primaire (communiqué, article de blog, document, dépôt). Un tweet est une piste, jamais une source.
 - Écrire `facts.md` : une ligne par affirmation utilisée dans les slides ou la légende, avec le lien et la formulation exacte copiée.
 - Tout ce qui est entre guillemets est mot pour mot dans `facts.md`.
+- Relire chaque phrase négative ou absolue (« aucun », « jamais », « sans », « seul ») contre toutes les lignes de `facts.md` (erreur du 21/12/2026 sur le post Mistral).
 - Recouper les chiffres sur une deuxième source quand c'est possible. Si deux sources divergent, le dire ou ne pas utiliser le chiffre.
 
 ## Étape 5 — Preuves et humour
@@ -166,6 +167,9 @@ dans notre ton d'actu professionnel :
 - **Relier au lecteur** : au moins une slide sur deux dit ce que ça change pour lui (son travail, ses données, ses outils).
 - **Faire parler les autres** : introduire la réaction ou le chiffre par qui le dit. Structures à réécrire à notre façon :
   « Ce qui inquiète : si …, alors … », « [Qui il est] prévient : … », « Un point fait consensus : … ».
+- **Partir de l'image** (à l'essai, 21/12) : la phrase parle de ce qu'on voit et ajoute ce que l'image ne dit pas. « 0,2 point : c'est tout ce qui sépare… » plutôt que « Sur l'indice X, A fait 40,4 contre 40,6 ».
+- **Finir sur le contraste** (à l'essai, 21/12) : deux temps, la seconde partie renverse ou mesure la première. « Une seule carte suffit. Mais une carte de data center, pas celle de votre PC. »
+- **Laisser une porte ouverte** (à l'essai, 21/12) : la couverture ou la slide annonce un « mais » que la suivante explique. « Mistral talonne DeepSeek. Mais pas tout seul. »
 - **Mise en avant** : `<b>` s'affiche en bleu, donc **un seul groupe de mots par slide** (2 à 5 mots), celui qu'on lirait seul en survolant.
 - **Typographie** : espace insécable avant « ? », « ! », « : » dans les titres (`&nbsp;`), sinon le signe part seul à la ligne.
 - **Légende** : la phrase choc en première ligne, puis 3 à 5 points « > fait », puis ce que ça change.

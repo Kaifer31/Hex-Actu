@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Entraînement</title>
+<link rel="stylesheet" href="../../../templates/brand.css">
+<style>
+/* Essai de mise en page : image d'abord, phrase en dessous */
+.stage { position:absolute; top:150px; left:0; right:0; height:660px; display:flex; align-items:center; justify-content:center; }
+.stage img { width:100%; height:100%; object-fit:cover; }
+.stage.fit { padding:0 60px; }
+.stage.fit img { width:auto; height:100%; max-width:100%; object-fit:contain; border-radius:18px; }
+.stage.cover-top { top:0; height:830px; }
+.stage.cover-top img { object-position:50% 18%; }
+.stage.cover-top::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(11,13,16,.5) 0,rgba(11,13,16,0) 18%,rgba(11,13,16,0) 62%,#0B0D10 100%); }
+.stage .quote { font-size:50px; }
+.lab .content { justify-content:space-between; }
+.tell { font-size:56px; line-height:1.2; font-weight:500; letter-spacing:-.5px; min-height:335px; }
+.tell strong { font-weight:800; }
+.tell b { font-weight:800; color:var(--accent); }
+</style></head><body>
+<section class="slide cover">
+  <img class="bleed" src="../../../posts/2026-12-21-mistral-5/assets/mensch-scene.jpg" alt=""><div class="fade"></div>
+  <div class="cover-id"><img class="logo" src="../../../templates/logo.png" alt="">hex_actu</div>
+  <div class="credit">Photo : Wikimedia Commons, CC0</div>
+  <div class="content bleed-text"><h1 class="big">Mistral talonne DeepSeek. Mais <em>pas tout seul</em>.</h1></div>
+</section>
+<section class="slide lab">
+  <div class="stage fit"><img src="../../../posts/2026-12-21-mistral-5/assets/chart.jpg" alt=""></div>
+  <div class="content">
+    <div class="handle"><img class="logo" src="../../../templates/logo.png" alt="">hex_actu</div>
+    <p class="tell"><b>0,2 point</b> : c'est tout ce qui sépare Mistral 5 Flash du chinois DeepSeek V4.1 Flash. <strong>Hors de Chine, aucun modèle open-weight ne fait mieux.</strong></p>
+  </div>
+  <div class="src">Graphique : Mistral, indice Artificial Analysis</div><div class="num">2/7</div>
+</section>
+<section class="slide lab">
+  <div class="stage fit"><img src="../../../posts/2026-12-21-mistral-5/assets/tweet-magnet.jpg" alt=""></div>
+  <div class="content">
+    <div class="handle"><img class="logo" src="../../../templates/logo.png" alt="">hex_actu</div>
+    <p class="tell">Pour le sortir, Mistral a d'abord posté <b>deux liens torrent</b> sur X. Sans un mot d'explication. <strong>1,4 million de vues.</strong></p>
+  </div>
+  <div class="src">Capture : post X de @MistralAI, 17 décembre</div><div class="num">3/7</div>
+</section>
+<section class="slide lab">
+  <div class="stage fit"><blockquote class="quote">Mistral 5 – the NemoChonks – <mark>were created with NVIDIA</mark> on the DSX AI Factory Platform.</blockquote></div>
+  <div class="content">
+    <div class="handle"><img class="logo" src="../../../templates/logo.png" alt="">hex_actu</div>
+    <p class="tell">L'explication arrive ensuite, et elle change l'histoire : Mistral 5 a été <b>créé avec Nvidia</b>, le géant américain des puces.</p>
+  </div>
+  <div class="src">Source : annonce de Mistral, 17 décembre</div><div class="num">4/7</div>
+</section>
+<section class="slide lab">
+  <div class="stage cover-top"><img src="../../../posts/2026-12-21-mistral-5/assets/jensen.jpg" alt=""></div>
+  <div class="content">
+    <div class="handle"><img class="logo" src="../../../templates/logo.png" alt="">hex_actu</div>
+    <p class="tell">Le <strong>pre-training</strong> s'est fait <b>à deux</b>, avec les équipes de Nvidia. Mistral a ensuite pris la main pour le <strong>post-training</strong>.</p>
+  </div>
+  <div class="src">Photo : Anders Eidesvik, CC BY-SA 4.0</div><div class="num">5/7</div>
+</section>
+<section class="slide lab"><div class="content">
+  <div class="handle"><img class="logo" src="../../../templates/logo.png" alt="">hex_actu</div>
+  <div class="figure"><div class="value">1 GPU</div></div>
+  <p class="tell">Une seule carte suffit pour faire tourner la version Nano <b>sur vos serveurs</b>. Mais une carte de data center, <strong>pas celle de votre PC.</strong></p></div>
+  <div class="src">Source : Mistral (« a single NVIDIA Hopper GPU »)</div><div class="num">6/7</div></section>
+<section class="slide finale"><div class="content center">
+  <h2 class="big">Créé avec Nvidia, signé Mistral&nbsp;: un modèle <em>français</em>&nbsp;?</h2>
+  <p class="cta">Donnez votre avis en commentaire.<br><b>Suivez @hex_actu.</b> L'actu IA, sans le bruit.</p></div>
+  <div class="num">7/7</div></section>
+</body></html>

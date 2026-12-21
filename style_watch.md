@@ -4,6 +4,19 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement du 21/12/2026, 22 h 22 (12 comptes, 7 planches étudiées, 1 tour : phrases et mise en page)
+
+Mécanismes vus sur plusieurs comptes :
+- **Contraste mesuré** : evolving.ai et airesearches (« en 6 secondes » contre « 12 ans »), uncover.ai (l'enfant riche, l'enfant pauvre), 7,5 à 19,6 × la médiane. https://www.instagram.com/p/DhDnJtDgOaR/ https://www.instagram.com/p/DhLcEACiOid/ https://www.instagram.com/p/DhIwrkoGIsE/
+- **Une image, une phrase qui la commente**, texte et image collés : evolving.ai, airesearches, chatgptricks (10,8 ×). https://www.instagram.com/p/DhGWO6CHbzR/
+- **Relance en fin de slide** : futurism finit sur une question ou un « mais » que la slide suivante règle (3,9 et 4,1 ×), evolving.ai aussi. https://www.instagram.com/p/DgLmkFpl36j/
+
+Pistes non confirmées : post de 2 slides avec une seule citation forte (artificialintelligenceee, 4,7 ×, un seul exemple) ; image en haut et texte en dessous (evolving.ai seulement, les autres font l'inverse).
+Prudence : 4 des 7 planches parlent d'Astra, le sujet pèse aussi dans ces scores.
+En français, Numerama a traité le mariage des agents d'OpenAI le 21/12 : accroche en deux phrases qui se retournent. https://www.instagram.com/p/DhOIHwOiSgo/
+Ce qu'on ne reprend pas : affirmations de vidéos virales sans vérification, « terrifiant », photos d'acteurs sans rapport, fausse pression pour s'abonner.
+Exercice : `examples/entrainement/2026-12-21-mistral-5/` (avant-apres.jpg).
+
 ## Veille du 21/12/2026, 22 h 17 (5 comptes, 125 posts dont 71 carrousels ; angle : les posts du jour)
 
 Ce qui marche :

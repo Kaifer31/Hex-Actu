@@ -13,6 +13,8 @@ Usage :
   python scripts/ig_watch.py run --minutes 10                 comptes de data/watch_accounts.txt
   python scripts/ig_watch.py run --minutes 10 --accounts a,b  comptes donnés
   python scripts/ig_watch.py run --minutes 10 --hashtags ia,intelligenceartificielle
+  python scripts/ig_watch.py run --minutes 3 --ai-only --max-per-account 2 --top 10   (entraînement)
+  python scripts/ig_watch.py seen <lien> <lien>               ne plus les proposer
 Sortie : data/watch/AAAA-MM-JJ-HHhMM/rapport.md, posts.json, et une planche par carrousel retenu.
 """
 import argparse
@@ -20,6 +22,7 @@ import json
 import statistics
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from io import BytesIO
 from pathlib import Path
@@ -30,7 +33,8 @@ from common import DATA, env, ig_request
 ACCOUNTS_FILE = DATA / "watch_accounts.txt"
 OUT_ROOT = DATA / "watch"
 MEDIA_FIELDS = ("id,media_type,caption,like_count,comments_count,timestamp,permalink,"
-                "children{media_type,media_url}")
+                "children{media_type,media_url,thumbnail_url}")
+SEEN = DATA / "style_seen.txt"  # liens des carrousels déjà étudiés (un par ligne), versionné
 
 
 def load_accounts(arg):
@@ -86,12 +90,13 @@ def score(posts):
 def download_slides(post, folder, blocked):
     """Télécharge les slides d'un carrousel et en fait une planche. Renvoie le chemin de la planche ou None."""
     import requests
-    from PIL import Image
+    from PIL import Image, ImageDraw
 
     imgs = []
     for k, child in enumerate(post.get("children", {}).get("data", []), 1):
-        url = child.get("media_url")
-        if not url or child.get("media_type") != "IMAGE":
+        video = child.get("media_type") == "VIDEO"  # slide vidéo : on garde sa miniature
+        url = child.get("thumbnail_url") if video else child.get("media_url")
+        if not url:
             continue
         try:
             r = requests.get(url, timeout=30)
@@ -101,14 +106,19 @@ def download_slides(post, folder, blocked):
             blocked.add(urlparse(url).hostname)
             continue
         img.save(folder / f"{post['id']}_{k:02d}.jpg", quality=88)
-        imgs.append(img)
+        imgs.append((k, video, img))
     if not imgs:
         return None
-    tw, th, cols = 270, 338, min(5, len(imgs))
+    tw, th, cols = 380, 475, min(4, len(imgs))
     rows = (len(imgs) + cols - 1) // cols
     sheet = Image.new("RGB", (cols * tw + (cols + 1) * 8, rows * th + (rows + 1) * 8), (30, 30, 30))
-    for k, img in enumerate(imgs):
-        sheet.paste(img.resize((tw, th)), (8 + (k % cols) * (tw + 8), 8 + (k // cols) * (th + 8)))
+    draw = ImageDraw.Draw(sheet)
+    for i, (k, video, img) in enumerate(imgs):
+        x, y = 8 + (i % cols) * (tw + 8), 8 + (i // cols) * (th + 8)
+        sheet.paste(img.resize((tw, th)), (x, y))
+        label = f"{k} video" if video else str(k)
+        draw.rectangle((x, y, x + 10 + 7 * len(label), y + 16), fill=(255, 210, 63))
+        draw.text((x + 5, y + 2), label, fill=(0, 0, 0))
     path = folder / f"planche_{post['account'].strip('#')}_{post['id']}.jpg"
     sheet.save(path, quality=85)
     return path
@@ -127,37 +137,59 @@ def cmd_run(a):
     sources += [("hashtag", t.strip().lstrip("#")) for t in (a.hashtags or "").split(",") if t.strip()]
 
     posts, errors = [], []
-    for kind, name in sources:
+
+    def fetch(src):
+        kind, name = src
         if time.time() > deadline:
-            errors.append(f"temps écoulé avant {name}")
-            break
+            return name, None, "temps écoulé"
         try:
-            got = fetch_account(name, a.per_account) if kind == "compte" else fetch_hashtag(name, a.per_account)
-            posts += got
-            print(f"{name} : {len(got)} posts")
+            return name, (fetch_account if kind == "compte" else fetch_hashtag)(name, a.per_account), None
         except RuntimeError as e:
-            errors.append(f"{name} : {str(e)[:160]}")
-            print(f"{name} : erreur (compte perso, inexistant ou limite atteinte)")
+            return name, None, str(e)[:160]
+
+    with ThreadPoolExecutor(4) as ex:
+        for name, got, err in ex.map(fetch, sources):
+            if err:
+                errors.append(f"{name} : {err}")
+                print(f"{name} : erreur (compte perso, inexistant, limite atteinte ou temps écoulé)")
+            else:
+                posts += got
+                print(f"{name} : {len(got)} posts")
 
     carousels = [p for p in score(posts) if p.get("media_type") == "CAROUSEL_ALBUM"]
+    n_all = len(carousels)
+    if a.ai_only:
+        from competitors import TOPIC  # ici pour éviter un import circulaire
+        carousels = [p for p in carousels if TOPIC.search(p.get("caption") or "")]
+    seen = set(SEEN.read_text(encoding="utf-8").split()) if SEEN.exists() else set()
+    if not a.again:
+        carousels = [p for p in carousels if p.get("permalink") not in seen]
     carousels.sort(key=lambda p: p["ratio"], reverse=True)
+    if a.max_per_account:  # varier les comptes : une leçon doit se vérifier chez plusieurs
+        kept, count = [], {}
+        for p in carousels:
+            count[p["account"]] = count.get(p["account"], 0) + 1
+            if count[p["account"]] <= a.max_per_account:
+                kept.append(p)
+        carousels = kept
+    top = carousels[: a.top]
 
     blocked = set()
-    for p in carousels[: a.top]:
-        if time.time() > deadline:
-            break
-        sheet = download_slides(p, out, blocked)
-        kids = p.get("children", {}).get("data", [])
-        only_video = kids and all(c.get("media_type") == "VIDEO" for c in kids)
-        p["planche"] = sheet.name if sheet else ("(slides vidéo)" if only_video else "")
+
+    def sheet_of(p):
+        return download_slides(p, out, blocked) if time.time() < deadline else None
+
+    with ThreadPoolExecutor(4) as ex:
+        for p, sheet in zip(top, ex.map(sheet_of, top)):
+            p["planche"] = sheet.name if sheet else ""
 
     (out / "posts.json").write_text(json.dumps(posts, ensure_ascii=False, indent=1), encoding="utf-8")
     lines = [f"# Veille Instagram du {datetime.now():%d/%m/%Y %H:%M}", "",
-             f"{len(posts)} posts lus, dont {len(carousels)} carrousels, sur {len(sources)} sources.",
+             f"{len(posts)} posts lus, dont {n_all} carrousels, sur {len(sources)} sources.",
              "Classement : engagement (likes + 3 × commentaires) rapporté à la médiane de la source.", "",
              "| # | Source | Date | Slides | Likes | Comm. | × médiane | Accroche (1re ligne de légende) | Planche | Lien |",
              "|---|---|---|---|---|---|---|---|---|---|"]
-    for i, p in enumerate(carousels[: a.top], 1):
+    for i, p in enumerate(top, 1):
         n = len(p.get("children", {}).get("data", []))
         hook = first_line(p.get("caption")).replace("|", "/")
         lines.append(f"| {i} | {p['account']} | {p['timestamp'][:10]} | {n} | {p.get('like_count', '')} | "
@@ -174,6 +206,13 @@ def cmd_run(a):
     return 0
 
 
+def cmd_seen(a):
+    old = SEEN.read_text(encoding="utf-8").split() if SEEN.exists() else []
+    SEEN.write_text("\n".join(dict.fromkeys(old + a.links)) + "\n", encoding="utf-8")
+    print(f"{len(a.links)} carrousel(s) marqué(s) comme étudié(s)")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -183,7 +222,13 @@ def main():
     s.add_argument("--hashtags", help="hashtags séparés par des virgules (30 max par 7 jours)")
     s.add_argument("--per-account", type=int, default=25, help="posts lus par compte")
     s.add_argument("--top", type=int, default=8, help="carrousels gardés et téléchargés")
+    s.add_argument("--ai-only", action="store_true", help="garder seulement les carrousels dont la légende parle d'IA")
+    s.add_argument("--max-per-account", type=int, default=0, help="carrousels gardés par compte (0 = sans limite)")
+    s.add_argument("--again", action="store_true", help="reprendre aussi les carrousels déjà étudiés")
     s.set_defaults(f=cmd_run)
+    m = sub.add_parser("seen", help="marquer des carrousels comme étudiés")
+    m.add_argument("links", nargs="+")
+    m.set_defaults(f=cmd_seen)
     a = ap.parse_args()
     return a.f(a)
 
