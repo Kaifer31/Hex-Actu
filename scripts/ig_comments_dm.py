@@ -2,8 +2,8 @@
 
 API officielle (doc Meta « Private Replies », vérifiée en déc. 2026), hôte graph.facebook.com :
   POST /<IG_ID>/messages  {"recipient": {"comment_id": "<ID>"}, "message": {"text": "..."}}
-  Avec Facebook Login, la doc demande un jeton de Page (Page access token) ; avec Unified Login,
-  un jeton d'utilisateur système. TODO : tester avec le jeton en place au premier DM réel.
+  Mode utilisé : Unified Login (jeton de l'étape « Generate access tokens » de l'appli).
+  TODO : confirmer au premier DM réel que ce jeton suffit (pas encore testé).
   - une seule réponse privée par commentateur (relance possible seulement s'il répond, sous 24 h) ;
   - à envoyer dans les 7 jours après le commentaire ;
   - le message arrive dans la boîte de réception s'il suit le compte, sinon dans les « demandes ».

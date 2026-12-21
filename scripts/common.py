@@ -1,8 +1,10 @@
 """Outils partagés : chemins, .env, appels à l'API Instagram.
 
-Connexion utilisée : « Instagram API with Facebook Login » (jeton Facebook, qui commence par EAA),
-hôte graph.facebook.com. Dans ce mode, /me désigne l'utilisateur Facebook et non le compte Instagram :
-le compte se lit à /<IG_USER_ID>, et IG_USER_ID s'obtient avec `ig_publish.py --find-account`.
+Connexion utilisée : « Instagram API with Unified Login » (jeton qui commence par EAA, généré dans
+le tableau de bord de l'appli, étape « Generate access tokens »), hôte graph.facebook.com. Aucune Page
+Facebook n'est nécessaire. /me ne désigne pas le compte Instagram : le compte se lit à /<IG_USER_ID>,
+le numéro affiché sous le compte dans ce même tableau de bord. (Avec Facebook Login et une Page,
+`ig_publish.py --find-account` le retrouve.)
 Pour revenir à « Instagram Login » (jeton IGAA), mettre IG_API_HOST=graph.instagram.com dans .env.
 
 Les clés ne sont jamais affichées ni journalisées.

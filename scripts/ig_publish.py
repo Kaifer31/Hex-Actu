@@ -1,4 +1,4 @@
-"""Publication d'un carrousel via l'API officielle d'Instagram (Instagram API with Facebook Login, graph.facebook.com).
+"""Publication d'un carrousel via l'API officielle d'Instagram (Instagram API with Unified Login, graph.facebook.com).
 
 Étapes (doc Meta « Content Publishing », vérifiée en déc. 2026) :
   1. POST /<IG_ID>/media  image_url=<URL publique JPEG>, is_carousel_item=true   (une fois par slide, max 10)
@@ -12,7 +12,7 @@ PUBLIC_MEDIA_BASE_URL + /<slug>/<NN>.jpg. Voir README (GitHub Pages, Cloudflare 
 Le script copie les JPEG dans PUBLIC_MEDIA_DIR si défini (dossier synchronisé avec l'hébergement).
 
 Usage :
-  python scripts/ig_publish.py --find-account          trouve IG_USER_ID (compte Instagram relié à ta Page Facebook)
+  python scripts/ig_publish.py --find-account          trouve IG_USER_ID via une Page Facebook (Facebook Login seulement)
   python scripts/ig_publish.py --check                 vérifie la configuration (sans rien publier)
   python scripts/ig_publish.py posts/<slug> --dry-run   liste les problèmes, ne publie rien
   python scripts/ig_publish.py posts/<slug>            publie (uniquement après « valider »)
