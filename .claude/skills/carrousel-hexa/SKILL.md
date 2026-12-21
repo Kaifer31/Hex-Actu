@@ -64,7 +64,8 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 
 ## Étape 5 — Preuves et humour
 
-- Récupérer les vraies réactions et vidéos (`scripts/x_reactions.py`), les captures de la source avec la phrase clé surlignée.
+- Récupérer les vraies réactions et vidéos (`scripts/x_reactions.py`).
+- Capture de la source avec la phrase clé surlignée : `python scripts/capture.py <url> "<phrase exacte>" --out posts/<slug>/assets/capture-source.jpg` (largeur téléphone, haute définition ; `--dark` pour le mode sombre). Si la phrase n'est pas trouvée mot pour mot, rien n'est écrit : revoir la citation. Le site doit être autorisé dans le réseau de l'environnement.
 - La plupart des slides sont des preuves. Chaque preuve est accompagnée de notre phrase : contexte, explication, angle français (règle anti-agrégateur).
 
 ## Étape 6 — Construction HTML
@@ -90,7 +91,7 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 
 ## Étape 8 — Aperçu
 
-- Faire une planche contact (`python scripts/render.py posts/<slug> --contact`) et, si ffmpeg est là, un aperçu vidéo qui fait défiler les slides.
+- Faire une planche contact (`python scripts/render.py posts/<slug> --contact`) et l'aperçu vidéo qui fait défiler les slides comme un swipe (`python scripts/preview.py posts/<slug>` → `export/preview.mp4`). Montrer les deux à la validation.
 
 ## Étape 9 — Légende
 
