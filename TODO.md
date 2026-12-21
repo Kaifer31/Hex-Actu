@@ -2,15 +2,36 @@
 
 Ordre décidé avec l'utilisateur le 21/12/2026.
 
-1. ~~**Valider la version réécrite du carrousel Mistral**~~ fait le 21/12/2026 : ce sera le premier post (`posts/2026-12-21-mistral-5/`). Validée la version réécrite du carrousel Mistral (`examples/posts/2026-12-21-mistral-5-v4-ecriture/`), écrite avec les nouvelles règles d'écriture.
-2. **Publier le premier vrai post** : sujet via `make:` ou liste de propositions, validation de l'utilisateur, puis publication.
-   Au premier commentaire, tester l'envoi des DM automatiques (`scripts/ig_comments_dm.py run`), jamais testé avec le jeton Unified Login.
-3. **Après le premier post : formaliser tout le pipeline** pour qu'il soit complet et corresponde à la vidéo de référence
-   de l'utilisateur. Ne pas commencer avant le premier post, sauf si l'utilisateur le demande.
-   Vidéos de référence données le 21/12/2026 :
-   - https://drive.google.com/file/d/1XJG9NZp2ptzEZVM7r_fXnazuQfuvCwpg/view
-   - https://www.youtube.com/watch?v=9gZXj1dqp40
-   Étape suivante : les regarder et résumer ici le pipeline qu'elles montrent.
+1. ~~Valider la version réécrite du carrousel Mistral~~ : fait le 21/12/2026.
+2. ~~Publier le premier vrai post~~ : carrousel Mistral publié le 21/12/2026 vers 22 h (Paris),
+   https://www.instagram.com/p/DhOYcTCnw8R/ . Relever ses chiffres à 24 h et 7 jours (`scripts/ig_insights.py`).
+   DM automatiques toujours à tester : sur le prochain post avec un cadeau, commenter depuis un compte perso.
+3. **Formaliser tout le pipeline** d'après la référence de l'utilisateur :
+   - guide PDF « Build an Automated Instagram Carousel Account with Claude Code and Blotato » (Nate Herk),
+     https://drive.google.com/file/d/1XJG9NZp2ptzEZVM7r_fXnazuQfuvCwpg/view (lu le 21/12/2026) ;
+   - vidéo « I Grew a Faceless Instagram With Claude (Real Results) », même auteur,
+     https://www.youtube.com/watch?v=9gZXj1dqp40 (pas lue : YouTube renvoie une page anti-robot au conteneur).
+   Le projet suit déjà ce guide (Blotato remplacé par l'API officielle, Google Sheets par des CSV).
+   **Déjà en place** : grille /25 et seuil 19, formats, send test, fiche de faits, lessons.md, skill carrousel,
+   rendu HTML 1080 × 1350 et contrôle automatique, planche contact, publication avec essai à blanc,
+   3 essais et registre anti-doublon, script commentaire → DM, script de stats, veille des concurrents
+   (× médiane), consignes de la routine et de la revue du lundi.
+   **À faire, dans cet ordre** :
+   a. Aperçu vidéo MP4 qui fait défiler les slides (ffmpeg est installé), montré à chaque validation.
+   b. Outils de preuves : réactions et vidéos d'un post X (`x_reactions.py`, clé TwitterAPI présente),
+      capture d'une page en largeur téléphone avec la phrase clé surlignée, slides vidéo (3 à 60 s, la 1re image compte).
+   c. Cadeau + commentaire → DM dans au moins 1 post sur 3 (18,3 abonnés par post avec cadeau contre 3,6 sans,
+      selon le guide). Mot-clé unique (`tracker.py keywords`). L'API officielle ne permet pas la « porte
+      d'abonnement » : le DM invite à s'abonner. Tester depuis un compte perso.
+   d. Stats automatiques à 24 h et 7 jours, et nombre d'abonnés au moment du post, à 24 h et à 7 jours.
+   e. Radar des gros sujets : pages concurrentes sur 72 h (« × médiane », 3 × ou plus = demande prouvée),
+      actu du jour, « sagas » en cours (un post par rebondissement).
+   f. Routine toutes les 4 h dans le cloud (pas sur un ordinateur qui peut dormir), plafonds 2 par passage,
+      5 par jour, 3 h d'écart, rien la nuit ; revue du lundi dans growth_log.md. Avec l'accord de l'utilisateur.
+   g. Les 5 règles qui ont sauvé le compte du guide : gros sujets d'abord, suivre la saga, moins de posts mais
+      meilleurs, un cadeau au moins 1 fois sur 3, lire les vrais chiffres avant de choisir.
+   Différence voulue avec le guide : il demande de remplacer les mots techniques par des mots simples ;
+   l'utilisateur préfère garder les termes techniques en anglais (lessons.md, 21/12/2026).
 4. **Veille Instagram** : la skill existe (`.claude/skills/veille-insta/`). En refaire régulièrement (« veille 10 min ») pour faire progresser l'écriture, les catégories et les images.
 5. **Routine toutes les 4 h** (`routine/PROMPT.md`) : pas encore programmée, à lancer seulement avec l'accord de l'utilisateur.
 6. **Jeton Meta** : vérifier sa date d'expiration et le régénérer avant.
