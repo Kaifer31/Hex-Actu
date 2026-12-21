@@ -1,0 +1,481 @@
+[
+ {
+  "texte": "Photo : Wikimedia Commons, CC0",
+  "type": "source"
+ },
+ {
+  "texte": "Mistral talonne DeepSeek.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "« Talonne » peut faire croire que Mistral est 2e mondial : le graphique de la slide 2 montre le classement open-weight exact."
+  }
+ },
+ {
+  "texte": "Mais pas tout seul.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Pourrait suggérer que Mistral n'a presque rien fait : la slide 5 précise que le post-training est de Mistral."
+  },
+  "contre": {
+   "recherche": "Mistral dit-il avoir entraîné le modèle sans partenaire ?",
+   "resultat": "Non : sa page et la fiche Hugging Face parlent de pre-training commun avec Nvidia."
+  }
+ },
+ {
+  "texte": "Indice Artificial Analysis v5.1, modèles open-weight",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Announcing Artificial Analysis Intelligence Index v5.1",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Classement partiel : seuls quatre modèles open-weight sont montrés."
+  }
+ },
+ {
+  "texte": "Kimi K3.1 Pro (Chine) 43",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+    "citation": "the leading open weights model developed outside China",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le pays est déduit : Kimi est devant Mistral, premier hors de Chine, donc Kimi est chinois."
+  }
+ },
+ {
+  "texte": "DeepSeek V4.1 Flash (Chine) 38",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "the latest models from DeepSeek, GLM, and Qwen",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "C'est la version 1214 en réglage max, la plus forte de DeepSeek V4.1 Flash."
+  }
+ },
+ {
+  "texte": "Mistral 5 Flash 37",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Score au réglage max, arrondi par Artificial Analysis."
+  }
+ },
+ {
+  "texte": "Amazon Ergo 35",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Score arrondi par Artificial Analysis."
+  }
+ },
+ {
+  "texte": "1 point : c'est tout ce qui sépare Mistral 5 Flash du chinois DeepSeek V4.1 Flash.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Écart sur cet indice, calculé sur des scores arrondis ; il dépasse un point sur d'autres tests."
+  },
+  "calcul": "38 - 37 = 1"
+ },
+ {
+  "texte": "Hors de Chine, aucun modèle open-weight ne fait mieux.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+    "citation": "the highest of any open weights model developed outside of China",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://forklog.com/en/mistral-ai-unveils-two-fifth-generation-models-with-nvidia-collaboration/",
+    "citation": "Flash achieved the highest score among",
+    "nature": "presse"
+   },
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Vaut pour l'indice Artificial Analysis, pas pour tous les tests : la source est citée sous la slide."
+  },
+  "contre": {
+   "recherche": "Un modèle open-weight non chinois au-dessus de 37 dans l'indice v5.1 ?",
+   "resultat": "Aucun : le suivant hors de Chine est Amazon Ergo, à 35. Muse Ember 1.1 (41) n'est pas listé parmi les open-weight."
+  }
+ },
+ {
+  "texte": "Données : Artificial Analysis, 18 décembre",
+  "type": "source"
+ },
+ {
+  "texte": "Sur X, Mistral l'a sorti avec deux liens torrent, et pas un mot de plus.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://x.com/MistralAI/status/2133584867233268201",
+    "citation": "4:27 PM · Dec 17, 2026 · 1.4M Views",
+    "nature": "image",
+    "fichier": "assets/tweet-magnet.jpg",
+    "officiel": true
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Peut laisser croire qu'il n'y a jamais eu d'annonce : la slide 4 cite justement le site de Mistral."
+  },
+  "compte": {
+   "2": "deux liens magnet visibles sur la capture, Nano et Flash"
+  },
+  "contre": {
+   "recherche": "Le post contient-il autre chose que les liens ?",
+   "resultat": "Non : la capture montre seulement les deux liens magnet."
+  }
+ },
+ {
+  "texte": "Plus de 1,4 million de vues.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://x.com/MistralAI/status/2133584867233268201",
+    "citation": "4:27 PM · Dec 17, 2026 · 1.4M Views",
+    "nature": "image",
+    "fichier": "assets/tweet-magnet.jpg",
+    "officiel": true
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Nombre relevé au moment de la capture, donc un minimum."
+  }
+ },
+ {
+  "texte": "Capture : post X de @MistralAI, 17 décembre",
+  "type": "source"
+ },
+ {
+  "texte": "Mistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform [...]",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "Mistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Citation coupée après « Platform », signalée par des crochets."
+  }
+ },
+ {
+  "texte": "Sur son site, une phrase change l'histoire : Mistral 5 a été créé avec Nvidia, le géant américain des puces.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "were created with NVIDIA on the DSX AI Factory Platform",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "citation": "jointly pretrained with NVIDIA through the Nemotron Coalition",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "Mistral 5. Nano and Flash",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "« Créé avec » ne veut pas dire créé par Nvidia : la slide 5 donne la répartition."
+  }
+ },
+ {
+  "texte": "Source : annonce de Mistral, 17 décembre",
+  "type": "source"
+ },
+ {
+  "texte": "Le pre-training s'est fait à deux, avec les équipes de Nvidia.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "« À deux » désigne les équipes Mistral et Nemotron (Nvidia) ; la Nemotron Coalition compte d'autres membres."
+  },
+  "compte": {
+   "2": "l'équipe de Mistral et l'équipe Nemotron de Nvidia"
+  }
+ },
+ {
+  "texte": "Mistral a ensuite pris la main pour le post-training.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "N'affirme pas que Nvidia n'a donné aucune aide au post-training."
+  }
+ },
+ {
+  "texte": "Photo : Anders Eidesvik, CC BY-SA 4.0",
+  "type": "source"
+ },
+ {
+  "texte": "1 GPU",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "available for you to run on a single NVIDIA Hopper GPU",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Concerne Nano, pas Flash : la phrase dessous le dit."
+  }
+ },
+ {
+  "texte": "Un seul GPU Nvidia suffit pour faire tourner la version Nano.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "available for you to run on a single NVIDIA Hopper GPU",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "« Suffit » vaut pour un GPU Hopper, pas pour n'importe quel GPU : la phrase suivante le précise."
+  },
+  "contre": {
+   "recherche": "Mistral parle-t-il de plusieurs GPU pour Nano ?",
+   "resultat": "Sa page dit « a single NVIDIA Hopper GPU »."
+  }
+ },
+ {
+  "texte": "Mais un GPU de data center, pas celui de votre PC.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.nvidia.com/en-us/data-center/technologies/hopper-architecture/",
+    "citation": "Hopper Architecture Supercharging AI and HPC workloads for every data center",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Certaines stations de travail coûteuses peuvent en recevoir : « votre PC » vise un ordinateur courant."
+  }
+ },
+ {
+  "texte": "Sources : Mistral, Nvidia",
+  "type": "source"
+ },
+ {
+  "texte": "Créé avec Nvidia, signé Mistral : un modèle français ?",
+  "type": "question"
+ },
+ {
+  "texte": "Donnez votre avis en commentaire.",
+  "type": "appel"
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel"
+ },
+ {
+  "texte": "L'actu IA, sans le bruit.",
+  "type": "appel"
+ },
+ {
+  "texte": "37 contre 38 pour DeepSeek V4.1 Flash sur l'indice d'Artificial Analysis (v5.1).",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Announcing Artificial Analysis Intelligence Index v5.1",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Scores au réglage max, arrondis."
+  }
+ },
+ {
+  "texte": "Pre-training avec Nvidia, post-training par Mistral.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "La Nemotron Coalition compte d'autres membres que Nvidia."
+  }
+ },
+ {
+  "texte": "Gratuit, sauf pour les hébergeurs de modèles et les groupes à plus d'un milliard de dollars de chiffre d'affaires, qui doivent signer un accord.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "citation": "Operating a Model-as-a-Service business or use by organizations with annual revenue above $1B",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "citation": "requires a separate agreement with Mistral",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "« Gratuit » vise les poids du modèle, pas l'API, qui est payante."
+  }
+ },
+ {
+  "texte": "Encore en preview.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "These are preview releases",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Vrai à la date du contrôle, peut changer."
+  }
+ },
+ {
+  "texte": "Un modèle créé avec un groupe américain : est-il encore français, selon vous ?",
+  "type": "question"
+ },
+ {
+  "texte": "Mise à jour : ce post remplace une version précédente, qui affirmait à tort que Mistral n'avait pas publié d'article de blog.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "citation": "December 17, 2026 By Mistral",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Correction de notre propre erreur : l'annonce est datée du jour du lancement."
+  }
+ },
+ {
+  "texte": "Les scores ont aussi été actualisés.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "citation": "Kimi K3.1 Pro scores 43 (19 points behind the leader, vs. 18 in v5.0.2), followed by DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'ancienne version donnait les scores de l'indice v5.0.2."
+  }
+ },
+ {
+  "texte": "Sources : Mistral, Artificial Analysis, Hugging Face, Nvidia.",
+  "type": "source"
+ },
+ {
+  "texte": "Photos : Wikimedia Commons (CC0), Anders Eidesvik (CC BY-SA 4.0).",
+  "type": "source"
+ }
+]
