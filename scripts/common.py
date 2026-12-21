@@ -19,6 +19,11 @@ try:
 except ImportError:  # dotenv absent : on lit seulement l'environnement
     load_dotenv = None
 
+# Heure de Paris partout (cadence, nuit, journaux) : dans le cloud, la machine est en UTC.
+os.environ["TZ"] = "Europe/Paris"
+if hasattr(time, "tzset"):
+    time.tzset()
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 POSTS = ROOT / "posts"

@@ -71,7 +71,7 @@ def cmd_run(a):
     keep = []
     sent = 0
     for act in active:
-        registered = datetime.fromisoformat(act["registered_at"]).replace(tzinfo=timezone.utc)
+        registered = datetime.fromisoformat(act["registered_at"]).astimezone()
         if now - registered > timedelta(days=WINDOW_DAYS + 1):
             continue  # au-delà de la fenêtre de 7 jours, on désactive
         keep.append(act)

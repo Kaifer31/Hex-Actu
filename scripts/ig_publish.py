@@ -32,7 +32,7 @@ LEDGER = DATA / "ledger.csv"
 LEDGER_FIELDS = ["slug", "step", "container_id", "media_id", "at"]
 MAX_PER_DAY = 5
 MIN_GAP_H = 3
-QUIET_START, QUIET_END = 23, 7  # heure locale de la machine (mettre la machine à l'heure de Paris)
+QUIET_START, QUIET_END = 23, 7  # heure de Paris, fixée dans common.py
 
 
 def problems(post: Path, require_validated=True):
