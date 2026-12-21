@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Carrousel @hexa.actu</title>
+<title>Carrousel @hex_actu</title>
 <link rel="stylesheet" href="brand.css">
 </head>
 <body>
@@ -12,16 +12,15 @@
      Un seul mot ou groupe de mots en bleu par slide : <em> dans les titres Anton, <b> dans les phrases.
      Pas de bleu sur une slide qui porte le badge URGENT. -->
 
-<!-- COUVERTURE : vraie photo plein cadre, titre Anton (10 à 14 mots, le chiffre ou le mot choc en premier) -->
+<!-- COUVERTURE : épurée. Une vraie photo nette (au moins 1080 × 1350 px), un titre court, le logo. Rien d'autre.
+     Titre : 10 mots maximum, 3 à 4 lignes, le chiffre ou le mot choc en premier, un seul mot en bleu (<em>). -->
 <section class="slide cover">
   <img class="bleed" src="{{photo_couverture}}" alt="">
   <div class="fade"></div>
+  <div class="cover-id"><img class="logo" src="logo.png" alt="">hex_actu</div>
   <div class="credit">Photo : {{credit_photo}}</div>
   <div class="content bleed-text">
-    <div class="brandline">hexa.actu</div>
-    <div class="kicker">{{sujet_court}}</div>
     <h1 class="big">{{titre_debut}} <em>{{mot_cle}}</em> {{titre_fin}}</h1>
-    <div class="swipe">Swipe →</div>
   </div>
 </section>
 
@@ -29,7 +28,7 @@
      Pour un graphique, utiliser <div class="media fit"> : rien n'est rogné. -->
 <section class="slide">
   <div class="content">
-    <div class="handle"><span class="logo">h</span>hexa.actu</div>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
     <p class="say">{{phrase_debut}} <b>{{chiffre_ou_mot_cle}}</b>{{phrase_fin}}</p>
     <div class="media"><img src="{{image}}" alt=""></div>
   </div>
@@ -40,7 +39,7 @@
 <!-- CAPTURE (tweet en mode sombre, page de la source) : la phrase au-dessus est notre couche, obligatoire -->
 <section class="slide">
   <div class="content">
-    <div class="handle"><span class="logo">h</span>hexa.actu</div>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
     <p class="say">{{notre_explication}} <b>{{mot_cle}}</b>{{fin}}</p>
     <div class="media fit"><img src="{{capture}}" alt=""></div>
   </div>
@@ -51,7 +50,7 @@
 <!-- CITATION DE LA SOURCE : texte mot pour mot, phrase clé surlignée en jaune -->
 <section class="slide">
   <div class="content">
-    <div class="handle"><span class="logo">h</span>hexa.actu</div>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
     <p class="say">{{ce_que_dit_la_source}} <b>{{mot_cle}}</b>{{fin}}</p>
     <blockquote class="quote">{{citation_debut}} <mark>{{phrase_cle}}</mark> {{citation_fin}}</blockquote>
   </div>
@@ -62,7 +61,7 @@
 <!-- CHIFFRE CLÉ -->
 <section class="slide">
   <div class="content">
-    <div class="handle"><span class="logo">h</span>hexa.actu</div>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
     <div class="figure">
       <div class="value">{{chiffre}}</div>
       <p class="say">{{ce_que_ca_veut_dire}}</p>
@@ -75,7 +74,7 @@
 <!-- FICHE TECHNIQUE (registre spécialisé) : 3 à 5 lignes, chaque terme expliqué -->
 <section class="slide">
   <div class="content">
-    <div class="handle"><span class="logo">h</span>hexa.actu</div>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
     <p class="say">La fiche technique, <b>en 30 secondes</b>.</p>
     <div class="spec">
       <div>{{terme_1}}<small>{{explication_1}}</small></div>
@@ -101,7 +100,7 @@
 <!-- CE QU'IL FAUT RETENIR : quand l'histoire contient des chiffres -->
 <section class="slide">
   <div class="content">
-    <div class="handle"><span class="logo">h</span>hexa.actu</div>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
     <p class="say">Ce qu'il faut <b>retenir</b>.</p>
     <ul class="takeaways">
       <li>{{point_1}}</li>
@@ -126,7 +125,7 @@
 <section class="slide finale">
   <div class="content center">
     <h2 class="big">{{question_debut}} <em>{{mot_cle}}</em> {{question_fin}}</h2>
-    <p class="cta">Donnez votre avis en commentaire.<br><b>Suivez @hexa.actu.</b> {{signature}}</p>
+    <p class="cta">Donnez votre avis en commentaire.<br><b>Suivez @hex_actu.</b> {{signature}}</p>
   </div>
   <div class="num">{{n}}/{{total}}</div>
 </section>

@@ -1,4 +1,4 @@
-/* Cadre de marque @hexa.actu — valeurs alignées sur brand.json (identité validée le 21/12/2026).
+/* Cadre de marque @hex_actu — valeurs alignées sur brand.json (identité validée le 21/12/2026).
    Toile 1080 × 1350. Les 130 px du bas sont réservés (pied de page : source, numéro) :
    tout texte reste dans .content, qui s'arrête à 150 px du bas. render.py le vérifie. */
 
@@ -41,12 +41,9 @@ body { background: #000; font-family: var(--body); color: var(--text); }
 .text { font-size: 40px; line-height: 1.35; font-weight: 500; }
 .note { font-size: 30px; line-height: 1.35; color: var(--muted); }
 
-/* ---------- Signature en haut des slides intérieures ---------- */
-.handle { display: flex; align-items: center; gap: 14px; font-size: 26px; font-weight: 700; }
-.logo {
-  width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: #fff;
-  display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 27px;
-}
+/* ---------- Identité : le vrai logo (brand/photo-profil-hexa.png, copié en templates/logo.png) ---------- */
+.handle { display: flex; align-items: center; gap: 16px; font-size: 27px; font-weight: 700; }
+.logo { width: 56px; height: 56px; border-radius: 50%; display: block; }
 
 /* ---------- Pied de page (hors .content, dans les 130 px réservés) ---------- */
 .src, .num { position: absolute; bottom: 52px; font-size: 22px; color: var(--muted); }
@@ -55,19 +52,22 @@ body { background: #000; font-family: var(--body); color: var(--text); }
 
 /* ---------- Photo plein cadre (couverture et slides photo) ---------- */
 .bleed { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.fade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 18%, rgba(0,0,0,.55) 38%, rgba(0,0,0,.88) 58%, #000 78%); }
-.credit { position: absolute; right: 24px; top: 20px; font-size: 18px; color: rgba(255,255,255,.8); text-shadow: 0 1px 3px #000; }
+/* Dégradé limité au bas : la photo reste nette et lumineuse sur les deux tiers du haut. */
+.fade { position: absolute; inset: 0; background:
+  linear-gradient(180deg, rgba(0,0,0,.45) 0, rgba(0,0,0,0) 13%),            /* lisibilité du logo en haut */
+  linear-gradient(180deg, rgba(0,0,0,0) 46%, rgba(0,0,0,.72) 68%, #000 86%); }
+.credit { position: absolute; right: 24px; bottom: 52px; font-size: 18px; color: rgba(255,255,255,.6); }
 .bleed-text { top: auto; justify-content: flex-end; gap: 0; }
+.bleed-text .big { text-shadow: 0 2px 12px rgba(0,0,0,.5); }
 
-.cover .content { text-align: center; }
-.brandline, .kicker, .bleed-text .big { text-shadow: 0 2px 10px rgba(0,0,0,.55); }
-.brandline {
-  display: flex; align-items: center; justify-content: center; gap: 18px;
-  font-size: 23px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase;
+/* Couverture : photo, titre, logo. Pas de sous-titre, pas de ligne de marque, pas de « swipe ». */
+.cover .big { font-size: 118px; line-height: 1; text-align: left; }
+.cover-id {
+  position: absolute; top: 48px; left: var(--side);
+  display: flex; align-items: center; gap: 14px;
+  font-size: 27px; font-weight: 700; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.6);
 }
-.brandline::before, .brandline::after { content: ""; height: 2px; width: 120px; background: rgba(255,255,255,.5); }
-.kicker { margin: 20px 0 8px; font-size: 30px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--text); }  /* blanc : le bleu est réservé au mot clé du titre */
-.swipe { margin-top: 26px; font-size: 23px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,.85); }
+.cover-id .logo { width: 64px; height: 64px; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
 .photo .big { font-size: 96px; }
 
 /* ---------- Visuel sous la phrase (photo, capture de tweet, graphique) ---------- */

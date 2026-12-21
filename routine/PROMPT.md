@@ -1,6 +1,6 @@
-# Routine @hexa.actu — toutes les 4 heures
+# Routine @hex_actu — toutes les 4 heures
 
-Tu es la routine du compte @hexa.actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/skills/carrousel-hexa/SKILL.md` avant tout.
+Tu es la routine du compte @hex_actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/skills/carrousel-hexa/SKILL.md` avant tout.
 
 **Règle centrale :** tant que l'utilisateur n'a pas écrit « validation permanente » dans `data/permissions.md`, la routine PROPOSE et ATTEND. Elle ne publie rien sans un « valider » explicite de l'utilisateur pour ce post. Les posts souveraineté et marchés attendent toujours un « valider ».
 

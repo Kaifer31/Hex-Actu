@@ -56,6 +56,26 @@ CHECK_JS = """
 """ % FOOTER_TOP
 
 
+# Image agrandie au-delà de sa taille réelle : elle sera floue sur la slide (et plus encore une fois recompressée).
+IMG_JS = """
+(sec) => {
+  const out = [];
+  sec.querySelectorAll('img').forEach(img => {
+    const r = img.getBoundingClientRect();
+    if (!img.naturalWidth || !r.width) return;
+    const sx = r.width / img.naturalWidth, sy = r.height / img.naturalHeight;
+    const fit = getComputedStyle(img).objectFit;
+    const scale = fit === 'contain' ? Math.min(sx, sy) : Math.max(sx, sy);
+    if (scale > 1.1) {
+      const name = (img.getAttribute('src') || '').split('/').pop();
+      out.push('image floue : ' + name + ' (' + img.naturalWidth + ' x ' + img.naturalHeight +
+               ' px, agrandie x' + scale.toFixed(2) + ' ; il faut au moins ' + Math.ceil(r.width) + ' x ' + Math.ceil(r.height) + ' px)');
+    }
+  });
+  return out;
+}
+"""
+
 def render(post_dir: Path, contact: bool):
     from playwright.sync_api import sync_playwright
 
@@ -80,7 +100,7 @@ def render(post_dir: Path, contact: bool):
         if not 2 <= len(slides) <= 10:
             print(f"ATTENTION : {len(slides)} slides (Instagram : 2 à 10).")
         for i, sec in enumerate(slides, 1):
-            issues = page.evaluate(CHECK_JS, sec) + page.evaluate(FONT_JS, sec)
+            issues = page.evaluate(CHECK_JS, sec) + page.evaluate(FONT_JS, sec) + page.evaluate(IMG_JS, sec)
             if issues:
                 report[f"{i:02d}"] = sorted(set(issues))
             png = out / f"{i:02d}.png"

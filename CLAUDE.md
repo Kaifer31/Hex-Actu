@@ -1,4 +1,4 @@
-# Projet @hexa.actu — consignes pour Claude Code
+# Projet @hex_actu — consignes pour Claude Code
 
 Compte Instagram de carrousels d'actu IA en français. Objectif : gagner des abonnés grâce aux partages et au commentaire vers DM. Tout est produit par Claude Code. La publication passe par l'API officielle d'Instagram, en mode « Unified Login » (graph.facebook.com, jeton EAA, sans Page Facebook), pas par un outil tiers.
 

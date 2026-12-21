@@ -1,6 +1,6 @@
 {
   "_note": "Identité validée par l'utilisateur le 21 décembre 2026.",
-  "handle": "@hexa.actu",
+  "handle": "@hex_actu",
   "signatures": {
     "principale": "L'actu IA, sans le bruit.",
     "courte": "L'essentiel de l'IA.",
@@ -33,5 +33,18 @@
     "side_margin_px": 60,
     "reserved_bottom_px": 150,
     "accent_per_slide": 1
+  },
+  "logo": "templates/logo.png (copie de brand/photo-profil-hexa.png : HEXA dans un hexagone bleu, souligné en jaune)",
+  "cover": {
+    "elements": [
+      "photo nette ≥ 1080 × 1350",
+      "titre Anton ≤ 10 mots",
+      "logo + hex_actu en haut à gauche"
+    ],
+    "interdit": [
+      "sous-titre",
+      "ligne de marque",
+      "swipe"
+    ]
   }
 }
