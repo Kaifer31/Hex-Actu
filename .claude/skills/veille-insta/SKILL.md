@@ -6,6 +6,9 @@ description: Veille de style Instagram pour @hexa.actu, dans un temps donné («
 # Veille Instagram
 
 But : s'améliorer en étudiant ce qui marche chez les gros comptes, dans le temps que l'utilisateur donne.
+Priorité de l'utilisateur (21/12/2026) : il n'aime pas encore le **style d'écriture** des posts. Chaque veille doit
+d'abord faire progresser l'écriture (titres, phrases des slides, légendes), puis les **catégories** de posts,
+puis le **choix des images**, en s'inspirant de ce que font les autres.
 On reprend des **formats** (structure, rythme, type d'accroche, composition, nombre de slides, appel à l'action),
 jamais les **contenus** des autres : pas de texte recopié, pas d'image reprise, pas de slide refaite à l'identique.
 Raison : les garde-fous de CLAUDE.md (contenu original) et Instagram, qui ne recommande plus aux non-abonnés
@@ -46,6 +49,12 @@ ouvrir sa planche, lire la légende dans `posts.json`, et noter :
 - **Rythme** : nombre de slides, ce que fait chaque slide (contexte, preuve, chiffre, réaction, conclusion), où est la tension.
 - **Preuves** : captures de tweets, graphiques, citations surlignées, vidéos.
 - **Fin** : question, appel à commenter, mot-clé contre un cadeau, signature.
+- **Écriture des slides** (priorité) : longueur des phrases, mots employés, ton (familier ou neutre, tutoiement ou vouvoiement),
+  façon d'introduire un chiffre, une citation ou une réaction, enchaînement d'une slide à l'autre. Relever 3 à 5 tournures
+  types (la structure, pas le texte exact) qu'on pourrait réécrire à notre façon.
+- **Catégorie du post** : lancement, comparatif, « ce que les gens en font », polémique, explication, chiffres de la semaine…
+  Noter les catégories qui surperforment et celles qu'on ne fait pas encore.
+- **Images** : vraie photo ou capture, plan serré ou large, personne ou produit, netteté, ce qui arrête le pouce.
 - **Légende** : première ligne, longueur, hashtags, appel à l'action.
 Chercher ce qui revient dans **plusieurs** carrousels qui surperforment, pas l'effet d'un seul post.
 Comparer avec ce que fait déjà @hexa.actu (`templates/`, exemples) : ne garder que ce qui est nouveau pour nous.
@@ -56,6 +65,8 @@ Ajouter en tête de `style_watch.md` une section datée :
 ```
 ## Veille du JJ/MM/AAAA (N min, comptes : …)
 Ce qui marche : 3 à 6 constats, chacun avec 1 ou 2 liens (permalink) en exemple.
+Écriture : les tournures à adopter, réécrites dans notre ton (français simple, actu pro, vouvoiement dans les appels à l'action).
+Catégories : celles qui marchent, celles qu'on pourrait lancer.
 À tester chez nous : 2 à 4 idées concrètes, chacune reliée à un modèle de slide ou à une règle de la skill carrousel-hexa.
 Images IA à générer : (voir étape 5), ou « aucune ».
 ```
