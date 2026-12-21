@@ -1,0 +1,102 @@
+/* Cadre de marque @hex_actu — valeurs alignées sur brand.json (identité validée le 21/12/2026).
+   Toile 1080 × 1350. Les 130 px du bas sont réservés (pied de page : source, numéro) :
+   tout texte reste dans .content, qui s'arrête à 150 px du bas. render.py le vérifie. */
+
+@font-face { font-family: Anton; src: url("fonts/Anton-Regular.ttf") format("truetype"); font-display: block; }
+@font-face { font-family: Inter; src: url("fonts/Inter.ttf") format("truetype"); font-weight: 100 900; font-display: block; }
+
+:root {
+  --bg: #0B0D10;
+  --surface: #15181D;
+  --line: #2A2F37;
+  --text: #F2F3F5;
+  --muted: #9AA0A8;
+  --accent: #4F7CFF;   /* mot clé des titres, une fois par slide */
+  --proof: #FFD23F;    /* uniquement le surlignage des preuves */
+  --alert: #FF4D3D;    /* uniquement le badge URGENT, jamais avec du bleu */
+  --title: Anton, Impact, sans-serif;
+  --body: Inter, "Helvetica Neue", Arial, sans-serif;
+  --side: 60px;        /* marge gauche et droite */
+  --safe: 150px;       /* bas de la zone de texte */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #000; font-family: var(--body); color: var(--text); }
+
+.slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--bg); }
+
+/* Zone de texte standard : du haut jusqu'à la limite de sécurité, en colonne. */
+.content {
+  position: absolute; top: 60px; left: var(--side); right: var(--side); bottom: var(--safe);
+  display: flex; flex-direction: column; gap: 34px;
+}
+
+/* ---------- Typographie ---------- */
+.big {                     /* titres en Anton majuscules (couverture, photo, finale) */
+  font-family: var(--title); font-weight: 400; text-transform: uppercase;
+  font-size: 104px; line-height: 1.02; letter-spacing: .5px;
+}
+.big em, .say b, .cta b { font-style: normal; font-weight: inherit; color: var(--accent); }
+.say { font-size: 54px; line-height: 1.18; font-weight: 700; letter-spacing: -.5px; }  /* 2 lignes max */
+.text { font-size: 40px; line-height: 1.35; font-weight: 500; }
+.note { font-size: 30px; line-height: 1.35; color: var(--muted); }
+
+/* ---------- Identité : le vrai logo (brand/photo-profil-hexa.png, copié en templates/logo.png) ---------- */
+.handle { display: flex; align-items: center; gap: 16px; font-size: 27px; font-weight: 700; }
+.logo { width: 56px; height: 56px; border-radius: 50%; display: block; }
+
+/* ---------- Pied de page (hors .content, dans les 130 px réservés) ---------- */
+.src, .num { position: absolute; bottom: 52px; font-size: 22px; color: var(--muted); }
+.src { left: var(--side); right: 200px; }
+.num { right: var(--side); }
+
+/* ---------- Photo plein cadre (couverture et slides photo) ---------- */
+.bleed { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Dégradé limité au bas : la photo reste nette et lumineuse sur les deux tiers du haut. */
+.fade { position: absolute; inset: 0; background:
+  linear-gradient(180deg, rgba(0,0,0,.45) 0, rgba(0,0,0,0) 13%),            /* lisibilité du logo en haut */
+  linear-gradient(180deg, rgba(0,0,0,0) 46%, rgba(0,0,0,.72) 68%, #000 86%); }
+.credit { position: absolute; right: 24px; bottom: 52px; font-size: 18px; color: rgba(255,255,255,.6); }
+.photo .credit { left: var(--side); right: auto; } /* le numéro de slide occupe le bas à droite */
+.bleed-text { top: auto; justify-content: flex-end; gap: 0; }
+.bleed-text .big { text-shadow: 0 2px 12px rgba(0,0,0,.5); }
+
+/* Couverture : photo, titre, logo. Pas de sous-titre, pas de ligne de marque, pas de « swipe ». */
+.cover .big { font-size: 118px; line-height: 1; text-align: left; }
+.cover-id {
+  position: absolute; top: 48px; left: var(--side);
+  display: flex; align-items: center; gap: 14px;
+  font-size: 27px; font-weight: 700; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.6);
+}
+.cover-id .logo { width: 64px; height: 64px; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+.photo .big { font-size: 96px; }
+
+/* ---------- Visuel sous la phrase (photo, capture de tweet, graphique) ---------- */
+.media { flex: 1; min-height: 0; border-radius: 22px; overflow: hidden; background: var(--surface); display: flex; align-items: center; justify-content: center; }
+.media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.media.fit img { width: auto; max-width: 100%; height: auto; max-height: 100%; object-fit: contain; }  /* captures : rien de coupé */
+
+/* Citation de la source : texte réel, phrase clé surlignée en jaune. */
+.content > .quote { margin: auto 0; }  /* centrée dans la place restante */
+.quote { background: var(--surface); border: 2px solid var(--line); border-radius: 22px; padding: 40px 44px; font-size: 42px; line-height: 1.4; }
+mark { background: var(--proof); color: #000; padding: 0 6px; border-radius: 3px; }
+
+/* ---------- Fiche technique : centrée dans la place restante ---------- */
+.spec { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+.spec div { background: var(--surface); border: 2px solid var(--line); border-radius: 20px; padding: 28px 32px; font-size: 40px; font-weight: 700; line-height: 1.2; }
+.spec small { display: block; margin-top: 8px; font-size: 27px; font-weight: 500; color: var(--muted); }
+
+/* ---------- Chiffre clé ---------- */
+.figure { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+.figure .value { font-family: var(--title); font-size: 230px; line-height: .95; color: var(--accent); }
+
+/* ---------- Ce qu'il faut retenir ---------- */
+.takeaways { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 30px; list-style: none; }
+.takeaways li { padding-left: 34px; border-left: 6px solid var(--accent); font-size: 40px; line-height: 1.3; font-weight: 600; }
+
+/* ---------- Cadeau et finale : bloc centré verticalement ---------- */
+.center { justify-content: center; }
+.cta { font-size: 40px; font-weight: 700; line-height: 1.35; }
+.finale .big { font-size: 112px; }
+
+.badge-urgent { align-self: flex-start; background: var(--alert); color: #fff; font-weight: 800; letter-spacing: 3px; font-size: 26px; padding: 8px 18px; border-radius: 6px; }
