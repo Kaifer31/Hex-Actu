@@ -1,0 +1,12 @@
+# Comptes de référence pour la veille (un nom Instagram par ligne, sans @).
+# Seuls les comptes publics Créateur ou Entreprise sont lisibles par l'API.
+# Vérifiés le 21/12/2026. Ajoute ou retire des comptes librement.
+
+# Actu IA en anglais (format carrousel de référence)
+evolving.ai
+therundownai
+theaipage
+
+# Actu en français (ton, accroches, rythme)
+hugodecrypte
+lemondefr
