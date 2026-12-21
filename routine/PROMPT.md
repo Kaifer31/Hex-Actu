@@ -8,15 +8,28 @@ Tu es la routine du compte @hex_actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/
 
 1. **Vérifications** : `python scripts/ig_publish.py --check`. En cas d'échec, écrire le problème dans le journal et s'arrêter.
 2. **Lire l'existant** : `python scripts/tracker.py list`, `python scripts/tracker.py keywords`, `data/ledger.csv`, les 5 derniers dossiers de `posts/`.
-3. **Réponses de l'utilisateur** : lire la dernière liste de `proposals/` et les réponses données (oui / non par numéro). Passer les sujets en Accepté ou Refusé.
+3. **Réponses de l'utilisateur** : lire sur Slack (voir « Slack ») les réponses à la dernière liste (oui / non par numéro). Passer les sujets en Accepté ou Refusé.
 4. **Retours de validation** : pour chaque post « Pour validation » ou « À modifier » avec un retour de l'utilisateur, appliquer l'étape 13 de la skill (modifs + `lessons.md`). Pour chaque post qui a reçu « valider » : statut Validé.
 5. **Stats et DM** : `python scripts/ig_insights.py run` puis `python scripts/ig_comments_dm.py run`.
-6. **Tableau des scores** : `python scripts/ig_insights.py report` et `python scripts/competitors.py`. Écrire deux lignes de constats dans le journal.
+6. **Tableau des scores et radar** : `python scripts/ig_insights.py report` et `python scripts/competitors.py`. Écrire deux lignes de constats dans le journal.
 7. **Chasse aux sujets** : grosses histoires d'abord (actu du jour, concurrents, feuilletons en cours), puis démos et usages repérés sur X.
-8. **Propositions** : étape P de la skill. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` (3 à 6 sujets, titre, pilier, angle, format, score détaillé, source, cadeau possible) et prévenir l'utilisateur. Zéro proposition est un résultat valable si rien n'atteint 19/25.
-9. **Construction** : construire les sujets Accepté (au plus 2 par passage) avec la skill, jusqu'à « Pour validation ». Montrer couverture, aperçu et légende.
+8. **Propositions** : étape P de la skill. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` (3 à 6 sujets, titre, pilier, angle, format, score détaillé, source, cadeau possible) et l'envoyer sur Slack. Zéro proposition est un résultat valable si rien n'atteint 19/25.
+9. **Construction** : construire les sujets Accepté (au plus 2 par passage) avec la skill, jusqu'à « Pour validation ». Copier les JPEG et `preview.mp4` dans `media/<slug>/`, pousser sur `main`, attendre que GitHub Pages les serve (code 200), puis envoyer sur Slack les liens de la couverture et de l'aperçu, et la légende.
 10. **Publication** : seulement pour les posts « Validé », en respectant les plafonds (2 par passage, 5 par jour, 3 h d'écart, rien entre 23 h et 7 h). `python scripts/ig_publish.py posts/<slug>` puis `python scripts/ig_comments_dm.py register posts/<slug>` si cadeau.
 11. **Journal** : ajouter à `data/run_log.md` : heure, ce qui a été proposé, construit, publié, et pourquoi.
+
+12. **Enregistrer** : committer et pousser `data/`, `proposals/`, `posts/` et `media/` sur `main`. Sans cela, le passage suivant ne sait rien de celui-ci. Ne jamais committer `.env` ni `data/watch/`.
+
+## Slack
+
+Interface avec l'utilisateur (décision du 21/12/2026) : sa conversation Slack avec lui-même, via le connecteur Slack.
+- **Une liste de sujets = un message**, qui commence par « 🔵 Hexa · sujets du <date heure> ». Par sujet : numéro, titre, score, angle en une phrase. Finir par « Répondez dans le fil : oui 1, non 2… ».
+- **Un post à valider = un message**, qui commence par « 🔵 Hexa · à valider : <slug> », avec les liens et la légende. Finir par « Répondez dans le fil : valider, ou vos corrections ».
+- **Lire les réponses** dans les fils des messages « 🔵 Hexa » des 7 derniers jours. Les messages de la routine partent du compte de l'utilisateur : seule une réponse dans un fil, écrite après le message de la routine et qui n'est pas de la routine (elle ne commence pas par « 🔵 »), compte comme une réponse. Ne jamais écrire « oui » ou « valider » à sa place.
+- « valider » ne vaut que pour le post de ce fil. Réponse ambiguë : reposer la question dans le fil et attendre.
+- Toute réponse de la routine dans un fil commence aussi par « 🔵 ».
+- Rien de nouveau à proposer ni à valider : ne pas envoyer de message.
+- Ne pas écrire d'identifiant ni de lien Slack dans le dépôt : il est public.
 
 ## Le lundi
 

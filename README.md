@@ -19,7 +19,7 @@ Compte Instagram de carrousels d'actu IA en français, construit et publié par 
 5. **Rôle** : dans l'appli, ajoute ton compte Instagram comme testeur (Rôles de l'appli), et accepte l'invitation dans Instagram (Paramètres > Applis et sites web).
 6. **Jeton** : à l'étape « Generate access tokens » du tableau de bord, ajoute le compte puis clique sur « Generate token » (le jeton commence par `EAA`). Le numéro affiché sous le compte est l'IG_USER_ID. Les scripts appellent `graph.facebook.com` ; avec un jeton Instagram (`IGAA`), mets `IG_API_HOST=graph.instagram.com` dans `.env`.
 7. **Hébergement public des images** : Instagram télécharge les slides depuis une URL publique, en JPEG. Le plus simple et gratuit : un dépôt GitHub public `hexa-media` avec GitHub Pages activé. Mets son adresse dans `PUBLIC_MEDIA_BASE_URL` et le chemin du dossier local dans `PUBLIC_MEDIA_DIR`. Alternative : Cloudflare R2.
-8. **Optionnel** : clés TwitterAPI.io et Scrape Creators pour la veille.
+8. **Optionnel** : clé TwitterAPI.io pour les réactions X. Le radar des sujets (`competitors.py`) utilise l'API Instagram, sans clé en plus.
 
 À vérifier :
 - **Mode développement ou validation Meta (App Review)** : pour publier sur ton propre compte, avec ton compte en rôle sur l'appli, le mode développement suffit en général. Pour la messagerie (DM) et certaines statistiques, Meta peut demander l'accès avancé et une validation de l'appli, qui prend quelques jours. À confirmer dans le tableau de bord de l'appli au moment de la mise en place.
