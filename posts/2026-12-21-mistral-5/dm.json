@@ -2,6 +2,6 @@
   "keyword": "MISTRAL",
   "gift": "le lien pour télécharger Mistral 5 Flash (fiche Hugging Face)",
   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-  "message": "Merci pour votre commentaire ! Voici la fiche officielle de Mistral 5 Flash, pour le télécharger et voir ses caractéristiques : {url}\n\nSuivez @hex_actu pour l'actu IA, sans le bruit.\n\n(Message automatique)",
+  "message": "Merci pour votre commentaire ! Voici la fiche officielle de Mistral 5 Flash, pour le télécharger et voir ses caractéristiques : {url}\n\nSuivez @hex_actu pour l'actu IA, sans le bruit.",
   "test": true
 }
