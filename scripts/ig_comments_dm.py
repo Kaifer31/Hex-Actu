@@ -1,11 +1,14 @@
 """Commentaire vers DM : quand quelqu'un commente le mot-clé d'un post, on lui envoie le cadeau en message privé.
 
-API officielle (doc Meta « Private Replies », vérifiée en déc. 2026) :
+API officielle (doc Meta « Private Replies », vérifiée en déc. 2026), hôte graph.facebook.com :
   POST /<IG_ID>/messages  {"recipient": {"comment_id": "<ID>"}, "message": {"text": "..."}}
+  Mode utilisé : Unified Login (jeton de l'étape « Generate access tokens » de l'appli).
+  TODO : confirmer au premier DM réel que ce jeton suffit (pas encore testé).
   - une seule réponse privée par commentateur (relance possible seulement s'il répond, sous 24 h) ;
   - à envoyer dans les 7 jours après le commentaire ;
   - le message arrive dans la boîte de réception s'il suit le compte, sinon dans les « demandes ».
-Permissions : instagram_business_basic, instagram_business_manage_comments, instagram_business_manage_messages.
+Permissions (Facebook Login) : instagram_basic, instagram_manage_comments, instagram_manage_messages,
+pages_read_engagement.
 
 Différence avec Blotato : la « porte » (« abonne-toi d'abord, puis touche le bouton ») n'est pas reproduite.
 On envoie directement le cadeau en demandant de s'abonner dans le message. TODO : vérifier si l'API
@@ -27,7 +30,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from common import DATA, ig_request, env, read_csv, append_csv, write_csv
+from common import DATA, account, ig_request, env, read_csv, append_csv, write_csv
 import tracker
 
 ACTIVE = DATA / "dm_active.csv"
@@ -63,7 +66,7 @@ def matches(text, kw):
 
 def cmd_run(a):
     ig_id = env("IG_USER_ID")
-    me = ig_request("GET", "me", params={"fields": "username"}).get("username", "")
+    me = account("username").get("username", "")
     done = {r["comment_id"] for r in read_csv(LOG)}
     now = datetime.now(timezone.utc)
     active = read_csv(ACTIVE)

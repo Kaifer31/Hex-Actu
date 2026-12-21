@@ -1,4 +1,11 @@
-"""Outils partagés : chemins, .env, appels à l'API Instagram (graph.instagram.com).
+"""Outils partagés : chemins, .env, appels à l'API Instagram.
+
+Connexion utilisée : « Instagram API with Unified Login » (jeton qui commence par EAA, généré dans
+le tableau de bord de l'appli, étape « Generate access tokens »), hôte graph.facebook.com. Aucune Page
+Facebook n'est nécessaire. /me ne désigne pas le compte Instagram : le compte se lit à /<IG_USER_ID>,
+le numéro affiché sous le compte dans ce même tableau de bord. (Avec Facebook Login et une Page,
+`ig_publish.py --find-account` le retrouve.)
+Pour revenir à « Instagram Login » (jeton IGAA), mettre IG_API_HOST=graph.instagram.com dans .env.
 
 Les clés ne sont jamais affichées ni journalisées.
 """
@@ -20,9 +27,10 @@ DATA.mkdir(exist_ok=True)
 if load_dotenv:
     load_dotenv(ROOT / ".env")
 
-# Version d'API vue dans la doc Meta (déc. 2026, exemples en v26.0). TODO : vérifier la dernière version.
-API_VERSION = os.getenv("IG_API_VERSION", "v26.0")
-API_BASE = f"https://graph.instagram.com/{API_VERSION}"
+# Version d'API des exemples de la doc Meta (déc. 2026 : v27.0).
+API_VERSION = os.getenv("IG_API_VERSION", "v27.0")
+API_HOST = os.getenv("IG_API_HOST", "graph.facebook.com")
+API_BASE = f"https://{API_HOST}/{API_VERSION}"
 
 
 def env(name, required=True):
@@ -57,6 +65,11 @@ def ig_request(method, path, params=None, json=None, retries=0, wait=120):
         if attempt < retries:
             time.sleep(wait)
     raise RuntimeError(f"Échec API {method} {path} : {last}")
+
+
+def account(fields):
+    """Champs du compte Instagram (username, followers_count...), lus sur /<IG_USER_ID>."""
+    return ig_request("GET", env("IG_USER_ID"), params={"fields": fields})
 
 
 def read_csv(path):

@@ -1,10 +1,10 @@
 """Statistiques des posts à 24 h et 7 jours, et relevé du nombre d'abonnés.
 
-API (doc Meta « Insights ») : GET /<MEDIA_ID>/insights?metric=...  et  GET /me?fields=followers_count
-Permission : instagram_business_manage_insights.
+API (doc Meta « Insights ») : GET /<MEDIA_ID>/insights?metric=...  et  GET /<IG_USER_ID>?fields=followers_count
+Permission (Facebook Login) : instagram_manage_insights.
 Métriques demandées : reach, likes, comments, saved, shares.
 TODO : vérifier dans la référence des métriques média que ces noms sont valides pour un carrousel
-en Instagram Login (la doc indique que certaines métriques « total_* » sont réservées à Facebook Login).
+en Instagram Login (la doc indique que certaines métriques « total_* » sont réservées à Facebook Login, le mode utilisé maintenant).
 Les statistiques du compte ne sont pas disponibles sous 100 abonnés ; celles des posts, si.
 
 Usage :
@@ -16,7 +16,7 @@ import statistics
 import sys
 from datetime import datetime, timezone
 
-from common import DATA, ig_request, append_csv
+from common import DATA, account, ig_request, append_csv
 import tracker
 
 METRICS = ["reach", "likes", "comments", "saved", "shares"]
@@ -33,7 +33,7 @@ def fetch(media_id):
 
 
 def cmd_run(_a):
-    me = ig_request("GET", "me", params={"fields": "followers_count"})
+    me = account("followers_count")
     followers = me.get("followers_count", "")
     append_csv(FOLLOWERS, {"at": datetime.now().isoformat(timespec="minutes"), "followers": followers},
                ["at", "followers"])

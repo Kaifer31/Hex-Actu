@@ -14,10 +14,10 @@ Compte Instagram de carrousels d'actu IA en français, construit et publié par 
 
 1. **Compte Instagram** : crée `@hexa.actu`, passe-le en compte professionnel (Créateur ou Entreprise). L'API ne marche pas sur un compte perso.
 2. **Compte développeur Meta** : sur developers.facebook.com, inscris-toi avec ton compte Facebook.
-3. **Appli Meta** : « Créer une appli », type **Business**. Ajoute le produit **Instagram**, puis la configuration **« API with Instagram login »**.
-4. **Permissions** à cocher : `instagram_business_basic`, `instagram_business_content_publish`, `instagram_business_manage_comments`, `instagram_business_manage_messages`, `instagram_business_manage_insights`.
+3. **Appli Meta** : « Créer une appli », type **Business**. Ajoute le produit **Instagram**, configuration **« API setup with Unified login »** (les nouvelles applis n'ont plus « Instagram login »). Pas besoin de Page Facebook.
+4. **Permissions** : `instagram_basic`, `instagram_content_publish`, `instagram_manage_comments`, `instagram_manage_messages`, `instagram_manage_insights`.
 5. **Rôle** : dans l'appli, ajoute ton compte Instagram comme testeur (Rôles de l'appli), et accepte l'invitation dans Instagram (Paramètres > Applis et sites web).
-6. **Jeton** : génère un jeton d'accès pour @hexa.actu dans le tableau de bord de l'appli, puis échange-le contre un **jeton longue durée** (environ 60 jours). Il se renouvelle avant expiration par un appel `refresh_access_token`. Note aussi l'identifiant du compte (IG_USER_ID).
+6. **Jeton** : à l'étape « Generate access tokens » du tableau de bord, ajoute le compte puis clique sur « Generate token » (le jeton commence par `EAA`). Le numéro affiché sous le compte est l'IG_USER_ID. Les scripts appellent `graph.facebook.com` ; avec un jeton Instagram (`IGAA`), mets `IG_API_HOST=graph.instagram.com` dans `.env`.
 7. **Hébergement public des images** : Instagram télécharge les slides depuis une URL publique, en JPEG. Le plus simple et gratuit : un dépôt GitHub public `hexa-media` avec GitHub Pages activé. Mets son adresse dans `PUBLIC_MEDIA_BASE_URL` et le chemin du dossier local dans `PUBLIC_MEDIA_DIR`. Alternative : Cloudflare R2.
 8. **Optionnel** : clés TwitterAPI.io et Scrape Creators pour la veille.
 
