@@ -81,19 +81,24 @@ def replaced_problem(old_slug):
     return None
 
 
-def cadence_problems(replaces=None):
-    """replaces : slug du post supprimé que celui-ci remplace, ignoré pour l'écart de 3 h."""
+def cadence_problems(replaces=None, derog=None):
+    """replaces : slug du post supprimé que celui-ci remplace, ignoré pour l'écart de 3 h.
+    derog : dérogation demandée par l'utilisateur pour ce post seulement (meta.json, "derogation") :
+    {"mots": ses mots exacts, "ecart_min": 30, "nuit": true, "jusqua": date et heure limites}. Le plafond par jour reste."""
     now = datetime.now()
+    if not (derog and derog.get("mots") and derog.get("jusqua") and now < datetime.fromisoformat(derog["jusqua"])):
+        derog = {}
+    gap_min = max(30, derog.get("ecart_min", MIN_GAP_H * 60))
     out = []
-    if now.hour >= QUIET_START or now.hour < QUIET_END:
+    if (now.hour >= QUIET_START or now.hour < QUIET_END) and not derog.get("nuit"):
         out.append("plage de nuit : pas de publication entre 23 h et 7 h")
     published = [datetime.fromisoformat(r["at"]) for r in read_csv(LEDGER)
                  if r["step"] == "published" and r["slug"] != replaces]
     today = [t for t in published if t.date() == now.date()]
     if len(today) >= MAX_PER_DAY:
         out.append(f"déjà {len(today)} posts aujourd'hui (max {MAX_PER_DAY})")
-    if published and (now - max(published)).total_seconds() < MIN_GAP_H * 3600:
-        out.append(f"dernier post il y a moins de {MIN_GAP_H} h")
+    if published and (now - max(published)).total_seconds() < gap_min * 60:
+        out.append(f"dernier post il y a moins de {gap_min} min")
     return out
 
 
@@ -152,8 +157,9 @@ def publish(post: Path):
     base = env("PUBLIC_MEDIA_BASE_URL").rstrip("/")
     issues, jpgs = problems(post)
     meta_path = post / "meta.json"
-    old = json.loads(meta_path.read_text(encoding="utf-8")).get("replaces") if meta_path.exists() else None
-    issues += cadence_problems(old)
+    meta0 = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+    old = meta0.get("replaces")
+    issues += cadence_problems(old, meta0.get("derogation"))
     if old and not issues:
         issues += [p for p in [replaced_problem(old)] if p]
     if issues:

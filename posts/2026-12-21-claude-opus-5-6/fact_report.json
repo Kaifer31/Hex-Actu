@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-21T22:45:30",
+ "empreinte": "5cb26ffad779bed7da6959ed52a01f68a4335aaa4f85f1f69f1b00bbfe92ec60",
+ "sources": [
+  {
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "aef92eea49084b0ebaee2cda14be60aa660b19006519b876e9f2da496095a996"
+  },
+  {
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "def80d7c00f67d84afdf071dae6c434be463222f687a41727843d079a51b330a"
+  },
+  {
+   "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "e3287ea97eb9f1568de613e124c56540ed3d796594fc8219b10cf9316ced3dd1"
+  },
+  {
+   "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "ab1199d94f859fb8d9bb9ed3456ef66d1b3ef185999e675ff158a95716ed3cff"
+  },
+  {
+   "url": "https://en.sedaily.com/world/2026/12/21/anthropics-claude-training-ban-sparks-ai-industry-backlash",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "cac6488b6f9c63b0fefb60516c18561d28704dc98cbe3e51170b75225e9535b4"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Kaifer31/Hex-Actu/main/CLAUDE.md",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "395427e5aa66826f2c00fcd7aa5365f504eacd0fa11615c0dd1925ab4f6c19df"
+  }
+ ],
+ "problemes": []
+}
