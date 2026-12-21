@@ -17,9 +17,10 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    3 essais et registre anti-doublon, script commentaire → DM, script de stats, veille des concurrents
    (× médiane), consignes de la routine et de la revue du lundi.
    **À faire, dans cet ordre** :
-   a. Aperçu vidéo MP4 qui fait défiler les slides (ffmpeg est installé), montré à chaque validation.
+   a. ~~Aperçu vidéo MP4~~ : fait le 21/12/2026 (`scripts/preview.py`).
    b. Outils de preuves : réactions et vidéos d'un post X (`x_reactions.py`, clé TwitterAPI présente),
-      capture d'une page en largeur téléphone avec la phrase clé surlignée, slides vidéo (3 à 60 s, la 1re image compte).
+      ~~capture d'une page en largeur téléphone avec la phrase clé surlignée~~ (fait : `scripts/capture.py`),
+      slides vidéo (3 à 60 s, la 1re image compte). Les réactions X demandent d'autoriser api.twitterapi.io.
    c. Cadeau + commentaire → DM dans au moins 1 post sur 3 (18,3 abonnés par post avec cadeau contre 3,6 sans,
       selon le guide). Mot-clé unique (`tracker.py keywords`). L'API officielle ne permet pas la « porte
       d'abonnement » : le DM invite à s'abonner. Tester depuis un compte perso.
