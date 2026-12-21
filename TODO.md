@@ -30,10 +30,9 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    d. ~~Stats à 24 h et 7 jours~~ : `ig_insights.py` fait (portée, vues, likes, commentaires, enregistrements,
       partages, abonnés gagnés par post, visites du profil). Reste à le lancer automatiquement : avec la routine (f).
    e. ~~Radar des gros sujets~~ : fait le 21/12/2026 (`scripts/competitors.py`, API officielle, sans clé en plus).
-   (Avancement au 21/12/2026 : consignes Slack et environnement prêts, première liste envoyée sur Slack. Reste à
-   programmer la routine et à vérifier son premier passage sur une machine neuve.)
-   f. Routine toutes les 4 h dans le cloud (pas sur un ordinateur qui peut dormir), plafonds 2 par passage,
-      5 par jour, 3 h d'écart, rien la nuit ; revue du lundi dans growth_log.md. Avec l'accord de l'utilisateur.
+   f. **Passages à la main pour le moment** (décision du 21/12/2026) : l'utilisateur écrit « lance un passage », Claude suit
+      `routine/PROMPT.md` et envoie une notification à la fin. Consignes Slack et environnement prêts.
+      Programmation automatique seulement quand l'utilisateur la demandera.
    h. **Interface avec l'utilisateur : Slack** (décidé le 21/12/2026). La routine poste un message par sujet
       proposé ; l'utilisateur choisit ; il reçoit ensuite l'aperçu vidéo, la couverture et la légende, et répond
       « valider » ou ses corrections. Les gros changements se font dans une session Claude Code.
@@ -42,5 +41,5 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    Différence voulue avec le guide : il demande de remplacer les mots techniques par des mots simples ;
    l'utilisateur préfère garder les termes techniques en anglais (lessons.md, 21/12/2026).
 4. **Veille Instagram** : la skill existe (`.claude/skills/veille-insta/`). En refaire régulièrement (« veille 10 min ») pour faire progresser l'écriture, les catégories et les images.
-5. **Routine toutes les 4 h** (`routine/PROMPT.md`) : pas encore programmée, à lancer seulement avec l'accord de l'utilisateur.
+5. **Routine automatique** : en pause, voir 3.f.
 6. **Jeton Meta** : vérifier sa date d'expiration et le régénérer avant.

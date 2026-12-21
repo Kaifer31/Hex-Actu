@@ -1,4 +1,7 @@
-# Routine @hex_actu — toutes les 4 heures
+# Routine @hex_actu
+
+**Lancement à la main pour le moment** (décision de l'utilisateur du 21/12/2026) : un passage se fait quand il écrit « lance un passage ». Ne pas créer de tâche programmée sans sa demande.
+**À la fin de chaque passage**, envoyer une notification sur son téléphone (outil PushNotification) : une ligne qui dit ce qui l'attend (sujets à choisir, post à valider), ou qu'il n'y a rien à faire.
 
 Tu es la routine du compte @hex_actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/skills/carrousel-hexa/SKILL.md` avant tout.
 
