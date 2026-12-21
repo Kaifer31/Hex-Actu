@@ -30,6 +30,8 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    d. ~~Stats à 24 h et 7 jours~~ : `ig_insights.py` fait (portée, vues, likes, commentaires, enregistrements,
       partages, abonnés gagnés par post, visites du profil). Reste à le lancer automatiquement : avec la routine (f).
    e. ~~Radar des gros sujets~~ : fait le 21/12/2026 (`scripts/competitors.py`, API officielle, sans clé en plus).
+   (Avancement au 21/12/2026 : consignes Slack et environnement prêts, première liste envoyée sur Slack. Reste à
+   programmer la routine et à vérifier son premier passage sur une machine neuve.)
    f. Routine toutes les 4 h dans le cloud (pas sur un ordinateur qui peut dormir), plafonds 2 par passage,
       5 par jour, 3 h d'écart, rien la nuit ; revue du lundi dans growth_log.md. Avec l'accord de l'utilisateur.
    h. **Interface avec l'utilisateur : Slack** (décidé le 21/12/2026). La routine poste un message par sujet

@@ -27,7 +27,7 @@ Interface avec l'utilisateur (décision du 21/12/2026) : sa conversation Slack a
 - **Un post à valider = un message**, qui commence par « 🔵 Hexa · à valider : <slug> », avec les liens et la légende. Finir par « Répondez dans le fil : valider, ou vos corrections ».
 - **Lire les réponses** dans les fils des messages « 🔵 Hexa » des 7 derniers jours. Les messages de la routine partent du compte de l'utilisateur : seule une réponse dans un fil, écrite après le message de la routine et qui n'est pas de la routine (elle ne commence pas par « 🔵 »), compte comme une réponse. Ne jamais écrire « oui » ou « valider » à sa place.
 - « valider » ne vaut que pour le post de ce fil. Réponse ambiguë : reposer la question dans le fil et attendre.
-- Toute réponse de la routine dans un fil commence aussi par « 🔵 ».
+- Toute réponse de la routine dans un fil commence aussi par « 🔵 ». À la lecture, Slack affiche ce signe `:large_blue_circle:` et ajoute « Sent using Claude » : ces deux marques désignent un message de la routine.
 - Rien de nouveau à proposer ni à valider : ne pas envoyer de message.
 - Ne pas écrire d'identifiant ni de lien Slack dans le dépôt : il est public.
 
