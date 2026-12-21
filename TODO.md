@@ -27,7 +27,8 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    c. Cadeau + commentaire → DM dans au moins 1 post sur 3 (18,3 abonnés par post avec cadeau contre 3,6 sans,
       selon le guide). Mot-clé unique (`tracker.py keywords`). L'API officielle ne permet pas la « porte
       d'abonnement » : le DM invite à s'abonner. Tester depuis un compte perso.
-   d. Stats automatiques à 24 h et 7 jours, et nombre d'abonnés au moment du post, à 24 h et à 7 jours.
+   d. ~~Stats à 24 h et 7 jours~~ : `ig_insights.py` fait (portée, vues, likes, commentaires, enregistrements,
+      partages, abonnés gagnés par post, visites du profil). Reste à le lancer automatiquement : avec la routine (f).
    e. Radar des gros sujets : pages concurrentes sur 72 h (« × médiane », 3 × ou plus = demande prouvée),
       actu du jour, « sagas » en cours (un post par rebondissement).
    f. Routine toutes les 4 h dans le cloud (pas sur un ordinateur qui peut dormir), plafonds 2 par passage,
