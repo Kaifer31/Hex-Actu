@@ -1,12 +1,12 @@
-Le meilleur modèle ouvert hors de Chine vient de Mistral. Mais il a été créé avec Nvidia.
+Le meilleur modèle open-weight hors de Chine vient de Mistral. Mais il a été créé avec Nvidia.
 
 > Mistral 5 Flash fait jeu égal avec DeepSeek V4.1 Flash sur l'indice d'Artificial Analysis (40,4 contre 40,6).
-> Poids ouverts : Nano tient sur une seule carte graphique.
+> Open-weight : Nano tient sur une seule carte graphique.
 > Lancé par deux liens torrent sur X, sans article de blog.
-> Pré-entraîné avec Nvidia, post-entraîné par Mistral.
+> Pre-training avec Nvidia, post-training par Mistral.
 > Gratuit, sauf au-delà d'un milliard de dollars de chiffre d'affaires.
 
-Un modèle ouvert et performant, mais dont la base a été construite avec un groupe américain : la question de « l'IA française » reste ouverte.
+Un modèle open-weight et performant, mais dont la base a été construite avec un groupe américain : la question de « l'IA française » reste ouverte.
 
 Sources : annonce de Mistral du 17 décembre, fiche Hugging Face, Artificial Analysis.
 Photos : Wikimedia Commons (CC0), Anders Eidesvik (CC BY-SA 4.0).
