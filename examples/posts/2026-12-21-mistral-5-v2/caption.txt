@@ -1,0 +1,8 @@
+Mistral dit avoir battu toute l'IA ouverte américaine. Mais son nouveau modèle a été créé avec Nvidia.
+
+Alors, IA française ou pas ? Dis-le en commentaire.
+
+Sources : annonce de Mistral du 17 décembre et fiche Hugging Face.
+Photos : Slush (CC BY 4.0), Anders Eidesvik (CC BY-SA 4.0).
+
+#IA #Mistral #Nvidia #tech

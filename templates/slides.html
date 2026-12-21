@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Carrousel @hexa.actu</title>
+<link rel="stylesheet" href="brand.css">
+</head>
+<body>
+<!-- Une <section class="slide"> par slide, dans l'ordre. Max 10. Remplacer tous les {{…}}.
+     Chaque élément de texte doit rester dans .content : render.py signale tout débordement. -->
+
+<!-- COUVERTURE -->
+<section class="slide" data-type="cover">
+  <div class="content">
+    <img class="hero" src="{{image_couverture}}" alt="" style="height:560px;">
+    <div class="kicker">{{pilier}}</div>
+    <h1>{{titre_debut}} <span class="accent">{{phrase_cle}}</span> {{titre_fin}}</h1>
+  </div>
+  <div class="footer"><span class="handle">@hexa.actu</span><span>Swipe →</span></div>
+</section>
+
+<!-- TEXTE + VISUEL -->
+<section class="slide" data-type="texte">
+  <div class="content">
+    <img class="hero" src="{{image}}" alt="" style="height:520px;">
+    <div class="band"><p>{{phrase_1}} <span class="accent">{{mot_cle}}</span> {{phrase_2}}</p></div>
+  </div>
+  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+</section>
+
+<!-- CAPTURE (preuve) + NOTRE COUCHE (obligatoire, règle anti-agrégateur) -->
+<section class="slide" data-type="capture">
+  <div class="content">
+    <div class="kicker">{{source}}</div>
+    <img class="capture" src="{{capture}}" alt="">
+    <p class="note">{{notre_explication_contexte_angle_fr}}</p>
+  </div>
+  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+</section>
+
+<!-- CHIFFRE -->
+<section class="slide" data-type="chiffre">
+  <div class="content">
+    <div class="big">{{chiffre}}</div>
+    <p>{{ce_que_ca_veut_dire}}</p>
+    <p class="src">Source : {{source_courte}}</p>
+  </div>
+  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+</section>
+
+<!-- CADEAU (avant-dernière) -->
+<section class="slide" data-type="cadeau">
+  <div class="content">
+    <div class="kicker">Cadeau</div>
+    <h2>Commente <span class="accent">{{MOT}}</span></h2>
+    <p>et on t'envoie {{cadeau}} en message privé.</p>
+    <p class="note">Message automatique.</p>
+  </div>
+  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+</section>
+
+<!-- FINALE -->
+<section class="slide" data-type="finale">
+  <div class="content">
+    <h2>{{question_ouverte_neutre}}</h2>
+    <p class="note">L'IA va vite. On t'explique.</p>
+    <p>Suivez <span class="accent">@hexa.actu</span>. {{signature}}</p>
+  </div>
+  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+</section>
+
+</body>
+</html>
