@@ -1,6 +1,6 @@
 ---
 name: veille-insta
-description: Veille de style Instagram pour @hexa.actu, dans un temps donné (« veille 20 min », « veille insta 30 », « fais une veille de 15 minutes »). Lit via l'API officielle les carrousels récents des comptes de référence, repère ceux qui surperforment, en tire des formats, des accroches et des mises en page à tester, met à jour style_watch.md et propose des améliorations du modèle. À utiliser aussi quand l'utilisateur demande de s'inspirer des gros comptes ou de « voir ce qui marche sur Insta ».
+description: Veille de style Instagram pour @hex_actu, dans un temps donné (« veille 20 min », « veille insta 30 », « fais une veille de 15 minutes »). Lit via l'API officielle les carrousels récents des comptes de référence, repère ceux qui surperforment, en tire des formats, des accroches et des mises en page à tester, met à jour style_watch.md et propose des améliorations du modèle. À utiliser aussi quand l'utilisateur demande de s'inspirer des gros comptes ou de « voir ce qui marche sur Insta ».
 ---
 
 # Veille Instagram
@@ -57,7 +57,7 @@ ouvrir sa planche, lire la légende dans `posts.json`, et noter :
 - **Images** : vraie photo ou capture, plan serré ou large, personne ou produit, netteté, ce qui arrête le pouce.
 - **Légende** : première ligne, longueur, hashtags, appel à l'action.
 Chercher ce qui revient dans **plusieurs** carrousels qui surperforment, pas l'effet d'un seul post.
-Comparer avec ce que fait déjà @hexa.actu (`templates/`, exemples) : ne garder que ce qui est nouveau pour nous.
+Comparer avec ce que fait déjà @hex_actu (`templates/`, exemples) : ne garder que ce qui est nouveau pour nous.
 
 ## 4. Écrire
 
