@@ -57,6 +57,7 @@ body { background: #000; font-family: var(--body); color: var(--text); }
   linear-gradient(180deg, rgba(0,0,0,.45) 0, rgba(0,0,0,0) 13%),            /* lisibilité du logo en haut */
   linear-gradient(180deg, rgba(0,0,0,0) 46%, rgba(0,0,0,.72) 68%, #000 86%); }
 .credit { position: absolute; right: 24px; bottom: 52px; font-size: 18px; color: rgba(255,255,255,.6); }
+.photo .credit { left: var(--side); right: auto; } /* le numéro de slide occupe le bas à droite */
 .bleed-text { top: auto; justify-content: flex-end; gap: 0; }
 .bleed-text .big { text-shadow: 0 2px 12px rgba(0,0,0,.5); }
 

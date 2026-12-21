@@ -157,7 +157,8 @@ dans notre ton d'actu professionnel :
 - **Relier au lecteur** : au moins une slide sur deux dit ce que ça change pour lui (son travail, ses données, ses outils).
 - **Faire parler les autres** : introduire la réaction ou le chiffre par qui le dit. Structures à réécrire à notre façon :
   « Ce qui inquiète : si …, alors … », « [Qui il est] prévient : … », « Un point fait consensus : … ».
-- **Gras** : 2 ou 3 groupes de mots par phrase, ceux qu'on lirait seuls en survolant. Le bleu reste réservé à un mot par slide.
+- **Mise en avant** : `<b>` s'affiche en bleu, donc **un seul groupe de mots par slide** (2 à 5 mots), celui qu'on lirait seul en survolant.
+- **Typographie** : espace insécable avant « ? », « ! », « : » dans les titres (`&nbsp;`), sinon le signe part seul à la ligne.
 - **Légende** : la phrase choc en première ligne, puis 3 à 5 points « > fait », puis ce que ça change.
 - **Formats à essayer** : « 96 heures après la sortie de X : ce que les gens en font » au prochain gros lancement ;
   « ce que ça change pour votre vie privée » ; frise chronologique (une date par slide, dernière slide « Et maintenant ? »).

@@ -39,6 +39,7 @@ Statuts dans le suivi : Proposé, Accepté, Refusé, En construction, Pour valid
 - `posts/AAAA-MM-JJ-slug/` : un dossier par post (`slides.html`, `facts.md`, `caption.txt`, `dm.json`, `meta.json`, `export/`).
 - `proposals/` : une liste de propositions datée par passage.
 - `data/` : `posts.csv`, `story_queue.csv`, `ledger.csv`, `dm_log.csv`, `followers.csv`.
+- `TODO.md` : les tâches en cours, dans l'ordre décidé avec l'utilisateur. La relire en début de session.
 - `lessons.md` : chaque correction de l'utilisateur, avec ses mots exacts et la règle qui en découle.
 - `growth_log.md` : revue du lundi.
 - `routine/PROMPT.md` : consignes de la routine toutes les 4 h.
