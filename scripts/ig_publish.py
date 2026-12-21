@@ -94,7 +94,7 @@ def find_account():
         else:
             print(f"Page « {pg.get('name')} » : aucun compte Instagram pro relié")
     if not found:
-        print("Aucun compte Instagram trouvé. Relie @hexa.actu (compte pro) à une Page Facebook, "
+        print("Aucun compte Instagram trouvé. Relie @hex_actu (compte pro) à une Page Facebook, "
               "et vérifie que le jeton a pages_show_list, pages_read_engagement et instagram_basic.")
 
 

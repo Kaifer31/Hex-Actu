@@ -118,7 +118,7 @@ def cmd_queue_add(a):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Suivi des posts @hexa.actu")
+    p = argparse.ArgumentParser(description="Suivi des posts @hex_actu")
     sub = p.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("add")
     s.add_argument("--slug", required=True)
