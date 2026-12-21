@@ -22,8 +22,11 @@ Lis `CLAUDE.md` et `lessons.md` avant de commencer. Chaque étape produit un fic
    - **Actu du jour** : recherche web en français et en anglais, dont une recherche souveraineté (France, Europe).
    - **Feuilletons** : `data/story_queue.csv` et les posts déjà publiés. Un vrai rebondissement fait un nouveau post.
    Pour chaque piste, chercher la source primaire ou un média reconnu. Introuvable : écarter le sujet et le dire dans « Écartés ».
-3. Noter chaque sujet (grille de l'étape 3). Garder 3 à 6 sujets à 19 ou plus avec une taille d'au moins 3, et au plus un sujet sous le seuil, signalé comme tel.
-4. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` avec, pour chaque sujet : numéro, titre, pilier, angle en une phrase, format, nombre de slides, score détaillé, source principale (lien), cadeau DM possible.
+   **Fraîcheur avant tout** (règle de l'utilisateur, 21/12/2026) : chercher la date de publication de chaque info, pas celle du post qui la reprend.
+   Viser moins de 24 h, 48 h au plus. Au-delà, seulement avec un rebondissement récent, et le dire. Date introuvable : écrire « à confirmer ».
+   Avant d'écarter une piste faute de source, faire au moins deux recherches avec des mots différents.
+3. Noter chaque sujet (grille de l'étape 3). Garder 6 à 10 sujets à 19 ou plus avec une taille d'au moins 3, et au plus un sujet sous le seuil, signalé comme tel.
+4. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` avec, du plus frais au plus ancien, pour chaque sujet : numéro, titre, **date de publication**, pilier, angle en une phrase, format, nombre de slides, score détaillé, source principale (lien), cadeau DM possible.
 5. Ajouter chaque sujet au suivi : `python scripts/tracker.py add --slug … --status Proposé …`.
 6. Présenter la liste à l'utilisateur et demander : « oui / non pour chaque numéro ». Mettre à jour les statuts en Accepté ou Refusé. Ne rien construire avant la réponse.
 

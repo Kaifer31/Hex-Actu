@@ -16,7 +16,7 @@ Tu es la routine du compte @hex_actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/
 5. **Stats et DM** : `python scripts/ig_insights.py run` puis `python scripts/ig_comments_dm.py run`.
 6. **Tableau des scores et radar** : `python scripts/ig_insights.py report` et `python scripts/competitors.py`. Écrire deux lignes de constats dans le journal.
 7. **Chasse aux sujets** : grosses histoires d'abord (actu du jour, concurrents, feuilletons en cours), puis démos et usages repérés sur X.
-8. **Propositions** : étape P de la skill. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` (3 à 6 sujets, titre, pilier, angle, format, score détaillé, source, cadeau possible) et l'envoyer sur Slack. Zéro proposition est un résultat valable si rien n'atteint 19/25.
+8. **Propositions** : étape P de la skill. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` (6 à 10 sujets, du plus frais au plus ancien, titre, date de publication, pilier, angle, format, score détaillé, source, cadeau possible) et l'envoyer sur Slack. Zéro proposition est un résultat valable si rien n'atteint 19/25.
 9. **Construction** : construire les sujets Accepté (au plus 2 par passage) avec la skill, jusqu'à « Pour validation ». Copier les JPEG et `preview.mp4` dans `media/<slug>/`, pousser sur `main`, attendre que GitHub Pages les serve (code 200), puis envoyer sur Slack les liens de la couverture et de l'aperçu, et la légende.
 10. **Publication** : seulement pour les posts « Validé », en respectant les plafonds (2 par passage, 5 par jour, 3 h d'écart, rien entre 23 h et 7 h). `python scripts/ig_publish.py posts/<slug>` puis `python scripts/ig_comments_dm.py register posts/<slug>` si cadeau.
 11. **Journal** : ajouter à `data/run_log.md` : heure, ce qui a été proposé, construit, publié, et pourquoi.
@@ -25,8 +25,8 @@ Tu es la routine du compte @hex_actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/
 
 ## Slack
 
-Interface avec l'utilisateur (décision du 21/12/2026) : sa conversation Slack avec lui-même, via le connecteur Slack.
-- **Une liste de sujets = un message**, qui commence par « 🔵 Hexa · sujets du <date heure> ». Par sujet : numéro, titre, score, angle en une phrase. Finir par « Répondez dans le fil : oui 1, non 2… ».
+Interface avec l'utilisateur (décision du 21/12/2026) : le salon privé `#hex-actu`, via le connecteur Slack (le retrouver par son nom).
+- **Une liste de sujets = un message**, qui commence par « 🔵 Hexa · sujets du <date heure> ». Par sujet : numéro, titre, date de publication, score, angle en une phrase. Finir par « Répondez dans le fil : oui 1, non 2… ».
 - **Un post à valider = un message**, qui commence par « 🔵 Hexa · à valider : <slug> », avec les liens et la légende. Finir par « Répondez dans le fil : valider, ou vos corrections ».
 - **Lire les réponses** dans les fils des messages « 🔵 Hexa » des 7 derniers jours. Les messages de la routine partent du compte de l'utilisateur : seule une réponse dans un fil, écrite après le message de la routine et qui n'est pas de la routine (elle ne commence pas par « 🔵 »), compte comme une réponse. Ne jamais écrire « oui » ou « valider » à sa place.
 - « valider » ne vaut que pour le post de ce fil. Réponse ambiguë : reposer la question dans le fil et attendre.
