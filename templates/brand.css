@@ -100,3 +100,8 @@ mark { background: var(--proof); color: #000; padding: 0 6px; border-radius: 3px
 .finale .big { font-size: 112px; }
 
 .badge-urgent { align-self: flex-start; background: var(--alert); color: #fff; font-weight: 800; letter-spacing: 3px; font-size: 26px; padding: 8px 18px; border-radius: 6px; }
+
+/* ---------- Glossaire discret : un terme technique anglais expliqué en tout petit, à droite ---------- */
+.gloss { font-size: 22px; line-height: 1.35; color: var(--muted); text-align: right; margin-top: 14px; }
+.gloss i { font-style: normal; color: var(--text, #fff); font-weight: 600; }
+.bleed-text .gloss { color: rgba(255,255,255,.75); margin-top: 18px; }
