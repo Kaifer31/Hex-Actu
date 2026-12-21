@@ -136,7 +136,7 @@ Référence : les gros comptes d'actu IA sur Instagram (par exemple Evolving AI)
 
 - **Couverture (épurée, retour du 21/12/2026) :** trois éléments seulement : une vraie photo plein écran, nette et d'au moins 1080 × 1350 px (render.py signale « image floue » sinon : chercher l'original en haute définition), le titre en Anton majuscules, et le vrai logo (`templates/logo.png`) avec `hex_actu` en haut à gauche. Pas de sous-titre, pas de ligne de marque, pas de « swipe ». Dégradé noir limité au bas, un seul mot en bleu, crédit photo discret en bas à droite.
 - **Titres :** une promesse ou un retournement, jamais une description. Le chiffre ou le mot choc en premier. 10 mots maximum sur la couverture (3 à 4 lignes). Écrire 5 titres et garder le meilleur.
-- **Slides intérieures :** une phrase courte en haut (2 lignes max), une vraie image en dessous. Au moins un tweet ou une réaction réelle (capture X en mode sombre, avec les compteurs), une capture de la source avec la phrase clé surlignée en jaune, un graphique si l'histoire a des chiffres.
+- **Slides intérieures (mise en page adoptée le 21/12/2026) :** une vraie image en haut, la phrase en dessous (4 lignes max) : `slide lab`, `.stage` et `.tell` dans `brand.css`, modèle complet dans `examples/entrainement/2026-12-21-mistral-5/slides.html`. Au moins un tweet ou une réaction réelle (capture X en mode sombre, avec les compteurs), une capture de la source avec la phrase clé surlignée en jaune, un graphique si l'histoire a des chiffres.
 - **Captures :** prises en largeur téléphone (400 à 560 px) pour que le texte reste lisible.
 - **Captures et graphiques :** toujours dans `<div class="media fit">`, pour ne rien rogner. `<div class="media">` (recadrage) seulement pour les photos.
 - **Zone réservée :** aucun texte dans les 150 px du bas (source et numéro de slide seulement).
@@ -167,9 +167,9 @@ dans notre ton d'actu professionnel :
 - **Relier au lecteur** : au moins une slide sur deux dit ce que ça change pour lui (son travail, ses données, ses outils).
 - **Faire parler les autres** : introduire la réaction ou le chiffre par qui le dit. Structures à réécrire à notre façon :
   « Ce qui inquiète : si …, alors … », « [Qui il est] prévient : … », « Un point fait consensus : … ».
-- **Partir de l'image** (à l'essai, 21/12) : la phrase parle de ce qu'on voit et ajoute ce que l'image ne dit pas. « 0,2 point : c'est tout ce qui sépare… » plutôt que « Sur l'indice X, A fait 40,4 contre 40,6 ».
-- **Finir sur le contraste** (à l'essai, 21/12) : deux temps, la seconde partie renverse ou mesure la première. « Une seule carte suffit. Mais une carte de data center, pas celle de votre PC. »
-- **Laisser une porte ouverte** (à l'essai, 21/12) : la couverture ou la slide annonce un « mais » que la suivante explique. « Mistral talonne DeepSeek. Mais pas tout seul. »
+- **Partir de l'image** (approuvé le 21/12) : la phrase parle de ce qu'on voit et ajoute ce que l'image ne dit pas. « 0,2 point : c'est tout ce qui sépare… » plutôt que « Sur l'indice X, A fait 40,4 contre 40,6 ».
+- **Finir sur le contraste** (approuvé le 21/12) : deux temps, la seconde partie renverse ou mesure la première. « Une seule carte suffit. Mais une carte de data center, pas celle de votre PC. »
+- **Laisser une porte ouverte** (approuvé le 21/12) : la couverture ou la slide annonce un « mais » que la suivante explique. « Mistral talonne DeepSeek. Mais pas tout seul. »
 - **Mise en avant** : `<b>` s'affiche en bleu, donc **un seul groupe de mots par slide** (2 à 5 mots), celui qu'on lirait seul en survolant.
 - **Typographie** : espace insécable avant « ? », « ! », « : » dans les titres (`&nbsp;`), sinon le signe part seul à la ligne.
 - **Légende** : la phrase choc en première ligne, puis 3 à 5 points « > fait », puis ce que ça change.
