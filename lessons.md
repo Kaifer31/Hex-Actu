@@ -27,3 +27,5 @@ Format : date · slug · tes mots exacts · ce qui n'allait pas · nouvelle règ
 - 21/12/2026 · sites bloqués · « Pour savoir si un site est autorisé ou pas tu me donnes au lieu de dire non direct » · des sources étaient abandonnées parce que le site était bloqué · règle : donner la liste des sites à autoriser, en une demande avec la raison de chacun · étape : skill carrousel-hexa, étape 4.
 
 - 21/12/2026 · messages Slack · « Quand tu m'envoies sur slack envoies moi l'aperçu vidéo c'est plus simple et moins de texte j'arrive pas à tout lire soit plus concis » · les messages de validation contenaient toute la légende et des détails, sans vidéo · règle : la vidéo, le titre, « valider ou corrections ? », rien de plus · étape : routine/PROMPT.md, section Slack.
+
+- 21/12/2026 · notifications Slack · « pourquoi sur slack tu réponds avec mon profil ça fait que j'ai pas les notifs » · le connecteur écrit au nom de l'utilisateur · règle : tous les envois passent par le bot Hexa (`scripts/slack.py`) · étape : routine/PROMPT.md, section Slack.
