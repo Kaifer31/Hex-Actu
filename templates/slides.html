@@ -2,71 +2,132 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Carrousel @hexa.actu</title>
+<title>Carrousel @hex_actu</title>
 <link rel="stylesheet" href="brand.css">
 </head>
 <body>
-<!-- Une <section class="slide"> par slide, dans l'ordre. Max 10. Remplacer tous les {{…}}.
-     Chaque élément de texte doit rester dans .content : render.py signale tout débordement. -->
+<!-- Une <section class="slide"> par slide, dans l'ordre : 2 à 10 slides. Remplacer tous les {{…}}.
+     Garder les modèles utiles, supprimer les autres, en dupliquer si besoin.
+     Tout texte reste dans .content (render.py signale un débordement ou une police manquante).
+     Un seul mot ou groupe de mots en bleu par slide : <em> dans les titres Anton, <b> dans les phrases.
+     Pas de bleu sur une slide qui porte le badge URGENT. -->
 
-<!-- COUVERTURE -->
-<section class="slide" data-type="cover">
-  <div class="content">
-    <img class="hero" src="{{image_couverture}}" alt="" style="height:560px;">
-    <div class="kicker">{{pilier}}</div>
-    <h1>{{titre_debut}} <span class="accent">{{phrase_cle}}</span> {{titre_fin}}</h1>
+<!-- COUVERTURE : épurée. Une vraie photo nette (au moins 1080 × 1350 px), un titre court, le logo. Rien d'autre.
+     Titre : 10 mots maximum, 3 à 4 lignes, le chiffre ou le mot choc en premier, un seul mot en bleu (<em>). -->
+<section class="slide cover">
+  <img class="bleed" src="{{photo_couverture}}" alt="">
+  <div class="fade"></div>
+  <div class="cover-id"><img class="logo" src="logo.png" alt="">hex_actu</div>
+  <div class="credit">Photo : {{credit_photo}}</div>
+  <div class="content bleed-text">
+    <h1 class="big">{{titre_debut}} <em>{{mot_cle}}</em> {{titre_fin}}</h1>
   </div>
-  <div class="footer"><span class="handle">@hexa.actu</span><span>Swipe →</span></div>
 </section>
 
-<!-- TEXTE + VISUEL -->
-<section class="slide" data-type="texte">
+<!-- PHRASE + VISUEL : une information complète en 2 lignes max, puis une photo.
+     Pour un graphique, utiliser <div class="media fit"> : rien n'est rogné. -->
+<section class="slide">
   <div class="content">
-    <img class="hero" src="{{image}}" alt="" style="height:520px;">
-    <div class="band"><p>{{phrase_1}} <span class="accent">{{mot_cle}}</span> {{phrase_2}}</p></div>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
+    <p class="say">{{phrase_debut}} <b>{{chiffre_ou_mot_cle}}</b>{{phrase_fin}}</p>
+    <div class="media"><img src="{{image}}" alt=""></div>
   </div>
-  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+  <div class="src">{{source_courte}}</div>
+  <div class="num">{{n}}/{{total}}</div>
 </section>
 
-<!-- CAPTURE (preuve) + NOTRE COUCHE (obligatoire, règle anti-agrégateur) -->
-<section class="slide" data-type="capture">
+<!-- CAPTURE (tweet en mode sombre, page de la source) : la phrase au-dessus est notre couche, obligatoire -->
+<section class="slide">
   <div class="content">
-    <div class="kicker">{{source}}</div>
-    <img class="capture" src="{{capture}}" alt="">
-    <p class="note">{{notre_explication_contexte_angle_fr}}</p>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
+    <p class="say">{{notre_explication}} <b>{{mot_cle}}</b>{{fin}}</p>
+    <div class="media fit"><img src="{{capture}}" alt=""></div>
   </div>
-  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+  <div class="src">Capture : {{source}}</div>
+  <div class="num">{{n}}/{{total}}</div>
 </section>
 
-<!-- CHIFFRE -->
-<section class="slide" data-type="chiffre">
+<!-- CITATION DE LA SOURCE : texte mot pour mot, phrase clé surlignée en jaune -->
+<section class="slide">
   <div class="content">
-    <div class="big">{{chiffre}}</div>
-    <p>{{ce_que_ca_veut_dire}}</p>
-    <p class="src">Source : {{source_courte}}</p>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
+    <p class="say">{{ce_que_dit_la_source}} <b>{{mot_cle}}</b>{{fin}}</p>
+    <blockquote class="quote">{{citation_debut}} <mark>{{phrase_cle}}</mark> {{citation_fin}}</blockquote>
   </div>
-  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+  <div class="src">Source : {{source}}</div>
+  <div class="num">{{n}}/{{total}}</div>
 </section>
 
-<!-- CADEAU (avant-dernière) -->
-<section class="slide" data-type="cadeau">
+<!-- CHIFFRE CLÉ -->
+<section class="slide">
   <div class="content">
-    <div class="kicker">Cadeau</div>
-    <h2>Commente <span class="accent">{{MOT}}</span></h2>
-    <p>et on t'envoie {{cadeau}} en message privé.</p>
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
+    <div class="figure">
+      <div class="value">{{chiffre}}</div>
+      <p class="say">{{ce_que_ca_veut_dire}}</p>
+    </div>
+  </div>
+  <div class="src">Source : {{source}}</div>
+  <div class="num">{{n}}/{{total}}</div>
+</section>
+
+<!-- FICHE TECHNIQUE (registre spécialisé) : 3 à 5 lignes, chaque terme expliqué -->
+<section class="slide">
+  <div class="content">
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
+    <p class="say">La fiche technique, <b>en 30 secondes</b>.</p>
+    <div class="spec">
+      <div>{{terme_1}}<small>{{explication_1}}</small></div>
+      <div>{{terme_2}}<small>{{explication_2}}</small></div>
+      <div>{{terme_3}}<small>{{explication_3}}</small></div>
+    </div>
+  </div>
+  <div class="src">Sources : {{sources}}</div>
+  <div class="num">{{n}}/{{total}}</div>
+</section>
+
+<!-- PHOTO + TITRE : une personne ou une scène réelle, une phrase en Anton -->
+<section class="slide photo">
+  <img class="bleed" src="{{photo}}" alt="">
+  <div class="fade"></div>
+  <div class="credit">Photo : {{credit_photo}}</div>
+  <div class="content bleed-text">
+    <h2 class="big">{{phrase_debut}} <em>{{mot_cle}}</em>{{phrase_fin}}</h2>
+  </div>
+  <div class="num">{{n}}/{{total}}</div>
+</section>
+
+<!-- CE QU'IL FAUT RETENIR : quand l'histoire contient des chiffres -->
+<section class="slide">
+  <div class="content">
+    <div class="handle"><img class="logo" src="logo.png" alt="">hex_actu</div>
+    <p class="say">Ce qu'il faut <b>retenir</b>.</p>
+    <ul class="takeaways">
+      <li>{{point_1}}</li>
+      <li>{{point_2}}</li>
+      <li>{{point_3}}</li>
+    </ul>
+  </div>
+  <div class="num">{{n}}/{{total}}</div>
+</section>
+
+<!-- CADEAU (avant-dernière, si le post a un DM) -->
+<section class="slide">
+  <div class="content center">
+    <h2 class="big">Commentez <em>{{MOT}}</em></h2>
+    <p class="text">Vous recevrez {{cadeau}} en message privé.</p>
     <p class="note">Message automatique.</p>
   </div>
-  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+  <div class="num">{{n}}/{{total}}</div>
 </section>
 
-<!-- FINALE -->
-<section class="slide" data-type="finale">
-  <div class="content">
-    <h2>{{question_ouverte_neutre}}</h2>
-    <p class="note">L'IA va vite. On t'explique.</p>
-    <p>Suivez <span class="accent">@hexa.actu</span>. {{signature}}</p>
+<!-- FINALE : question ouverte et neutre, puis la signature (alterner les deux formules de brand.json) -->
+<section class="slide finale">
+  <div class="content center">
+    <h2 class="big">{{question_debut}} <em>{{mot_cle}}</em> {{question_fin}}</h2>
+    <p class="cta">Donnez votre avis en commentaire.<br><b>Suivez @hex_actu.</b> {{signature}}</p>
   </div>
-  <div class="footer"><span class="handle">@hexa.actu</span><span>{{n}}/{{total}}</span></div>
+  <div class="num">{{n}}/{{total}}</div>
 </section>
 
 </body>

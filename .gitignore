@@ -2,3 +2,4 @@
 __pycache__/
 posts/*/export/
 .venv/
+data/watch/

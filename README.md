@@ -1,4 +1,4 @@
-# @hexa.actu — kit Claude Code
+# @hex_actu — kit Claude Code
 
 Compte Instagram de carrousels d'actu IA en français, construit et publié par Claude Code via l'API officielle d'Instagram. Rien n'est publié sans ta validation.
 
@@ -12,7 +12,7 @@ Compte Instagram de carrousels d'actu IA en français, construit et publié par 
 
 ### 1. Ce que tu fais toi-même
 
-1. **Compte Instagram** : crée `@hexa.actu`, passe-le en compte professionnel (Créateur ou Entreprise). L'API ne marche pas sur un compte perso.
+1. **Compte Instagram** : crée `@hex_actu`, passe-le en compte professionnel (Créateur ou Entreprise). L'API ne marche pas sur un compte perso.
 2. **Compte développeur Meta** : sur developers.facebook.com, inscris-toi avec ton compte Facebook.
 3. **Appli Meta** : « Créer une appli », type **Business**. Ajoute le produit **Instagram**, configuration **« API setup with Unified login »** (les nouvelles applis n'ont plus « Instagram login »). Pas besoin de Page Facebook.
 4. **Permissions** : `instagram_basic`, `instagram_content_publish`, `instagram_manage_comments`, `instagram_manage_messages`, `instagram_manage_insights`.
