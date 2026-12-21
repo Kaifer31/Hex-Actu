@@ -2,7 +2,7 @@
 
 Ordre décidé avec l'utilisateur le 21/12/2026.
 
-1. **Valider la version réécrite du carrousel Mistral** (`examples/posts/2026-12-21-mistral-5-v4-ecriture/`), écrite avec les nouvelles règles d'écriture.
+1. ~~**Valider la version réécrite du carrousel Mistral**~~ fait le 21/12/2026 : ce sera le premier post (`posts/2026-12-21-mistral-5/`). Validée la version réécrite du carrousel Mistral (`examples/posts/2026-12-21-mistral-5-v4-ecriture/`), écrite avec les nouvelles règles d'écriture.
 2. **Publier le premier vrai post** : sujet via `make:` ou liste de propositions, validation de l'utilisateur, puis publication.
    Au premier commentaire, tester l'envoi des DM automatiques (`scripts/ig_comments_dm.py run`), jamais testé avec le jeton Unified Login.
 3. **Après le premier post : formaliser tout le pipeline** pour qu'il soit complet et corresponde à la vidéo de référence
