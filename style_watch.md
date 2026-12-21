@@ -4,6 +4,23 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Veille du 21/12/2026, 22 h 17 (5 comptes, 125 posts dont 71 carrousels ; angle : les posts du jour)
+
+Ce qui marche :
+- **Le classement « × médiane » cache les posts frais.** Un post de 13 h (agents d'OpenAI, 9 501 likes) n'est qu'à 0,9 ×, un post de 9 h (Declaude, 8 506 likes) à 0,8 ×. Pour juger une info du jour, regarder les likes par heure : environ 700 et 900 ici.
+- **evolving.ai n'est pas instantané** : le mariage des agents est sorti chez eux le lendemain du rapport d'OpenAI. On peut être aussi rapides. https://www.instagram.com/p/DhNAfUWDHOo/
+- **La source officielle arrive dès la slide 2**, avec une flèche qui dit qui parle (« chercheur en sécurité chez OpenAI »), puis le récit jour par jour, puis une réaction, puis une image drôle.
+- **Polémique = réactions rangées, puis le texte d'origine surligné.** Déclencheur, critiques, dessin, extrait de l'annonce. https://www.instagram.com/p/DhNgT9bDBy-/
+
+Écriture : titre = sujet + action + détail absurde, sans adjectif. Slide 2 = qui a dit quoi, et quand.
+Catégories : « le récit jour par jour » (17 décembre, 19 décembre…), qu'on n'a pas encore fait.
+À éviter : leur couverture dit « deux agents se sont mariés », alors que les textes parlent d'un mariage de groupe. Et leurs slides de tweets n'ont aucun commentaire : chez nous, une phrase d'explication sur chacune.
+À tester chez nous :
+1. Le récit jour par jour sur le sujet des agents d'OpenAI (format La preuve).
+2. L'étiquette fléchée « qui parle » au-dessus des captures.
+3. Une mesure « likes par heure » dans `scripts/competitors.py`.
+Images IA à générer : aucune.
+
 ## Veille du 21/12/2026, 20 h 40 (10 min, 5 comptes, 71 carrousels)
 
 Priorité : l'écriture. Notre texte actuel est juste mais sec : il empile des faits comme une dépêche
