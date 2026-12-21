@@ -1,4 +1,4 @@
-"""Publication d'un carrousel via l'API officielle d'Instagram (Instagram API with Instagram Login).
+"""Publication d'un carrousel via l'API officielle d'Instagram (Instagram API with Facebook Login, graph.facebook.com).
 
 Étapes (doc Meta « Content Publishing », vérifiée en déc. 2026) :
   1. POST /<IG_ID>/media  image_url=<URL publique JPEG>, is_carousel_item=true   (une fois par slide, max 10)
@@ -12,6 +12,7 @@ PUBLIC_MEDIA_BASE_URL + /<slug>/<NN>.jpg. Voir README (GitHub Pages, Cloudflare 
 Le script copie les JPEG dans PUBLIC_MEDIA_DIR si défini (dossier synchronisé avec l'hébergement).
 
 Usage :
+  python scripts/ig_publish.py --find-account          trouve IG_USER_ID (compte Instagram relié à ta Page Facebook)
   python scripts/ig_publish.py --check                 vérifie la configuration (sans rien publier)
   python scripts/ig_publish.py posts/<slug> --dry-run   liste les problèmes, ne publie rien
   python scripts/ig_publish.py posts/<slug>            publie (uniquement après « valider »)
@@ -24,7 +25,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from common import DATA, ig_request, env, read_csv, append_csv
+from common import API_BASE, DATA, account, ig_request, env, read_csv, append_csv
 import tracker
 
 LEDGER = DATA / "ledger.csv"
@@ -81,12 +82,29 @@ def cadence_problems():
     return out
 
 
+def find_account():
+    """Liste les Pages Facebook du jeton et le compte Instagram relié à chacune (sans afficher de jeton)."""
+    pages = ig_request("GET", "me/accounts", params={"fields": "id,name,instagram_business_account{id,username}"})
+    found = False
+    for pg in pages.get("data", []):
+        iga = pg.get("instagram_business_account")
+        if iga:
+            found = True
+            print(f"Page « {pg.get('name')} » -> @{iga.get('username')} : IG_USER_ID={iga.get('id')}")
+        else:
+            print(f"Page « {pg.get('name')} » : aucun compte Instagram pro relié")
+    if not found:
+        print("Aucun compte Instagram trouvé. Relie @hexa.actu (compte pro) à une Page Facebook, "
+              "et vérifie que le jeton a pages_show_list, pages_read_engagement et instagram_basic.")
+
+
 def check():
     ig_id = env("IG_USER_ID")
     env("IG_ACCESS_TOKEN")
     base = env("PUBLIC_MEDIA_BASE_URL")
+    print(f"API : {API_BASE}")
     print(f"IG_USER_ID présent, jeton présent (non affiché), médias publics : {base}")
-    me = ig_request("GET", "me", params={"fields": "user_id,username,followers_count"})
+    me = account("username,followers_count")
     print(f"Compte connecté : @{me.get('username')} ({me.get('followers_count')} abonnés)")
     lim = ig_request("GET", f"{ig_id}/content_publishing_limit", params={"fields": "config,quota_usage"})
     print(f"Quota de publication : {lim}")  # TODO : vérifier les champs exacts renvoyés
@@ -165,7 +183,7 @@ def publish(post: Path):
             time.sleep(120)
 
     info = ig_request("GET", media_id, params={"fields": "permalink,timestamp"})
-    me = ig_request("GET", "me", params={"fields": "followers_count"})
+    me = account("followers_count")
     append_csv(LEDGER, {"slug": post.name, "step": "published", "media_id": media_id,
                         "at": datetime.now().isoformat(timespec="seconds")}, LEDGER_FIELDS)
     tracker.cmd_set(argparse.Namespace(slug=post.name, pairs=[
@@ -181,7 +199,11 @@ def main():
     ap.add_argument("post_dir", nargs="?")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--find-account", action="store_true")
     a = ap.parse_args()
+    if a.find_account:
+        find_account()
+        return 0
     if a.check:
         check()
         return 0
