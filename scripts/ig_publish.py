@@ -26,6 +26,7 @@ from datetime import datetime
 from pathlib import Path
 
 from common import API_BASE, DATA, account, ig_request, env, read_csv, append_csv
+import fact_gate
 import tracker
 
 LEDGER = DATA / "ledger.csv"
@@ -52,6 +53,7 @@ def problems(post: Path, require_validated=True):
         out.append("render.py a signalé des débordements")
     if not (post / "facts.md").exists():
         out.append("facts.md manquant (fact-check obligatoire)")
+    out += fact_gate.gate_problems(post)
     row = tracker.find(tracker.load(), post.name)
     if not row:
         out.append("post absent du suivi")
@@ -68,12 +70,25 @@ def problems(post: Path, require_validated=True):
     return out, jpgs
 
 
-def cadence_problems():
+def replaced_problem(old_slug):
+    """Un post de remplacement ne part que si l'ancien n'est plus en ligne."""
+    row = tracker.find(tracker.load(), old_slug)
+    if not row or not row.get("media_id"):
+        return f"post remplacé introuvable dans le suivi : {old_slug}"
+    recent = ig_request("GET", f"{env('IG_USER_ID')}/media", params={"fields": "id", "limit": 50}).get("data", [])
+    if any(m["id"] == row["media_id"] for m in recent):
+        return f"l'ancien post est encore en ligne : le supprimer dans l'appli ({row.get('instagram_url')})"
+    return None
+
+
+def cadence_problems(replaces=None):
+    """replaces : slug du post supprimé que celui-ci remplace, ignoré pour l'écart de 3 h."""
     now = datetime.now()
     out = []
     if now.hour >= QUIET_START or now.hour < QUIET_END:
         out.append("plage de nuit : pas de publication entre 23 h et 7 h")
-    published = [datetime.fromisoformat(r["at"]) for r in read_csv(LEDGER) if r["step"] == "published"]
+    published = [datetime.fromisoformat(r["at"]) for r in read_csv(LEDGER)
+                 if r["step"] == "published" and r["slug"] != replaces]
     today = [t for t in published if t.date() == now.date()]
     if len(today) >= MAX_PER_DAY:
         out.append(f"déjà {len(today)} posts aujourd'hui (max {MAX_PER_DAY})")
@@ -136,7 +151,11 @@ def publish(post: Path):
     ig_id = env("IG_USER_ID")
     base = env("PUBLIC_MEDIA_BASE_URL").rstrip("/")
     issues, jpgs = problems(post)
-    issues += cadence_problems()
+    meta_path = post / "meta.json"
+    old = json.loads(meta_path.read_text(encoding="utf-8")).get("replaces") if meta_path.exists() else None
+    issues += cadence_problems(old)
+    if old and not issues:
+        issues += [p for p in [replaced_problem(old)] if p]
     if issues:
         print("Publication refusée :")
         for i in issues:

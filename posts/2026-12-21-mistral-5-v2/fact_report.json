@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-21T22:32:10",
+ "empreinte": "588cab35c3b68996d8e4086169dde4fadb76b4d3393fe53a88ca287615d33081",
+ "sources": [
+  {
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "2f15017f58a15935e07dfe5c357c87bbefef80215a35c59d5272442215fd811b"
+  },
+  {
+   "url": "https://mistral.ai/news/mistral-5/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "20c2eb51ae48d80e4191d10fdb2384b58a6b3bdddc854b4cb987849fea241ead"
+  },
+  {
+   "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "7d072359289784fde6684df98db0d3db0b36053268c49ebb3bc904c4574a17da"
+  },
+  {
+   "url": "https://forklog.com/en/mistral-ai-unveils-two-fifth-generation-models-with-nvidia-collaboration/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "4d1ee7eb5f288c71a9e5badde7adac6a1128b6599b4b96851c99d0db542f04a2"
+  },
+  {
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "474306fc4ae8a5559ad703ddeda9353d6e4bac87f0514c625487e5798c1a93b4"
+  },
+  {
+   "url": "https://www.nvidia.com/en-us/data-center/technologies/hopper-architecture/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "5bb1b84bcb41cce31d98876b46ac39190bb1465fd96e7535034e9c3b2f2cf848"
+  }
+ ],
+ "problemes": []
+}

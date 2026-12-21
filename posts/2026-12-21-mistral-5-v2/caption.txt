@@ -1,0 +1,16 @@
+Mistral talonne DeepSeek. Mais pas tout seul.
+
+> 37 contre 38 pour DeepSeek V4.1 Flash sur l'indice d'Artificial Analysis (v5.1).
+> Hors de Chine, aucun modèle open-weight ne fait mieux.
+> Pre-training avec Nvidia, post-training par Mistral.
+> Gratuit, sauf pour les hébergeurs de modèles et les groupes à plus d'un milliard de dollars de chiffre d'affaires, qui doivent signer un accord.
+> Encore en preview.
+
+Un modèle créé avec un groupe américain : est-il encore français, selon vous ?
+
+Mise à jour : ce post remplace une version précédente, qui affirmait à tort que Mistral n'avait pas publié d'article de blog. Les scores ont aussi été actualisés.
+
+Sources : Mistral, Artificial Analysis, Hugging Face, Nvidia.
+Photos : Wikimedia Commons (CC0), Anders Eidesvik (CC BY-SA 4.0).
+
+#IA #Mistral #Nvidia #tech
