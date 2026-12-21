@@ -99,7 +99,7 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 
 ## Étape 10 — DM
 
-- Si cadeau : `dm.json` avec `keyword` (un mot, 3 à 12 lettres, absent de `tracker.py keywords`), `gift`, `url`, `message` (lien dans le texte + « Message automatique »). Ouvrir le lien et vérifier que le cadeau y est.
+- Si cadeau : `dm.json` avec `keyword` (un mot, 3 à 12 lettres, absent de `tracker.py keywords`), `gift`, `url`, `message` (lien dans le texte, sans mention « Message automatique » : retirée à la demande de l'utilisateur le 21/12/2026). Ouvrir le lien et vérifier que le cadeau y est.
 
 ## Étape 11 — Export
 

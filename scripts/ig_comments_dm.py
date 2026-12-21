@@ -52,8 +52,6 @@ def cmd_register(a):
     if any(r["keyword"] == kw for r in read_csv(ACTIVE)):
         raise SystemExit(f"Le mot-clé {kw} est déjà actif sur un autre post.")
     message = spec["message"].replace("{url}", spec["url"])
-    if "automatique" not in message.lower():
-        message += "\n\n(Message automatique)"
     append_csv(ACTIVE, {"slug": post.name, "media_id": row["media_id"], "keyword": kw, "message": message,
                         "registered_at": datetime.now().isoformat(timespec="minutes")}, ACTIVE_FIELDS)
     tracker.cmd_set(argparse.Namespace(slug=post.name, pairs=[f"keyword={kw}"]))
