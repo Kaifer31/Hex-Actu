@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: Anton; src: url("file:///usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #000; font-family: Inter, "Helvetica Neue", Arial, sans-serif; color: #fff; }
+.slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; background: #0B0D10; }
+.bleed { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,.78) 58%, #000 78%); }
+.brandline { display: flex; align-items: center; gap: 18px; justify-content: center; font-size: 22px; font-weight: 700; letter-spacing: 4px; color: #fff; }
+.brandline::before, .brandline::after { content: ""; height: 2px; width: 120px; background: rgba(255,255,255,.5); }
+.cover .content { position: absolute; left: 50px; right: 50px; bottom: 70px; text-align: center; }
+.kicker { font-size: 30px; font-weight: 700; letter-spacing: 3px; color: #4F7CFF; margin: 22px 0 6px; }
+.big { font-family: Anton, Impact, sans-serif; font-size: 104px; line-height: 1.02; text-transform: uppercase; letter-spacing: .5px; }
+.big em { font-style: normal; color: #4F7CFF; }
+.swipe { margin-top: 26px; font-size: 22px; font-weight: 700; letter-spacing: 3px; color: rgba(255,255,255,.85); }
+.credit { position: absolute; right: 24px; top: 20px; font-size: 16px; color: rgba(255,255,255,.75); text-shadow: 0 1px 3px #000; }
+.top { position: absolute; left: 60px; right: 60px; top: 60px; }
+.handle { display: flex; align-items: center; gap: 14px; font-size: 24px; font-weight: 700; margin-bottom: 34px; }
+.logo { width: 46px; height: 46px; border-radius: 50%; background: #4F7CFF; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 26px; }
+.say { font-size: 54px; line-height: 1.2; font-weight: 700; letter-spacing: -.5px; }
+.say b { color: #4F7CFF; }
+.media { position: absolute; left: 60px; right: 60px; bottom: 70px; border-radius: 22px; overflow: hidden; background: #15181D; }
+.media img { display: block; width: 100%; }
+.src { position: absolute; left: 60px; bottom: 26px; font-size: 18px; color: #9AA0A8; }
+.num { position: absolute; right: 60px; bottom: 26px; font-size: 18px; color: #9AA0A8; }
+.photo .content { position: absolute; left: 60px; right: 60px; bottom: 90px; }
+.final { display: flex; flex-direction: column; justify-content: center; padding: 0 70px; background: #0B0D10; }
+.final .big { font-size: 112px; }
+.cta { margin-top: 50px; font-size: 40px; font-weight: 700; line-height: 1.35; }
+.cta span { color: #4F7CFF; }
+</style>
+
+<style>
+.spec { margin-top: 10px; display: grid; gap: 22px; }
+.spec div { background: #15181D; border: 2px solid #2a2f37; border-radius: 20px; padding: 26px 30px; font-size: 38px; font-weight: 700; line-height: 1.25; }
+.spec small { display: block; font-size: 24px; font-weight: 500; color: #9AA0A8; margin-top: 6px; }
+</style>
+
+</head>
+<body>
+<section class="slide cover">
+  <img class="bleed" src="assets/mensch-scene.jpg" style="object-position: center 5%">
+  <div class="fade"></div>
+  <div class="credit">Photo : Wikimedia Commons, CC0</div>
+  <div class="content">
+    <div class="brandline">HEXA.ACTU</div>
+    <div class="kicker">MISTRAL 5 FLASH</div>
+    <div class="big">422 Md de paramètres, 24 Md actifs. Et ça passe devant tout l'open-weight <em>US</em></div>
+    <div class="swipe">SWIPE →</div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top content"><div class="handle"><div class="logo">h</div>hexa.actu</div><div class="say">Release à la Mistral : <b>deux magnets</b>, zéro blog.</div></div>
+  <div class="media" style="bottom: 90px; left: 140px; right: 140px; border: 2px solid #2a2f37"><img src="assets/tweet-magnet.jpg"></div>
+  <div class="src">Post X de @MistralAI, 17 décembre</div><div class="num">2/7</div>
+</section>
+
+<section class="slide">
+  <div class="top content"><div class="handle"><div class="logo">h</div>hexa.actu</div><div class="say">Nouvelle frontière de Pareto : <b>le niveau de DeepSeek V4.1 Flash</b>, pour un coût un poil plus bas.</div></div>
+  <div class="media" style="bottom: 70px; left: 60px; right: 60px; border: 2px solid #2a2f37"><img src="assets/chart.jpg"></div>
+  <div class="src">Graphique : Mistral, indice Artificial Analysis</div><div class="num">3/7</div>
+</section>
+
+<section class="slide">
+  <div class="top content"><div class="handle"><div class="logo">h</div>hexa.actu</div><div class="say">La fiche technique, <b>en 30 secondes</b>.</div>
+    <div class="spec">
+      <div>Mixture of Experts<small>422 Md de paramètres, 24 Md utilisés par token</small></div>
+      <div>1 million de tokens<small>de fenêtre de contexte</small></div>
+      <div>Nano tient sur 1 GPU<small>95 Md de paramètres, un seul Nvidia Hopper</small></div>
+      <div>Licence MIT modifiée<small>accord requis au-delà d'1 Md $ de chiffre d'affaires</small></div>
+    </div>
+  </div>
+  <div class="src">Sources : annonce Mistral, fiche Hugging Face</div><div class="num">4/7</div>
+</section>
+
+<section class="slide">
+  <div class="top content"><div class="handle"><div class="logo">h</div>hexa.actu</div><div class="say">Pré-entraîné à deux, <b>avec l'équipe Nemotron de Nvidia</b>. Post-entraîné par Mistral.</div></div>
+  <div class="media" style="bottom: 520px; left: 60px; right: 60px; border: 2px solid #2a2f37"><img src="assets/receipt-nvidia.jpg"></div>
+  <div class="src">Capture : annonce officielle de Mistral</div><div class="num">5/7</div>
+</section>
+
+<section class="slide photo">
+  <img class="bleed" src="assets/jensen.jpg" style="object-position: center 15%">
+  <div class="fade"></div>
+  <div class="credit">Photo : Anders Eidesvik, CC BY-SA 4.0</div>
+  <div class="content"><div class="big" style="font-size: 96px">Pré-training : avec <em>Nvidia</em>. Post-training : Mistral.</div></div>
+  <div class="num" style="color:#ccc">6/7</div>
+</section>
+
+<section class="slide final">
+  <div class="content">
+    <div class="big">Post-entraîné par Mistral = modèle <em>français</em>&nbsp;?</div>
+    <div class="cta">Dis-le en commentaire.<br><span>Suis @hexa.actu</span> pour l'IA en 30 secondes.</div>
+  </div>
+  <div class="num">7/7</div>
+</section>
+</body>
+</html>

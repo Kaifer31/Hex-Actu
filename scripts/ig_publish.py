@@ -1,0 +1,208 @@
+"""Publication d'un carrousel via l'API officielle d'Instagram (Instagram API with Instagram Login).
+
+Étapes (doc Meta « Content Publishing », vérifiée en déc. 2026) :
+  1. POST /<IG_ID>/media  image_url=<URL publique JPEG>, is_carousel_item=true   (une fois par slide, max 10)
+  2. POST /<IG_ID>/media  media_type=CAROUSEL, children=<ids séparés par des virgules>, caption, [is_ai_generated=true]
+  3. GET  /<CONTAINER_ID>?fields=status_code   jusqu'à FINISHED (max ~5 min)
+  4. POST /<IG_ID>/media_publish  creation_id=<id du carrousel>
+Limite : GET /<IG_ID>/content_publishing_limit (la doc cite 50 ou 100 posts par 24 h selon les sections : TODO vérifier).
+
+Les images doivent être accessibles à une URL publique au moment de la publication :
+PUBLIC_MEDIA_BASE_URL + /<slug>/<NN>.jpg. Voir README (GitHub Pages, Cloudflare R2...).
+Le script copie les JPEG dans PUBLIC_MEDIA_DIR si défini (dossier synchronisé avec l'hébergement).
+
+Usage :
+  python scripts/ig_publish.py --check                 vérifie la configuration (sans rien publier)
+  python scripts/ig_publish.py posts/<slug> --dry-run   liste les problèmes, ne publie rien
+  python scripts/ig_publish.py posts/<slug>            publie (uniquement après « valider »)
+"""
+import argparse
+import json
+import shutil
+import sys
+import time
+from datetime import datetime
+from pathlib import Path
+
+from common import DATA, ig_request, env, read_csv, append_csv
+import tracker
+
+LEDGER = DATA / "ledger.csv"
+LEDGER_FIELDS = ["slug", "step", "container_id", "media_id", "at"]
+MAX_PER_DAY = 5
+MIN_GAP_H = 3
+QUIET_START, QUIET_END = 23, 7  # heure locale de la machine (mettre la machine à l'heure de Paris)
+
+
+def problems(post: Path, require_validated=True):
+    out = []
+    jpgs = sorted((post / "export").glob("[0-9][0-9].jpg"))
+    if not 2 <= len(jpgs) <= 10:
+        out.append(f"{len(jpgs)} slides JPEG (il en faut 2 à 10, lancer render.py)")
+    caption = post / "caption.txt"
+    if not caption.exists() or not caption.read_text(encoding="utf-8").strip():
+        out.append("caption.txt manquant ou vide")
+    elif len(caption.read_text(encoding="utf-8")) > 2200:
+        out.append("légende de plus de 2 200 caractères")
+    elif caption.read_text(encoding="utf-8").count("#") > 5:
+        out.append("plus de 5 hashtags")
+    report = post / "export" / "render_report.json"
+    if report.exists() and json.loads(report.read_text(encoding="utf-8")):
+        out.append("render.py a signalé des débordements")
+    if not (post / "facts.md").exists():
+        out.append("facts.md manquant (fact-check obligatoire)")
+    row = tracker.find(tracker.load(), post.name)
+    if not row:
+        out.append("post absent du suivi")
+    elif require_validated and row.get("status") != "Validé":
+        out.append(f"statut « {row.get('status')} » : seul un post « Validé » peut être publié")
+    if any(r["slug"] == post.name and r["step"] == "published" for r in read_csv(LEDGER)):
+        out.append("déjà publié selon ledger.csv")
+    dm = post / "dm.json"
+    if dm.exists():
+        spec = json.loads(dm.read_text(encoding="utf-8"))
+        for k in ("keyword", "url", "message"):
+            if not spec.get(k):
+                out.append(f"dm.json : champ {k} manquant")
+    return out, jpgs
+
+
+def cadence_problems():
+    now = datetime.now()
+    out = []
+    if now.hour >= QUIET_START or now.hour < QUIET_END:
+        out.append("plage de nuit : pas de publication entre 23 h et 7 h")
+    published = [datetime.fromisoformat(r["at"]) for r in read_csv(LEDGER) if r["step"] == "published"]
+    today = [t for t in published if t.date() == now.date()]
+    if len(today) >= MAX_PER_DAY:
+        out.append(f"déjà {len(today)} posts aujourd'hui (max {MAX_PER_DAY})")
+    if published and (now - max(published)).total_seconds() < MIN_GAP_H * 3600:
+        out.append(f"dernier post il y a moins de {MIN_GAP_H} h")
+    return out
+
+
+def check():
+    ig_id = env("IG_USER_ID")
+    env("IG_ACCESS_TOKEN")
+    base = env("PUBLIC_MEDIA_BASE_URL")
+    print(f"IG_USER_ID présent, jeton présent (non affiché), médias publics : {base}")
+    me = ig_request("GET", "me", params={"fields": "user_id,username,followers_count"})
+    print(f"Compte connecté : @{me.get('username')} ({me.get('followers_count')} abonnés)")
+    lim = ig_request("GET", f"{ig_id}/content_publishing_limit", params={"fields": "config,quota_usage"})
+    print(f"Quota de publication : {lim}")  # TODO : vérifier les champs exacts renvoyés
+
+
+def wait_finished(container_id, timeout=300):
+    start = time.time()
+    while time.time() - start < timeout:
+        st = ig_request("GET", container_id, params={"fields": "status_code"}).get("status_code")
+        if st == "FINISHED":
+            return
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Conteneur {container_id} : {st}")
+        time.sleep(20)
+    raise RuntimeError(f"Conteneur {container_id} pas prêt après {timeout} s")
+
+
+def already_live(caption_start):
+    """Vérifie si un post récent a la même légende (cas d'un essai qui a abouti malgré une erreur)."""
+    ig_id = env("IG_USER_ID")
+    recent = ig_request("GET", f"{ig_id}/media", params={"fields": "id,caption,permalink,timestamp", "limit": 10})
+    for m in recent.get("data", []):
+        if (m.get("caption") or "").startswith(caption_start):
+            return m
+    return None
+
+
+def publish(post: Path):
+    ig_id = env("IG_USER_ID")
+    base = env("PUBLIC_MEDIA_BASE_URL").rstrip("/")
+    issues, jpgs = problems(post)
+    issues += cadence_problems()
+    if issues:
+        print("Publication refusée :")
+        for i in issues:
+            print(f"  - {i}")
+        return 1
+
+    public_dir = env("PUBLIC_MEDIA_DIR", required=False)
+    if public_dir:
+        dest = Path(public_dir) / post.name
+        dest.mkdir(parents=True, exist_ok=True)
+        for j in jpgs:
+            shutil.copy2(j, dest / j.name)
+        print(f"JPEG copiés dans {dest} : vérifier que l'hébergement est à jour avant de continuer.")
+        # TODO : selon l'hébergement choisi, ajouter ici le git push ou l'envoi vers R2, puis attendre la mise en ligne.
+
+    caption = (post / "caption.txt").read_text(encoding="utf-8").strip()
+    meta = json.loads((post / "meta.json").read_text(encoding="utf-8")) if (post / "meta.json").exists() else {}
+
+    for attempt in range(1, 4):  # 3 tentatives sur environ 6 minutes
+        try:
+            live = already_live(caption[:80])
+            if live:
+                print(f"Déjà en ligne : {live.get('permalink')}")
+                media_id = live["id"]
+                break
+            children = []
+            for j in jpgs:
+                c = ig_request("POST", f"{ig_id}/media",
+                               params={"image_url": f"{base}/{post.name}/{j.name}", "is_carousel_item": "true"})
+                children.append(c["id"])
+            params = {"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption}
+            if meta.get("ai_generated"):
+                params["is_ai_generated"] = "true"  # sur le conteneur carrousel uniquement
+            carousel = ig_request("POST", f"{ig_id}/media", params=params)
+            append_csv(LEDGER, {"slug": post.name, "step": "container", "container_id": carousel["id"],
+                                "at": datetime.now().isoformat(timespec="seconds")}, LEDGER_FIELDS)
+            wait_finished(carousel["id"])
+            media_id = ig_request("POST", f"{ig_id}/media_publish", params={"creation_id": carousel["id"]})["id"]
+            break
+        except RuntimeError as e:
+            print(f"Tentative {attempt} échouée : {e}")
+            if attempt == 3:
+                return 1
+            time.sleep(120)
+
+    info = ig_request("GET", media_id, params={"fields": "permalink,timestamp"})
+    me = ig_request("GET", "me", params={"fields": "followers_count"})
+    append_csv(LEDGER, {"slug": post.name, "step": "published", "media_id": media_id,
+                        "at": datetime.now().isoformat(timespec="seconds")}, LEDGER_FIELDS)
+    tracker.cmd_set(argparse.Namespace(slug=post.name, pairs=[
+        f"media_id={media_id}", f"instagram_url={info.get('permalink','')}",
+        f"posted_at={info.get('timestamp','')}", f"followers_at_post={me.get('followers_count','')}"]))
+    tracker.cmd_status(argparse.Namespace(slug=post.name, status="Publié"))
+    print(f"Publié : {info.get('permalink')}")
+    return 0
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("post_dir", nargs="?")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--check", action="store_true")
+    a = ap.parse_args()
+    if a.check:
+        check()
+        return 0
+    if not a.post_dir:
+        ap.error("indiquer posts/<slug>")
+    post = Path(a.post_dir)
+    if a.dry_run:
+        issues, jpgs = problems(post, require_validated=False)
+        print(f"{len(jpgs)} slides JPEG trouvées.")
+        cad = cadence_problems()
+        if cad:
+            print("Cadence (info) :", "; ".join(cad))
+        if issues:
+            print("Problèmes :")
+            for i in issues:
+                print(f"  - {i}")
+            return 1
+        print("Essai à blanc OK : prêt à publier après validation.")
+        return 0
+    return publish(post)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,147 @@
+---
+name: carrousel-hexa
+description: Construit un carrousel Instagram @hexa.actu de A à Z (recherche sourcée, slides HTML, rendu, légende, DM) à partir d'un sujet donné (« make: … ») ou d'une proposition acceptée, puis le passe en validation. À utiliser pour tout nouveau post, toute modification de post et toute liste de propositions (« propose »).
+---
+
+# Carrousel @hexa.actu
+
+Lis `CLAUDE.md` et `lessons.md` avant de commencer. Chaque étape produit un fichier vérifiable dans `posts/<slug>/`.
+
+## Points d'entrée
+
+- `make: <lien, post ou sujet>` → mode sujet donné : étapes 1 à 12.
+- `propose` → mode propositions : étape P, puis attendre les réponses. Pour chaque sujet accepté : étapes 1 à 12.
+- `modif: <slug> <changements>` → étape 13.
+- `valider <slug>` → étape 14.
+
+## Étape P — Propositions
+
+1. Lancer `python scripts/tracker.py keywords` et lire `data/posts.csv` (14 derniers jours) pour éviter les doublons.
+2. Chercher les sujets : actu du jour (web), comptes concurrents (`scripts/competitors.py`), posts X qui montent (`scripts/x_reactions.py`), feuilletons en cours dans `data/story_queue.csv`.
+3. Noter chaque sujet (grille de l'étape 3). Garder 3 à 6 sujets à 19 ou plus avec une taille d'au moins 3, et au plus un sujet sous le seuil, signalé comme tel.
+4. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` avec, pour chaque sujet : numéro, titre, pilier, angle en une phrase, format, nombre de slides, score détaillé, source principale (lien), cadeau DM possible.
+5. Ajouter chaque sujet au suivi : `python scripts/tracker.py add --slug … --status Proposé …`.
+6. Présenter la liste à l'utilisateur et demander : « oui / non pour chaque numéro ». Mettre à jour les statuts en Accepté ou Refusé. Ne rien construire avant la réponse.
+
+## Étape 1 — Préflight
+
+- Vérifier que `.env` contient les clés utiles (sans les afficher) : `python scripts/ig_publish.py --check`.
+- Lire `lessons.md`, `python scripts/tracker.py keywords`, et les 5 derniers dossiers de `posts/`.
+- Créer `posts/AAAA-MM-JJ-slug/` et passer le statut en « En construction ».
+
+## Étape 2 — Test d'envoi et format
+
+- Écrire dans `meta.json` le message qu'on taperait en envoyant le post à un ami. « Regarde ça », « c'est dingue », « il te faut ça » passent. « Intéressant » ne passe pas : chercher l'angle surprenant d'abord.
+- Choisir UN format, qui fixe le nombre de slides :
+
+| Format | Slides | Usage |
+| --- | --- | --- |
+| Internet réagit | 4 à 9 | Un gros moment raconté par les meilleures réactions réelles, la plus drôle en dernier, chacune commentée par nous |
+| Lancement | 4 à 10 | Grosses sorties uniquement |
+| La preuve | 3 à 6 | Une source primaire avec la ligne que personne n'a relevée |
+| Face-à-face | 4 à 7 | Deux camps d'un débat public, dans l'ordre |
+| Le pack | 7 à 11 (max 10 publiées) | Un cadeau : prompts, guide, outil |
+| Même | 2 | Une blague que tout le monde comprend |
+
+## Étape 3 — Grille de notation (/25)
+
+Noter de 1 à 5 :
+
+- **Le retournement** : quelque chose de surprenant se passe ?
+- **Qui s'en soucie** : un inconnu s'y intéresserait, ou seulement les gens sur X ?
+- **L'image forte** : une vraie image qui arrête le pouce ?
+- **Les preuves** : une source primaire à montrer ?
+- **La taille** : gros médias, nom connu, sur les gros comptes ?
+
+Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode sujet donné, sous le seuil, le dire et proposer un meilleur angle, puis suivre la décision de l'utilisateur. Une grosse histoire est un feuilleton : chaque rebondissement peut faire un post.
+
+## Étape 4 — Recherche et fact-check
+
+- Ouvrir la source primaire (communiqué, article de blog, document, dépôt). Un tweet est une piste, jamais une source.
+- Écrire `facts.md` : une ligne par affirmation utilisée dans les slides ou la légende, avec le lien et la formulation exacte copiée.
+- Tout ce qui est entre guillemets est mot pour mot dans `facts.md`.
+- Recouper les chiffres sur une deuxième source quand c'est possible. Si deux sources divergent, le dire ou ne pas utiliser le chiffre.
+
+## Étape 5 — Preuves et humour
+
+- Récupérer les vraies réactions et vidéos (`scripts/x_reactions.py`), les captures de la source avec la phrase clé surlignée.
+- La plupart des slides sont des preuves. Chaque preuve est accompagnée de notre phrase : contexte, explication, angle français (règle anti-agrégateur).
+
+## Étape 6 — Construction HTML
+
+- Copier `templates/` dans le dossier du post et remplir `slides.html` (une `<section class="slide">` par slide) dans le cadre de marque.
+- Priorité des visuels : visuels de l'histoire elle-même, vraies vidéos, captures de la source, vraies photos des personnes, et en dernier une image générée sans texte ni chiffre (et alors `"ai_generated": true` dans `meta.json`).
+- Une idée par slide, en phrases courtes. Jamais plus de trois slides de texte d'affilée. Au moins trois slides avec un vrai visuel.
+- La couverture dit qui a fait quoi et pourquoi c'est important, avec une phrase en couleur d'accent.
+- La slide 2 doit accrocher seule : Instagram remontre les carrousels à partir de la première slide non vue.
+- Si cadeau : avant-dernière slide « Commente MOT et on t'envoie … (message automatique) ».
+- Dernière slide : une question ouverte et neutre, puis « Suivez @hexa.actu. » et la phrase signature (voir Identité).
+
+## Étape 7 — Rendu et contrôle
+
+- `python scripts/render.py posts/<slug>` → PNG et JPEG 1080 × 1350 dans `export/`, et rapport de débordement.
+- Corriger tout débordement signalé. Regarder chaque slide à taille réelle.
+- Max 10 slides (limite Instagram).
+
+## Étape 8 — Aperçu
+
+- Faire une planche contact (`python scripts/render.py posts/<slug> --contact`) et, si ffmpeg est là, un aperçu vidéo qui fait défiler les slides.
+
+## Étape 9 — Légende
+
+- `caption.txt` : 3 à 6 lignes, le fait principal, notre angle, la question finale, mots-clés en français. 5 hashtags au maximum. Noms de modèles et numéros de version ici plutôt que dans les slides.
+
+## Étape 10 — DM
+
+- Si cadeau : `dm.json` avec `keyword` (un mot, 3 à 12 lettres, absent de `tracker.py keywords`), `gift`, `url`, `message` (lien dans le texte + « Message automatique »). Ouvrir le lien et vérifier que le cadeau y est.
+
+## Étape 11 — Export
+
+- Vérifier l'ordre des fichiers dans `export/` et lancer `python scripts/ig_publish.py posts/<slug> --dry-run` : il doit finir sans erreur.
+
+## Étape 12 — Passage en validation
+
+- Statut « Pour validation ». Montrer à l'utilisateur la couverture, la planche contact ou l'aperçu, la légende, le mot-clé DM, et le pilier.
+- Demander : « valider » ou tes modifications. Ne rien publier avant.
+
+## Étape 13 — Modifications
+
+- Appliquer les changements, refaire les étapes 7 à 11 concernées, statut « Pour validation ».
+- Ajouter à `lessons.md` : date, slug, les mots exacts de l'utilisateur, ce qui n'allait pas, la nouvelle règle. Mettre à jour l'étape de cette skill qui aurait évité l'erreur.
+
+## Étape 14 — Publication (après « valider » uniquement)
+
+- Statut « Validé ». Vérifier les plafonds de cadence (CLAUDE.md).
+- `python scripts/ig_publish.py posts/<slug>` (sans --dry-run). Le script refuse de publier deux fois le même slug.
+- Si `dm.json` existe : `python scripts/ig_comments_dm.py register posts/<slug>`.
+- Statut « Publié », lien Instagram et heure dans le suivi via `tracker.py`.
+
+## Style visuel et titres (retours de l'utilisateur, 21 décembre 2026)
+
+Référence : les gros comptes d'actu IA sur Instagram (par exemple Evolving AI). Avant chaque série de posts, regarder 5 à 10 de leurs carrousels récents et noter dans `style_watch.md` les accroches et les formats qui marchent.
+
+- **Couverture :** vraie photo plein écran, choisie pour son impact (scène, lumière, expression, personne clé de l'histoire), jamais une photo floue ou banale. Dégradé noir en bas, titre en Anton majuscules, un seul mot en couleur d'accent, crédit photo discret.
+- **Titres :** une promesse ou un retournement, jamais une description. Le chiffre ou le mot choc en premier. 10 à 14 mots maximum. Écrire 5 titres et garder le meilleur.
+- **Slides intérieures :** une phrase courte en haut (2 lignes max), une vraie image en dessous. Au moins un tweet ou une réaction réelle (capture X en mode sombre, avec les compteurs), une capture de la source avec la phrase clé surlignée en jaune, un graphique si l'histoire a des chiffres.
+- **Captures :** prises en largeur téléphone (400 à 560 px) pour que le texte reste lisible.
+- **Photos :** priorité aux photos officielles ou sous licence libre (Wikimedia Commons), crédit obligatoire sur la slide.
+- **Deux registres, à tester en A/B :**
+  - *Grand public* : l'histoire et le retournement, aucun jargon.
+  - *Spécialisé* : pour le public tech, avec les vrais termes (MoE, paramètres actifs, contexte, licence, pré/post-training) et une slide « fiche technique », mais chaque terme reste compréhensible.
+  Noter le registre dans le suivi pour comparer la portée et les abonnés gagnés.
+- **Exactitude :** un titre peut être percutant, jamais plus fort que la source (« selon Mistral » si c'est leur affirmation).
+
+## Ton (retour de l'utilisateur, 21 décembre 2026)
+
+Ton d'actu professionnel, comme un média d'information, pas de familiarité.
+- Le titre de couverture donne l'information principale : qui, quoi, et ce qui la rend importante (« X dévoile… », « X lance… », « X annonce… »).
+- Chaque slide intérieure = une information complète en une ou deux phrases, avec le chiffre clé en couleur.
+- Pas d'argot, pas d'expressions comme « un poil », « fait tiquer », « façon film piraté ». Pas de jeux de mots.
+- Vouvoiement dans les appels à l'action (« Donnez votre avis », « Suivez @hexa.actu »).
+- Une slide « Ce qu'il faut retenir » en fin de carrousel quand l'histoire contient des chiffres.
+- Vérifier chaque superlatif contre la source (exemple d'erreur corrigée : DeepSeek V4.1 Flash n'est pas le meilleur modèle ouvert chinois, Kimi K3.1 Pro est au-dessus).
+
+## Identité (validée le 21 décembre 2026)
+
+- **Trois couleurs, un rôle chacune** (voir templates/brand.json) : bleu #4F7CFF pour le mot clé des titres ; jaune #FFD23F uniquement pour surligner les preuves ; rouge #FF4D3D uniquement pour un badge URGENT. Jamais de bleu et de rouge sur la même slide.
+- **Phrase de fin :** « Suivez @hexa.actu. » suivi de « L'actu IA, sans le bruit. » ou « L'essentiel de l'IA. », en alternant. Une variante adaptée au sujet est permise si elle garde le même ton sobre. Noter dans le suivi laquelle a été utilisée.

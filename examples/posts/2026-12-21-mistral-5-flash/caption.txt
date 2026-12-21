@@ -1,0 +1,9 @@
+Mistral vient de sortir Mistral 5 Flash et Nano, deux modèles d'IA aux poids ouverts. Selon Mistral, Flash fait mieux que tous les modèles ouverts conçus aux États-Unis, et il est au coude-à-coude avec le meilleur chinois.
+
+Le détail qui fait débat : le modèle a été pré-entraîné avec Nvidia.
+
+Pour toi, qu'est-ce qui rend une IA vraiment française : qui la conçoit, où elle est entraînée, ou où elle tourne ? Dis-le en commentaire.
+
+Sources : annonce Mistral et fiche Hugging Face du 17 décembre 2026.
+
+#IA #Mistral #souveraineténumérique #IntelligenceArtificielle #tech
