@@ -82,6 +82,10 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 
 - `python scripts/render.py posts/<slug>` → PNG et JPEG 1080 × 1350 dans `export/`, et rapport de débordement.
 - Corriger tout débordement signalé. Regarder chaque slide à taille réelle.
+- « image floue » : d'abord chercher l'original en haute définition. Si l'image n'est agrandie que de x1,5 au plus,
+  `python scripts/upscale.py posts/<slug>/assets/<image> --out posts/<slug>/assets/<image>` l'agrandit sans IA
+  (Lanczos et un peu de netteté, aucun détail inventé), puis relancer le rendu. Au-delà de x1,5, changer de photo.
+  Jamais d'agrandisseur IA (Real-ESRGAN, Upscayl, Topaz…) sur une photo de personne : il invente des traits du visage.
 - Max 10 slides (limite Instagram).
 
 ## Étape 8 — Aperçu
@@ -143,6 +147,21 @@ Ton d'actu professionnel, comme un média d'information, pas de familiarité.
 - Vouvoiement dans les appels à l'action (« Donnez votre avis », « Suivez @hex_actu »).
 - Une slide « Ce qu'il faut retenir » en fin de carrousel quand l'histoire contient des chiffres.
 - Vérifier chaque superlatif contre la source (exemple d'erreur corrigée : DeepSeek V4.1 Flash n'est pas le meilleur modèle ouvert chinois, Kimi K3.1 Pro est au-dessus).
+
+## Écriture (veille du 21 décembre 2026, voir style_watch.md)
+
+L'utilisateur n'aime pas encore notre style d'écriture (lessons.md, 21/12/2026). Règles tirées des posts qui surperforment,
+dans notre ton d'actu professionnel :
+- **Une slide = une preuve + une seule phrase** de 15 à 25 mots qui dit ce qu'il faut en retenir. Pas d'empilement de faits
+  façon dépêche (« Deux modèles, Flash et Nano. Poids ouverts : … ») : les détails vont dans la légende ou la fiche technique.
+- **Relier au lecteur** : au moins une slide sur deux dit ce que ça change pour lui (son travail, ses données, ses outils).
+- **Faire parler les autres** : introduire la réaction ou le chiffre par qui le dit. Structures à réécrire à notre façon :
+  « Ce qui inquiète : si …, alors … », « [Qui il est] prévient : … », « Un point fait consensus : … ».
+- **Gras** : 2 ou 3 groupes de mots par phrase, ceux qu'on lirait seuls en survolant. Le bleu reste réservé à un mot par slide.
+- **Légende** : la phrase choc en première ligne, puis 3 à 5 points « > fait », puis ce que ça change.
+- **Formats à essayer** : « 96 heures après la sortie de X : ce que les gens en font » au prochain gros lancement ;
+  « ce que ça change pour votre vie privée » ; frise chronologique (une date par slide, dernière slide « Et maintenant ? »).
+Chaque veille complète ou corrige cette section.
 
 ## Identité (validée le 21 décembre 2026)
 
