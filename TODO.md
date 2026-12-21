@@ -5,7 +5,8 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
 1. ~~Valider la version réécrite du carrousel Mistral~~ : fait le 21/12/2026.
 2. ~~Publier le premier vrai post~~ : carrousel Mistral publié le 21/12/2026 vers 22 h (Paris),
    https://www.instagram.com/p/DhOYcTCnw8R/ . Relever ses chiffres à 24 h et 7 jours (`scripts/ig_insights.py`).
-   DM automatiques toujours à tester : sur le prochain post avec un cadeau, commenter depuis un compte perso.
+   DM automatiques : test abandonné le 21/12/2026, l'utilisateur considère que ça marche. L'envoi n'a jamais
+   été vu en vrai : regarder `data/dm_log.csv` au premier commentaire réel (statut sent ou error).
 3. **Formaliser tout le pipeline** d'après la référence de l'utilisateur :
    - guide PDF « Build an Automated Instagram Carousel Account with Claude Code and Blotato » (Nate Herk),
      https://drive.google.com/file/d/1XJG9NZp2ptzEZVM7r_fXnazuQfuvCwpg/view (lu le 21/12/2026) ;
