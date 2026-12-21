@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-21T22:45:29",
+ "empreinte": "f82f051918a66c2d4ab7d092a440917656db6704276428a1be677d6c838b69c0",
+ "sources": [
+  {
+   "url": "https://openai.com/index/voyager/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "9ceed6740933572c9178bbefc0a7603e97ebe934e7299f2d6f9c7766452629d6"
+  },
+  {
+   "url": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "26ca8cab7fb65266aa10b219adbe35e5dece0b00e6b5c78c633a0cfe3d22cdd1"
+  }
+ ],
+ "problemes": []
+}

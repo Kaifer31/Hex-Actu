@@ -1,0 +1,16 @@
+{
+ "slug": "2026-12-21-gpt-ada",
+ "mode": "choisi par l'utilisateur dans le salon le 21/12/2026",
+ "pillar": "actu",
+ "format": "La preuve",
+ "register": "specialise",
+ "ai_generated": true,
+ "gift": null,
+ "signature": "L'actu IA, sans le bruit.",
+ "derogation": {
+  "mots": "1 et 2 ce soir (pas grave si après 23h) mets genre 30min d’intervalle entre les deux",
+  "ecart_min": 30,
+  "nuit": true,
+  "jusqua": "2026-12-22T03:00:00"
+ }
+}

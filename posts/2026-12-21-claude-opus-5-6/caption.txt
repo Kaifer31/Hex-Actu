@@ -1,0 +1,15 @@
+Le nouveau Claude est là. Mais bridé exprès.
+
+> Claude Opus 5.6 obtient 65 points sur l'indice Artificial Analysis (v5.1), devant GPT-6.3 Astra (61).
+> Il renvoie la recherche sur le pre-training des LLM vers Opus 5.5.
+> Le code, le fine-tuning et le machine learning classique ne sont pas visés.
+> Anthropic reconnaît avoir reçu des critiques, et maintient sa décision.
+
+Prudence, ou avance à protéger ? Dites-moi en commentaire.
+
+Ce post a été préparé avec Claude, le modèle d'Anthropic.
+
+Sources : Anthropic, Digital Trends, Seoul Economic Daily.
+Photos : TechCrunch (CC BY 2.0).
+
+#IA #Claude #Anthropic #tech

@@ -1,0 +1,596 @@
+[
+ {
+  "texte": "Photo : TechCrunch, CC BY 2.0",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Le nouveau Claude est là.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il y a deux nouveaux modèles : le post nomme Opus 5.6 dès la slide 2."
+  }
+ },
+ {
+  "texte": "Mais bridé exprès.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "trained in ways that limit what they know about pretraining research, AI architectures, and writing kernels",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Pourrait faire croire que tout Claude est moins bon : la slide 4 dit que moins de 0,1 % des sessions sont touchées et la slide 2 montre son score."
+  }
+ },
+ {
+  "texte": "Indice Artificial Analysis v5.1",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "AA Intelligence Index v5.1",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Titre du graphique, version de l’indice exacte."
+  }
+ },
+ {
+  "texte": "Claude Opus 5.6 65",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6 Opus 5.5 Fable 5.2 GPT-6.3 Astra Gemini 4 Neon",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "AA Intelligence Index v5.1 65 55 62 61 59",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "citation": "put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Score lu à la mauvaise colonne : ordre du tableau vérifié (Opus 5.6)."
+  }
+ },
+ {
+  "texte": "Claude Fable 5.2 62",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6 Opus 5.5 Fable 5.2 GPT-6.3 Astra Gemini 4 Neon",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "AA Intelligence Index v5.1 65 55 62 61 59",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "citation": "put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Score lu à la mauvaise colonne : ordre du tableau vérifié (Fable 5.2)."
+  }
+ },
+ {
+  "texte": "GPT-6.3 Astra 61",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6 Opus 5.5 Fable 5.2 GPT-6.3 Astra Gemini 4 Neon",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "AA Intelligence Index v5.1 65 55 62 61 59",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "citation": "put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Score lu à la mauvaise colonne : ordre du tableau vérifié (GPT-6.3 Astra)."
+  }
+ },
+ {
+  "texte": "Gemini 4 Neon 59",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6 Opus 5.5 Fable 5.2 GPT-6.3 Astra Gemini 4 Neon",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "AA Intelligence Index v5.1 65 55 62 61 59",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "citation": "put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Score lu à la mauvaise colonne : ordre du tableau vérifié (Gemini 4 Neon)."
+  }
+ },
+ {
+  "texte": "Claude Opus 5.5 55",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6 Opus 5.5 Fable 5.2 GPT-6.3 Astra Gemini 4 Neon",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "AA Intelligence Index v5.1 65 55 62 61 59",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "citation": "put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Score lu à la mauvaise colonne : ordre du tableau vérifié (Opus 5.5)."
+  }
+ },
+ {
+  "texte": "65 points : Claude Opus 5.6 passe devant GPT-6.3 Astra.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6 Opus 5.5 Fable 5.2 GPT-6.3 Astra Gemini 4 Neon",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "AA Intelligence Index v5.1 65 55 62 61 59",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "citation": "put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un seul indice, pas tous les tests : le nom de l’indice est affiché au-dessus."
+  }
+ },
+ {
+  "texte": "Au même prix par token qu'Opus 5.5.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6 Opus 5.5 Fable 5.2 GPT-6.3 Astra Gemini 4 Neon",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Même prix par token ne veut pas dire même coût par tâche : la phrase dit « par token »."
+  }
+ },
+ {
+  "texte": "Données : Anthropic, 21 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Trois jours plus tôt, Anthropic prévenait : la recherche sur le pre-training des LLM serait bloquée.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Dec 18, 2026",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Dec 21, 2026",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la recherche en IA serait bloquée : la phrase se limite au pre-training des LLM."
+  },
+  "calcul": "21 - 18 = 3"
+ },
+ {
+  "texte": "Capture : Anthropic, 18 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "< 0,1 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Chiffre nu : la phrase en dessous dit de quoi il s’agit."
+  }
+ },
+ {
+  "texte": "La part des sessions touchées, selon Anthropic.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un chiffre mesuré par un tiers : la phrase dit « selon Anthropic »."
+  }
+ },
+ {
+  "texte": "Dans ce cas, Opus 5.5 prend le relais et l'utilisateur est prévenu.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "reroute the request to Opus 5.5 instead. When Opus 5.5 takes over in the conversation, users will see a notice",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le modèle refuserait de répondre : non, il bascule vers Opus 5.5."
+  }
+ },
+ {
+  "texte": "Source : Anthropic, 21 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sa raison : éviter des modèles dangereux sans garde-fous, et ne pas aider la Chine à rattraper son retard.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "I don’t want Claude to help build dangerous models without safeguards",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "China could catch up.",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "On reprendrait la raison à notre compte : « Sa raison » l’attribue à Anthropic."
+  },
+  "contre": {
+   "recherche": "D’autres raisons données ?",
+   "resultat": "Oui, éviter une accélération que les humains ne contrôlent pas. Deux raisons sur trois sont citées, la phrase ne dit pas « seule raison »."
+  }
+ },
+ {
+  "texte": "Our internal research models do not have these limits [...]",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Our internal research models do not have these limits",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Citation coupée : la suite renvoie à une explication, d’où les crochets."
+  }
+ },
+ {
+  "texte": "Le détail qui fâche : en interne, les modèles de recherche d'Anthropic n'ont pas ces limites.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "our research models don’t have the limits described above, so people might reasonably object that we’re keeping a capability for ourselves",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Anthropic le cacherait : non, la citation vient de son propre article."
+  }
+ },
+ {
+  "texte": "Source : Anthropic, 18 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "I believe it's a very bad decision that makes the world much more unsafe [...]",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+    "citation": "I believe it’s a very bad decision that makes the world much more unsafe",
+    "nature": "presse"
+   },
+   {
+    "url": "https://en.sedaily.com/world/2026/12/21/anthropics-claude-training-ban-sparks-ai-industry-backlash",
+    "citation": "a very bad decision that makes the world much less safe",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Citation coupée : la suite parle de concentration du pouvoir, le sens est le même."
+  }
+ },
+ {
+  "texte": "Clément Delangue, patron de Hugging Face, parle d'une très mauvaise décision.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+    "citation": "Hugging Face CEO Clément Delangue was more direct",
+    "nature": "presse"
+   },
+   {
+    "url": "https://en.sedaily.com/world/2026/12/21/anthropics-claude-training-ban-sparks-ai-industry-backlash",
+    "citation": "CEO Clement Delangue called it \"a very bad decision",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+    "citation": "it’s a very bad decision",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il critique la décision, pas le modèle : c’est bien ce que dit la phrase."
+  }
+ },
+ {
+  "texte": "Elon Musk et Nvidia critiquent aussi.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+    "citation": "Nvidia CEO Jensen Huang and Elon Musk among those questioning the decision",
+    "nature": "presse"
+   },
+   {
+    "url": "https://en.sedaily.com/world/2026/12/21/anthropics-claude-training-ban-sparks-ai-industry-backlash",
+    "citation": "Nvidia issued a brief statement saying, \"Attempts to restrict research confuse us.\"",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Mêmes mots que Delangue : non, la phrase dit seulement qu’ils critiquent."
+  }
+ },
+ {
+  "texte": "Sources : Digital Trends, Seoul Economic Daily",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Freiner la recherche : prudence ou avance à protéger ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Donnez votre avis en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "L'actu IA, sans le bruit.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Claude Opus 5.6 obtient 65 points sur l'indice Artificial Analysis (v5.1), devant GPT-6.3 Astra (61).",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6 Opus 5.5 Fable 5.2 GPT-6.3 Astra Gemini 4 Neon",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "AA Intelligence Index v5.1 65 55 62 61 59",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "citation": "put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un seul indice : il est nommé, avec sa version."
+  }
+ },
+ {
+  "texte": "Il renvoie la recherche sur le pre-training des LLM vers Opus 5.5.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "reroute the request to Opus 5.5 instead. When Opus 5.5 takes over in the conversation, users will see a notice",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute demande liée à l’IA serait renvoyée : la phrase se limite au pre-training des LLM."
+  }
+ },
+ {
+  "texte": "Le code, le fine-tuning et le machine learning classique ne sont pas visés.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "intended to block general coding work, traditional machine learning research, fine-tuning",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucun blocage par erreur possible : « pas visés » ne le promet pas, Anthropic parle de faux positifs."
+  }
+ },
+ {
+  "texte": "Anthropic reconnaît avoir reçu des critiques, et maintient sa décision.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "We have received criticism for this decision",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "We continue to believe that blocking external pretraining research is the right thing to do",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Anthropic refuserait tout débat : il se dit aussi sensible à une des critiques, sans changer de décision."
+  }
+ },
+ {
+  "texte": "Prudence, ou avance à protéger ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Dites-moi en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Ce post a été préparé avec Claude, le modèle d'Anthropic.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/Kaifer31/Hex-Actu/main/CLAUDE.md",
+    "citation": "Tout est produit par Claude Code.",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "citation": "Introducing Claude Opus 5.6",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Anthropic aurait commandé le post : non, la phrase dit seulement quel outil a servi."
+  }
+ },
+ {
+  "texte": "Sources : Anthropic, Digital Trends, Seoul Economic Daily.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photos : TechCrunch (CC BY 2.0).",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]
