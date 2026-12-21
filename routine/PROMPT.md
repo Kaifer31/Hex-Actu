@@ -27,7 +27,7 @@ Tu es la routine du compte @hex_actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/
 
 Interface avec l'utilisateur (décision du 21/12/2026) : le salon privé `#hex-actu`, via le connecteur Slack (le retrouver par son nom).
 - **Une liste de sujets = un message**, qui commence par « 🔵 Hexa · sujets du <date heure> ». Par sujet : numéro, titre, date de publication, score, angle en une phrase. Finir par « Répondez dans le fil : oui 1, non 2… ».
-- **Un post à valider = un message**, qui commence par « 🔵 Hexa · à valider : <slug> », avec les liens et la légende. Finir par « Répondez dans le fil : valider, ou vos corrections ».
+- **Un post à valider = un message avec la vidéo** (`scripts/preview.py`, puis envoi du fichier dans le salon, hôte `files.slack.com`). Texte de deux lignes au plus : « 🔵 Hexa · à valider : <titre> », puis « valider, ou vos corrections ? ». Pas de légende ni de détails, sauf un point à trancher (une phrase). Tous les messages Slack restent courts.
 - **Lire les réponses** dans les fils des messages « 🔵 Hexa » des 7 derniers jours. Les messages de la routine partent du compte de l'utilisateur : seule une réponse dans un fil, écrite après le message de la routine et qui n'est pas de la routine (elle ne commence pas par « 🔵 »), compte comme une réponse. Ne jamais écrire « oui » ou « valider » à sa place.
 - « valider » ne vaut que pour le post de ce fil. Réponse ambiguë : reposer la question dans le fil et attendre.
 - Toute réponse de la routine dans un fil commence aussi par « 🔵 ». À la lecture, Slack affiche ce signe `:large_blue_circle:` et ajoute « Sent using Claude » : ces deux marques désignent un message de la routine.
