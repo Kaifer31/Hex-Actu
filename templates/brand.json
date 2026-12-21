@@ -20,6 +20,18 @@
     "proof_yellow": "Uniquement le surlignage des citations dans les captures de sources.",
     "alert_red": "Uniquement un badge URGENT sur une info urgente. Sur ces slides, aucun mot en bleu : jamais de bleu et de rouge ensemble sur une slide, pour éviter l'effet drapeau."
   },
-  "fonts": { "titles": "Anton", "text": "Inter" },
-  "canvas": { "width": 1080, "height": 1350 }
+  "fonts": {
+    "titles": "Anton",
+    "text": "Inter",
+    "files": "templates/fonts/ (licence SIL OFL 1.1, chargées par brand.css et par render.py)"
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1350
+  },
+  "layout": {
+    "side_margin_px": 60,
+    "reserved_bottom_px": 150,
+    "accent_per_slide": 1
+  }
 }

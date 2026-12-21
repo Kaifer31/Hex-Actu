@@ -69,7 +69,8 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 
 ## Étape 6 — Construction HTML
 
-- Copier `templates/` dans le dossier du post et remplir `slides.html` (une `<section class="slide">` par slide) dans le cadre de marque.
+- Copier `templates/` dans le dossier du post (avec `fonts/`) et remplir `slides.html` : garder les modèles utiles parmi couverture, phrase + visuel, capture, citation, chiffre, fiche technique, photo, « ce qu'il faut retenir », cadeau, finale. Ne pas réécrire le CSS de marque dans le post : seulement de petits ajouts propres au post.
+- `render.py` charge Anton et Inter depuis `templates/fonts/` et signale « police non chargée » si une slide retombe sur une police de secours (Arial, plus large, fait déborder les titres) : ne jamais valider un rendu avec cet avertissement.
 - Priorité des visuels : visuels de l'histoire elle-même, vraies vidéos, captures de la source, vraies photos des personnes, et en dernier une image générée sans texte ni chiffre (et alors `"ai_generated": true` dans `meta.json`).
 - Une idée par slide, en phrases courtes. Jamais plus de trois slides de texte d'affilée. Au moins trois slides avec un vrai visuel.
 - La couverture dit qui a fait quoi et pourquoi c'est important, avec une phrase en couleur d'accent.
@@ -124,6 +125,8 @@ Référence : les gros comptes d'actu IA sur Instagram (par exemple Evolving AI)
 - **Titres :** une promesse ou un retournement, jamais une description. Le chiffre ou le mot choc en premier. 10 à 14 mots maximum. Écrire 5 titres et garder le meilleur.
 - **Slides intérieures :** une phrase courte en haut (2 lignes max), une vraie image en dessous. Au moins un tweet ou une réaction réelle (capture X en mode sombre, avec les compteurs), une capture de la source avec la phrase clé surlignée en jaune, un graphique si l'histoire a des chiffres.
 - **Captures :** prises en largeur téléphone (400 à 560 px) pour que le texte reste lisible.
+- **Captures et graphiques :** toujours dans `<div class="media fit">`, pour ne rien rogner. `<div class="media">` (recadrage) seulement pour les photos.
+- **Zone réservée :** aucun texte dans les 150 px du bas (source et numéro de slide seulement).
 - **Photos :** priorité aux photos officielles ou sous licence libre (Wikimedia Commons), crédit obligatoire sur la slide.
 - **Deux registres, à tester en A/B :**
   - *Grand public* : l'histoire et le retournement, aucun jargon.
@@ -143,5 +146,5 @@ Ton d'actu professionnel, comme un média d'information, pas de familiarité.
 
 ## Identité (validée le 21 décembre 2026)
 
-- **Trois couleurs, un rôle chacune** (voir templates/brand.json) : bleu #4F7CFF pour le mot clé des titres ; jaune #FFD23F uniquement pour surligner les preuves ; rouge #FF4D3D uniquement pour un badge URGENT. Jamais de bleu et de rouge sur la même slide.
+- **Trois couleurs, un rôle chacune** (voir templates/brand.json) : bleu #4F7CFF pour le mot clé des titres, une seule fois par slide (le sous-titre de couverture est en blanc) ; jaune #FFD23F uniquement pour surligner les preuves ; rouge #FF4D3D uniquement pour un badge URGENT. Jamais de bleu et de rouge sur la même slide.
 - **Phrase de fin :** « Suivez @hexa.actu. » suivi de « L'actu IA, sans le bruit. » ou « L'essentiel de l'IA. », en alternant. Une variante adaptée au sujet est permise si elle garde le même ton sobre. Noter dans le suivi laquelle a été utilisée.
