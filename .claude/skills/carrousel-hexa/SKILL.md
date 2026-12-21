@@ -70,6 +70,17 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 - Relire chaque phrase négative ou absolue (« aucun », « jamais », « sans », « seul ») contre toutes les lignes de `facts.md` (erreur du 21/12/2026 sur le post Mistral).
 - Recouper les chiffres sur une deuxième source quand c'est possible. Si deux sources divergent, le dire ou ne pas utiliser le chiffre.
 
+**Verrou (obligatoire, `ig_publish.py` refuse de publier sans lui) :**
+
+1. Quand les slides et la légende sont écrites et rendues : `python scripts/fact_gate.py init posts/<slug>` crée `claims.json`, une entrée par phrase affichée.
+2. Remplir chaque entrée : citation mot pour mot et lien ; `calcul` ou `compte` si le chiffre est déduit ; `officiel: true` seulement si la capture montre le post de l'intéressé lui-même.
+3. Phrase absolue ou négative : faire une vraie recherche de contre-exemple et la noter dans `contre`.
+4. `relecture` : écrire la pire lecture possible de la phrase. Si cette lecture est fausse, réécrire la phrase.
+5. `python scripts/fact_gate.py check posts/<slug>` jusqu'à « VERROU OUVERT ». On corrige le texte ou la preuve, jamais la règle pour faire passer un post.
+
+Le script contrôle les citations, les chiffres et le nombre de sources. Il ne juge pas le sens : c'est le rôle des points 3 et 4.
+Site bloqué par le réseau : regrouper les sites à autoriser dans une seule demande, avec la raison de chacun, au lieu d'abandonner la source.
+
 ## Étape 5 — Preuves et humour
 
 - Récupérer les vraies réactions et vidéos (`scripts/x_reactions.py`).
@@ -125,10 +136,17 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 
 ## Étape 14 — Publication (après « valider » uniquement)
 
+- Relancer `fact_gate.py check` : le rapport doit avoir moins de 24 h et correspondre aux fichiers exportés.
 - Statut « Validé ». Vérifier les plafonds de cadence (CLAUDE.md).
 - `python scripts/ig_publish.py posts/<slug>` (sans --dry-run). Le script refuse de publier deux fois le même slug.
 - Si `dm.json` existe : `python scripts/ig_comments_dm.py register posts/<slug>`.
 - Statut « Publié », lien Instagram et heure dans le suivi via `tracker.py`.
+
+## Étape 15 — Corriger un post déjà publié
+
+- Le dire tout de suite à l'utilisateur, avec la phrase fausse et la source qui la contredit.
+- Erreur sur les faits : proposer un nouveau post qui met à jour ou remplace l'ancien, avec une note « Mise à jour » dans la légende qui dit ce qui était faux. Il faut un nouveau « valider ».
+- Remplacement : nouveau dossier, `"replaces": "<ancien slug>"` dans `meta.json`. L'API ne peut pas supprimer un post avec notre jeton : l'utilisateur le supprime dans l'application. Le script refuse de publier tant que l'ancien est en ligne. Ensuite, passer l'ancien en « Abandonné ».
 
 ## Style visuel et titres (retours de l'utilisateur, 21 décembre 2026)
 

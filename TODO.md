@@ -3,8 +3,8 @@
 Ordre décidé avec l'utilisateur le 21/12/2026.
 
 1. ~~Valider la version réécrite du carrousel Mistral~~ : fait le 21/12/2026.
-2. ~~Publier le premier vrai post~~ : carrousel Mistral publié le 21/12/2026 vers 22 h (Paris),
-   https://www.instagram.com/p/DhOYcTCnw8R/ . Relever ses chiffres à 24 h et 7 jours (`scripts/ig_insights.py`).
+2. ~~Publier le premier vrai post~~ : carrousel Mistral, remplacé le 21/12/2026 à 22 h 36 (Paris) par la version corrigée,
+   https://www.instagram.com/p/DhOdSshDO7f/ (l'ancien est supprimé). Relever ses chiffres à 24 h et 7 jours (`scripts/ig_insights.py`).
    DM automatiques : test abandonné le 21/12/2026, l'utilisateur considère que ça marche. L'envoi n'a jamais
    été vu en vrai : regarder `data/dm_log.csv` au premier commentaire réel (statut sent ou error).
 3. **Formaliser tout le pipeline** d'après la référence de l'utilisateur :
