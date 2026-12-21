@@ -143,7 +143,7 @@ Référence : les gros comptes d'actu IA sur Instagram (par exemple Evolving AI)
 Ton d'actu professionnel, comme un média d'information, pas de familiarité.
 - Le titre de couverture donne l'information principale : qui, quoi, et ce qui la rend importante (« X dévoile… », « X lance… », « X annonce… »).
 - Chaque slide intérieure = une information complète en une ou deux phrases, avec le chiffre clé en couleur.
-- **Termes techniques en anglais (retour du 21/12/2026)** : garder le vocabulaire du métier tel que le milieu l'emploie : open-weight, pre-training, post-training, benchmark, preview, token, fine-tuning, Mixture of Experts… Ne pas les franciser (« modèle ouvert », « pré-entraîné » sonnent faux). Le reste de la phrase reste en français simple. Un terme peu connu s'explique une fois, en tout petit à droite sous la phrase : `<p class="gloss"><i>terme</i> : explication courte</p>` (au plus un ou deux par carrousel, jamais sur la couverture). Un peu de style est permis.
+- **Termes techniques en anglais (retour du 21/12/2026)** : garder le vocabulaire du métier tel que le milieu l'emploie : open-weight, pre-training, post-training, benchmark, preview, token, fine-tuning, Mixture of Experts… Ne pas les franciser (« modèle ouvert », « pré-entraîné » sonnent faux). Le reste de la phrase reste en français simple. Pas de glossaire ni d'explication en petit à côté du terme (essayé puis retiré le 21/12/2026 : « ça fait bizarre »). Un peu de style est permis.
 - Pas d'argot, pas d'expressions comme « un poil », « fait tiquer », « façon film piraté ». Pas de jeux de mots.
 - Vouvoiement dans les appels à l'action (« Donnez votre avis », « Suivez @hex_actu »).
 - Une slide « Ce qu'il faut retenir » en fin de carrousel quand l'histoire contient des chiffres.
