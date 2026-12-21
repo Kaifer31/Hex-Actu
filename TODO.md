@@ -31,6 +31,9 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
       actu du jour, « sagas » en cours (un post par rebondissement).
    f. Routine toutes les 4 h dans le cloud (pas sur un ordinateur qui peut dormir), plafonds 2 par passage,
       5 par jour, 3 h d'écart, rien la nuit ; revue du lundi dans growth_log.md. Avec l'accord de l'utilisateur.
+   h. **Interface avec l'utilisateur : Slack** (décidé le 21/12/2026). La routine poste un message par sujet
+      proposé ; l'utilisateur choisit ; il reçoit ensuite l'aperçu vidéo, la couverture et la légende, et répond
+      « valider » ou ses corrections. Les gros changements se font dans une session Claude Code.
    g. Les 5 règles qui ont sauvé le compte du guide : gros sujets d'abord, suivre la saga, moins de posts mais
       meilleurs, un cadeau au moins 1 fois sur 3, lire les vrais chiffres avant de choisir.
    Différence voulue avec le guide : il demande de remplacer les mots techniques par des mots simples ;
