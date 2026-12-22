@@ -96,7 +96,7 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 - La couverture dit qui a fait quoi et pourquoi c'est important, avec une phrase en couleur d'accent.
 - La slide 2 doit accrocher seule : Instagram remontre les carrousels à partir de la première slide non vue.
 - Si cadeau : avant-dernière slide « Commente MOT et on t'envoie … (message automatique) ».
-- Dernière slide : une question ouverte et neutre, puis « Suivez @hex_actu. » et la phrase signature (voir Identité).
+- Dernière slide : une question ouverte et neutre, l'appel de fin attribué au post (étape 9), puis « Suivez @hex_actu. » et la phrase signature (voir Identité).
 
 ## Étape 7 — Rendu et contrôle
 
@@ -114,7 +114,13 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 
 ## Étape 9 — Légende
 
-- `caption.txt` : 3 à 6 lignes, le fait principal, notre angle, la question finale, mots-clés en français placés dans les phrases (Instagram les lit pour la recherche). **Aucun hashtag** (essai depuis le 22/12/2026 : chez Metricool, 24,3 millions de posts, ceux avec hashtag font 31,7 % de vues en moins ; corrélation seulement, bilan après 10 posts). Finir par une question et un appel clair à commenter. Noms de modèles et numéros de version ici plutôt que dans les slides.
+- `caption.txt` : 3 à 6 lignes, le fait principal, notre angle, la question finale, mots-clés en français placés dans les phrases (Instagram les lit pour la recherche). **Aucun hashtag** (essai depuis le 22/12/2026 : chez Metricool, 24,3 millions de posts, ceux avec hashtag font 31,7 % de vues en moins ; corrélation seulement, bilan après 10 posts). Finir par une question, puis l'appel de fin attribué au post (voir ci-dessous). Noms de modèles et numéros de version ici plutôt que dans les slides.
+
+**Appel de fin (test accepté le 22/12/2026, 10 posts, un sur deux).** Avant d'écrire la dernière slide et la légende : `python scripts/tracker.py cta <slug>`. Même version aux deux endroits, et jamais les deux appels dans un post. La question ouverte reste dans les deux cas.
+- `partage` : « Envoyez ce post à [une personne précise] », tirée du sujet et du test d'envoi de l'étape 2. « Envoyez ce post à un parent qui a mis un jouet IA sous le sapin », pas « à un ami que ça intéresse ». Si aucune personne précise ne vient, revoir l'angle.
+- `commentaire` : « Donnez votre avis en commentaire » (slide), « Dites-moi en commentaire » (légende).
+- Post avec cadeau : hors test, ne pas lancer la commande (le DM a besoin du commentaire).
+- `ig_publish.py` refuse un post dont l'appel ne correspond pas. Bilan : `python scripts/ig_insights.py report`, quand les 10 posts ont leurs chiffres à 24 h.
 
 ## Étape 10 — DM
 
