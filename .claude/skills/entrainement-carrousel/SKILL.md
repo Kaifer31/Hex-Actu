@@ -78,6 +78,7 @@ On construit pour un sujet accepté ou un essai, **jamais en modifiant un post q
 - Est-ce plus mou que l'original : suspense, relance, question au lecteur pour amener un fait ? (« plus impactant et efficace » avant)
 - Le Reel tremble, balaie ou montre des écrans dessinés ? (« trop AI et pas assez humain »)
 - La première image est banale ou laide ?
+- Du papier découpé ou un collage ? (« je vois pas l'intérêt, je trouve ça nul »)
 - La couverture est chargée ou floue ?
 - Un terme technique est traduit ou expliqué à côté ?
 - Le sujet n'ouvre aucun débat ? (« subtil mais polémique »)
@@ -94,6 +95,21 @@ Mots de l'utilisateur, 22/12/2026. Lecture de Claude, à corriger s'il précise 
 - Une récompense toutes les 2 à 3 secondes : un chiffre, une preuve, un retournement. Aucun plan ne répète le précédent.
 - Coupes franches, un nouveau plan toutes les 1 à 2 s, vraies vidéos et photos plein écran.
 - L'intensité vient des images et du rythme, jamais d'un fait gonflé.
+
+### Boîte à outils des Reels
+
+« C'est pas pour tous les Reels forcément, mais au moins tu sais que tu as ça comme outil » (utilisateur, 22/12/2026).
+Choisir **un à trois outils** selon le sujet, jamais tous par réflexe, et varier d'un Reel à l'autre. Un sujet qui n'en demande aucun s'en passe.
+
+| Outil | Quand s'en servir |
+|---|---|
+| Donner un ordre (« Regarde ce pouce ») | Il y a vraiment quelque chose à voir dans l'image |
+| Objet étrange et bandeau simple | L'image surprend déjà, le texte dit en une phrase ce que c'est |
+| Pointillés autour de la preuve | Un geste, un mot ou un détail prouve l'info : pour souligner |
+| Deux moitiés face à face (le vrai et l'IA, toi et la machine) | Pour la polémique : deux positions ou deux images qui s'opposent |
+| Visage connu | Seulement si la personne est liée à l'info, en vraie photo. Pas de « terrifiant » si la source ne le dit pas |
+
+Chaque idée gardée dans un prochain tableau s'ajoute ici, chaque idée refusée va dans l'examen.
 
 ## 5. Tester
 
