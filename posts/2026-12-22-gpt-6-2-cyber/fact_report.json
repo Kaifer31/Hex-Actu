@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-22T10:49:08",
+ "empreinte": "f5d0c49cb15cb5d5c73501429700dde69b41fd0b2e699d5cd9888aa8d8b7c5e1",
+ "sources": [
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "df846545aa9a59f8a9ac24b648cc8bc0e8e3738d6cfcfb5966152b23b5437979"
+  }
+ ],
+ "problemes": []
+}

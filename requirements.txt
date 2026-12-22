@@ -2,3 +2,4 @@ requests>=2.31
 python-dotenv>=1.0
 playwright==1.63.0  # version du Chromium préinstallé dans le cloud Claude Code
 pillow>=10.0
+pypdf>=5.0  # fact_gate.py : lire les sources en PDF

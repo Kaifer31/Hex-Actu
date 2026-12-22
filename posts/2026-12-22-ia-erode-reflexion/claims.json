@@ -1,0 +1,424 @@
+[
+ {
+  "texte": "Photo : dcJohn, CC BY 2.0, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Le créateur de Claude prévient : l'IA peut éroder la réflexion.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://gizmodo.com/anthropic-ai-erode-thinking-oral-exams-2000854735",
+    "citation": "The company warned that AI can",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "rely on AI in ways that erode the skills they need",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Anthropic renierait son produit : elle parle d'un risque, « peut »."
+  }
+ },
+ {
+  "texte": "[...] students and new workers rely on AI in ways that erode the skills they need",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "rely on AI in ways that erode the skills they need",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "students and new workers",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Citation d'une liste de risques, dit dessous."
+  }
+ },
+ {
+  "texte": "Anthropic cite ce risque devant une commission d'enquête australienne.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "rely on AI in ways that erode the skills they need",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://gizmodo.com/anthropic-ai-erode-thinking-oral-exams-2000854735",
+    "citation": "Royal Commission into Artificial Intelligence",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Audition orale : c'est une contribution écrite, indiqué en source."
+  }
+ },
+ {
+  "texte": "Il vise les élèves, mais aussi les salariés débutants.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "students and new workers",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "« New workers » : salariés qui commencent, quel que soit leur âge."
+  }
+ },
+ {
+  "texte": "Source : contribution d'Anthropic, Australie-Méridionale",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Score moyen au quiz, 52 développeurs",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "52 mostly junior software engineers",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "those using AI scored 50 per cent on a later test of the skills involved, against 67 per cent for those who worked without it",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Développeurs surtout juniors, pas tout le métier."
+  }
+ },
+ {
+  "texte": "Sans IA 67 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "those using AI scored 50 per cent on a later test of the skills involved, against 67 per cent for those who worked without it",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un seul test, dit sur la slide."
+  },
+  "contre": {
+   "recherche": "Le groupe témoin avait-il un accès à une IA ?",
+   "resultat": "« those who worked without it » : non, ce groupe a codé sans IA."
+  }
+ },
+ {
+  "texte": "Avec IA 50 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "those using AI scored 50 per cent on a later test of the skills involved, against 67 per cent for those who worked without it",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un seul test, dit sur la slide."
+  }
+ },
+ {
+  "texte": "Dans son propre test, ceux qui codaient avec l'IA ont moins bien retenu.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "those using AI scored 50 per cent on a later test of the skills involved, against 67 per cent for those who worked without it",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Mesuré juste après l'exercice, pas sur le long terme."
+  }
+ },
+ {
+  "texte": "Une petite étude, dans un seul métier.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "This was a small study in one field",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "La limite est celle qu'Anthropic donne."
+  },
+  "contre": {
+   "recherche": "D'autres métiers dans l'étude ?",
+   "resultat": "Non : « a small study in one field », des développeurs seulement."
+  }
+ },
+ {
+  "texte": "Données : Anthropic, 29 janvier 2026",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Score au quiz, selon la façon d'utiliser l'IA",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "asked for explanations and used AI to build their understanding scored 65 per cent or higher, while those who mainly delegated scored under 40 per cent",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Même étude que la slide précédente."
+  }
+ },
+ {
+  "texte": "Demander des explications 65 % ou plus",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "asked for explanations and used AI to build their understanding scored 65 per cent or higher, while those who mainly delegated scored under 40 per cent",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Seuil d'un groupe, pas une moyenne exacte : « ou plus »."
+  }
+ },
+ {
+  "texte": "Tout lui déléguer moins de 40 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "asked for explanations and used AI to build their understanding scored 65 per cent or higher, while those who mainly delegated scored under 40 per cent",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "« Mainly delegated » : surtout déléguer."
+  }
+ },
+ {
+  "texte": "Tout ne se vaut pas.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "the way that people used AI made a significant difference",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Une bonne façon garantirait le résultat : non, petits groupes."
+  }
+ },
+ {
+  "texte": "Ceux qui lui demandaient d'expliquer s'en sortaient.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "asked for explanations and used AI to build their understanding scored 65 per cent or higher, while those who mainly delegated scored under 40 per cent",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "65 % reste sous les 67 % sans IA : pas mieux, mais proche."
+  }
+ },
+ {
+  "texte": "Ceux qui déléguaient décrochaient.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "asked for explanations and used AI to build their understanding scored 65 per cent or higher, while those who mainly delegated scored under 40 per cent",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Petit groupe, limite dite sur la slide d'avant."
+  }
+ },
+ {
+  "texte": "Données : Anthropic, contribution de décembre 2026",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sa proposition pour l'école : plus d'oraux, plus de travail surveillé, et des élèves qui montrent comment ils ont trouvé la réponse.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "Greater use of supervised work, oral assessment and evidence of how students reached an answer",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Proposition pour l'Australie-Méridionale, pas pour la France."
+  }
+ },
+ {
+  "texte": "Tableau : L'Épreuve orale, Marie-Antoinette Petit-Jean",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Claude is not intended for children, and tools for school students need to be purpose-built with appropriate supervision.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "Claude is not intended for children, and tools for school students need to be purpose-built with appropriate supervision",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Citation complète."
+  }
+ },
+ {
+  "texte": "Anthropic vend Claude, mais pas aux enfants : il faut 18 ans pour utiliser Claude.ai.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "Claude.ai requires users to be 18 or over",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "Claude is not intended for children",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Contrôle d'âge parfait : la phrase parle de la règle."
+  }
+ },
+ {
+  "texte": "L'IA vous aide à penser, ou pense à votre place ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Donnez votre avis en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "L'actu IA, sans le bruit.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Anthropic répond à une commission royale sur l'IA, en Australie-Méridionale.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://gizmodo.com/anthropic-ai-erode-thinking-oral-exams-2000854735",
+    "citation": "Royal Commission into Artificial Intelligence",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "South Australia",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Commission d'un État australien, précisé."
+  }
+ },
+ {
+  "texte": "Dans son étude, la façon d'utiliser l'IA change beaucoup le résultat.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/submissions/organisation/240-Anthropic-Royal-Commission-Submission.pdf",
+    "citation": "the way that people used AI made a significant difference",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Étude de codage, pas d'école."
+  }
+ },
+ {
+  "texte": "Et vous, l'IA vous aide à penser, ou pense à votre place ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Dites-moi en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Ce post a été préparé avec Claude, le modèle d'Anthropic.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sources : contribution d'Anthropic, étude d'Anthropic sur le code, Politico, Gizmodo.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photo : dcJohn (CC BY 2.0, recadrée). Tableau : Marie-Antoinette Petit-Jean (domaine public).",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]
