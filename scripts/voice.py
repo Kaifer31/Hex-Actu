@@ -1,86 +1,56 @@
-"""Voix clonée des Reels, avec Mistral (Voxtral Mini TTS 3.1).
+"""Voix clonée des Reels, avec ElevenLabs (Eleven v4).
 
 Usage :
-    python scripts/voice.py create <enregistrement> --name lucas     # crée la voix, affiche son identifiant
-    python scripts/voice.py say <texte.txt> --out posts/<slug>/export/voix.mp3
-    python scripts/voice.py say <texte.txt> --ref <enregistrement> --out ...   # sans enregistrer la voix
-    python scripts/voice.py delete <voice_id>
+    python scripts/voice.py <texte.txt> --out posts/<slug>/export/voix.mp3
 
-- .env : MISTRAL_API_KEY, puis MISTRAL_VOICE_ID (l'identifiant donné par `create`).
-- Mistral accepte 30 s de référence au plus : le script garde les 29 premières secondes.
-- Le dépôt est public : le script refuse un enregistrement de voix placé dans le dépôt, et n'écrit
-  l'audio généré dans le dépôt que sous posts/<slug>/export/ (ignoré par git).
-- Ton : balises devant une phrase courte, [emotion=surprised], [emotion=curious], [emotion=excited],
-  [emotion=amused]..., [pace=fast]. Liste : https://docs.mistral.ai/studio/audio/text-to-speech/emotion-tags
-- Chaque audio porte le marquage « généré par IA » de Mistral. À la publication, un Reel avec cette voix
-  doit aussi porter l'étiquette IA (is_ai_generated=true).
-Doc : https://docs.mistral.ai/studio/audio/text-to-speech/voice-cloning
+Écrit le MP3 et, à côté, <nom>.json : le début et la fin de chaque mot, pour les sous-titres.
+
+- .env : ELEVENLABS_API_KEY et ELEVENLABS_VOICE_ID (la voix « Lucas », créée à la main sur elevenlabs.io).
+- L'enregistrement de la voix ne va jamais dans ce dépôt, qui est public. L'audio généré n'y va que sous
+  posts/<slug>/export/ (ignoré par git).
+- Ton : balises entre crochets et en anglais, placées là où le ton change, par exemple [curious] ou [laughs].
+- À la publication, un Reel avec cette voix porte l'étiquette IA (is_ai_generated=true).
+Doc : https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps
 """
 import argparse
 import base64
 import json
 import os
-import subprocess
-import tempfile
+import re
 from pathlib import Path
 
 import requests
 
 from common import POSTS, ROOT, env
 
-API = os.getenv("MISTRAL_API_BASE", "https://api.mistral.ai/v1")
-MODEL = os.getenv("MISTRAL_TTS_MODEL", "voxtral-mini-tts-3-1")
-EXPRESSIVENESS = 3  # réglage validé par l'utilisateur le 22/12/2026 (défaut de Mistral : 2, maximum 4)
-MAX_REF_SECONDS = 29  # le MP3 ajoute quelques centièmes : on reste sous la limite de 30 s
+API = os.getenv("ELEVENLABS_API_BASE", "https://api.elevenlabs.io/v1")
+MODEL = os.getenv("ELEVENLABS_MODEL", "eleven_v4")
+STABILITY = 0.5  # point de départ, à régler à l'oreille avec l'utilisateur : plus bas = plus expressif
 
 
-def call(method, path, body=None):
-    key = env("MISTRAL_API_KEY")
+def speak(text):
+    key = env("ELEVENLABS_API_KEY")
     try:
-        r = requests.request(method, f"{API}{path}", json=body, timeout=180,
-                             headers={"Authorization": f"Bearer {key}"})
+        r = requests.post(f"{API}/text-to-speech/{env('ELEVENLABS_VOICE_ID')}/with-timestamps",
+                          params={"output_format": "mp3_44100_128"}, headers={"xi-api-key": key}, timeout=180,
+                          json={"text": text, "model_id": MODEL, "voice_settings": {"stability": STABILITY}})
     except requests.RequestException as e:
-        raise SystemExit(f"Mistral injoignable : {str(e).replace(key, '***')}")
+        raise SystemExit(f"ElevenLabs injoignable : {str(e).replace(key, '***')}")
     if r.status_code >= 400:
-        raise SystemExit(f"Mistral HTTP {r.status_code} : {r.text[:500].replace(key, '***')}")
-    return r.json() if r.content else {}
+        raise SystemExit(f"ElevenLabs HTTP {r.status_code} : {r.text[:500].replace(key, '***')}")
+    return r.json()
 
 
-def speak(body):
-    """Audio lu en flux, comme le mode « Realtime » de la console avec lequel la voix a été validée."""
-    key = env("MISTRAL_API_KEY")
-    audio = b""
-    try:
-        with requests.post(f"{API}/audio/speech", json={**body, "stream": True}, timeout=180, stream=True,
-                           headers={"Authorization": f"Bearer {key}"}) as r:
-            if r.status_code >= 400:
-                raise SystemExit(f"Mistral HTTP {r.status_code} : {r.text[:500].replace(key, '***')}")
-            for line in r.iter_lines():
-                if line.startswith(b"data:") and line[5:].strip() != b"[DONE]":
-                    event = json.loads(line[5:])
-                    if event.get("type") == "speech.audio.delta":
-                        audio += base64.b64decode(event["audio_data"])
-    except requests.RequestException as e:
-        raise SystemExit(f"Mistral injoignable : {str(e).replace(key, '***')}")
-    if not audio:
-        raise SystemExit("Mistral n'a renvoyé aucun audio.")
-    return audio
-
-
-def sample_b64(path):
-    """Enregistrement (m4a, wav, mp3...) converti en MP3 mono, 29 s au plus, en base64."""
-    path = Path(path).resolve()
-    if not path.is_file():
-        raise SystemExit(f"Enregistrement introuvable : {path}")
-    if path.is_relative_to(ROOT):
-        raise SystemExit("Refusé : ce dépôt est public. Range l'enregistrement de ta voix ailleurs.")
-    with tempfile.TemporaryDirectory() as tmp:
-        out = Path(tmp) / "ref.mp3"
-        p = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-vn", "-t", str(MAX_REF_SECONDS),
-                            "-ac", "1", "-b:a", "192k", str(out)], capture_output=True, text=True)
-        if p.returncode:
-            raise SystemExit(f"Conversion impossible : {p.stderr[:300]}")
-        return base64.b64encode(out.read_bytes()).decode()
+def words(alignment):
+    """Regroupe les lettres en mots, sans les balises de ton."""
+    chars = alignment["characters"]
+    starts = alignment["character_start_times_seconds"]
+    ends = alignment["character_end_times_seconds"]
+    text = re.sub(r"\[[^\]]*\]", lambda m: " " * len(m.group()), "".join(chars))
+    if len(text) != len(chars):
+        raise SystemExit("Minutage inattendu : une entrée contient plusieurs caractères.")
+    return [{"word": m.group(), "start": starts[m.start()], "end": ends[m.end() - 1]}
+            for m in re.finditer(r"\S+", text)]
 
 
 def check_out(out):
@@ -95,42 +65,22 @@ def check_out(out):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Voix clonée des Reels (Mistral)")
-    sub = ap.add_subparsers(dest="cmd", required=True)
-    c = sub.add_parser("create")
-    c.add_argument("sample")
-    c.add_argument("--name", required=True)
-    s = sub.add_parser("say")
-    s.add_argument("text")
-    s.add_argument("--out", required=True)
-    s.add_argument("--ref", help="enregistrement de référence, au lieu de MISTRAL_VOICE_ID")
-    d = sub.add_parser("delete")
-    d.add_argument("voice_id")
+    ap = argparse.ArgumentParser(description="Voix clonée des Reels (ElevenLabs)")
+    ap.add_argument("text")
+    ap.add_argument("--out", required=True)
     a = ap.parse_args()
 
-    if a.cmd == "create":
-        voice = call("POST", "/audio/voices", {
-            "name": a.name, "sample_audio": sample_b64(a.sample), "sample_filename": "ref.mp3",
-            "languages": ["fr"], "retention_notice": 1})  # effacée 1 jour après une suppression, au lieu de 30
-        print(f"Voix créée. À mettre dans .env : MISTRAL_VOICE_ID={voice['id']}")
-    elif a.cmd == "say":
-        out = check_out(a.out)
-        text = Path(a.text).read_text(encoding="utf-8").strip()
-        if not text:
-            raise SystemExit("Texte vide.")
-        body = {"model": MODEL, "input": text, "language": "fr",
-                "response_format": "mp3", "watermarking": True, "expressiveness": EXPRESSIVENESS}
-        if a.ref:
-            body["ref_audio"] = sample_b64(a.ref)
-        else:
-            body["voice_id"] = env("MISTRAL_VOICE_ID")
-        audio = speak(body)
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_bytes(audio)
-        print(f"{out} : {len(text)} caractères, environ {len(text) * 13 / 1e6:.3f} $")
-    else:
-        call("DELETE", f"/audio/voices/{a.voice_id}")
-        print("Voix supprimée : inutilisable tout de suite, effacée par Mistral après son délai de conservation.")
+    out = check_out(a.out)
+    text = Path(a.text).read_text(encoding="utf-8").strip()
+    if not text:
+        raise SystemExit("Texte vide.")
+    result = speak(text)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(base64.b64decode(result["audio_base64"]))
+    timed = words(result["alignment"]) if result.get("alignment") else []
+    if timed:
+        out.with_suffix(".json").write_text(json.dumps(timed, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{out} : {len(text)} caractères, {len(timed)} mots minutés")
 
 
 if __name__ == "__main__":
