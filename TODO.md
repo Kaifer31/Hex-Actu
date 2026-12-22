@@ -51,3 +51,8 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    de l'utilisateur et sans visage. La même vidéo part sur TikTok, terminée à la main dans l'application (les règles de TikTok
    refusent un outil fait pour publier sur son propre compte). YouTube Shorts après l'essai. Formats inspirés des comptes anglophones.
    Continuer si le Reel médian fait au moins 2 fois les vues du carrousel médian, ou amène plus d'abonnés ; sinon arrêter.
+   **Voix (22/12/2026)** : « OK, on part sur Mistral alors. » L'utilisateur enregistre sa voix une fois, Mistral (Voxtral TTS 3) lit les scripts
+   (`scripts/voice.py`). D'abord un test d'écoute contre sa vraie voix, sur le script du mariage des agents d'OpenAI.
+   À savoir : modèle en « Public Preview », donc Mistral peut entraîner ses modèles sur les données envoyées, sans opt-out possible.
+   L'enregistrement de sa voix ne va jamais dans ce dépôt, qui est public. Un Reel avec cette voix porte l'étiquette IA.
+   Ordre des plateformes proposé, pas encore confirmé : Reels et YouTube Shorts ensemble, TikTok plus tard à la main.
