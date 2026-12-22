@@ -51,16 +51,29 @@
   }
  },
  {
-  "texte": "En France, les",
-  "type": "",
-  "sources": [],
-  "relecture": {}
- },
- {
-  "texte": "jouets IA restent en rayon.",
-  "type": "",
-  "sources": [],
-  "relecture": {}
+  "texte": "En France, les jouets IA restent en rayon.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+    "citation": "Les marketplaces restent libres d’ignorer le message",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+    "citation": "il ne contraint personne",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html",
+    "citation": "une IA qui est plutôt invisible dans un certain nombre de peluches et de jouets",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'État les approuverait : non, il ne les interdit pas ; la slide 5 dit qu'un appel à suspendre existe."
+  }
  },
  {
   "texte": "5",
