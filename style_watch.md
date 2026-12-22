@@ -6,7 +6,7 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 ## Entraînement 2 du 22/12/2026, 15 h 23 (innover, 6 directions sur le sujet GPT-6.2 Cyber)
 
-En attente du choix de l'utilisateur : rien n'est changé dans `templates/` ni dans la skill. Planche : `examples/entrainement/2026-12-22-directions/planche.jpg`.
+Avis de l'utilisateur : « Les 5 premiers sont pas mal après à voir ce qui marche ». Test sur 10 carrousels (skill, étape 6 ; `templates/styles.css`). Planche : `examples/entrainement/2026-12-22-directions/planche.jpg`.
 Sources d'idées hors Instagram :
 - Affiche suisse : grille, sans serif, très peu de couleurs, photo noir et blanc. https://www.nb.admin.ch/en/the-international-style-1950-1970
 - Unes de Libération et de Society : partir de l'image, un titre composé peut suffire. https://www.konbini.com/photographes/comment-la-presse-francaise-fabrique-ses-meilleures-couvertures

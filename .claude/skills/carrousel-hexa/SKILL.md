@@ -89,6 +89,13 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 
 ## Étape 6 — Construction HTML
 
+**Style du post (test accepté le 22/12/2026, 10 carrousels, 5 styles × 2 appels de fin).** Avant d'écrire les slides : `python scripts/tracker.py cta <slug>` donne ensemble le style et l'appel de fin.
+- `affiche`, `cable`, `une`, `caviarde` : partir de `examples/styles/<style>/slides.html`, charger `brand.css` puis `styles.css`, garder `<body class="style-…">`. `actuel` : le modèle habituel, sans `styles.css`.
+- Slide intérieure : `<h2 class="hit">` de 3 à 6 mots, puis `<p class="tell">` d'une phrase courte. Couverture : un mot ou un chiffre géant dans `<em>` ; régler `--em` pour qu'il tienne sur la largeur.
+- `caviarde` seulement si le sujet parle d'une chose absente, cachée ou refusée ; `cable` demande un dessin simple par sujet. Si le style ne va pas au sujet : `tracker.py cta <slug> --style <autre>`, et le dire à la validation.
+- Plus de 3 barres : `<div class="bars serre">`.
+- `ig_publish.py` refuse un post dont le style ne correspond pas. Bilan : `ig_insights.py report`, chiffres seulement, sans gagnant automatique.
+
 - Copier `templates/` dans le dossier du post (avec `fonts/`) et remplir `slides.html` : garder les modèles utiles parmi couverture, phrase + visuel, capture, citation, chiffre, fiche technique, photo, « ce qu'il faut retenir », cadeau, finale. Ne pas réécrire le CSS de marque dans le post : seulement de petits ajouts propres au post.
 - `render.py` charge Anton et Inter depuis `templates/fonts/` et signale « police non chargée » si une slide retombe sur une police de secours (Arial, plus large, fait déborder les titres) : ne jamais valider un rendu avec cet avertissement.
 - Priorité des visuels : visuels de l'histoire elle-même, vraies vidéos, captures de la source, vraies photos des personnes, et en dernier une image générée sans texte ni chiffre (et alors `"ai_generated": true` dans `meta.json`).
@@ -116,7 +123,7 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 
 - `caption.txt` : 3 à 6 lignes, le fait principal, notre angle, la question finale, mots-clés en français placés dans les phrases (Instagram les lit pour la recherche). **Aucun hashtag** (essai depuis le 22/12/2026 : chez Metricool, 24,3 millions de posts, ceux avec hashtag font 31,7 % de vues en moins ; corrélation seulement, bilan après 10 posts). Finir par une question, puis l'appel de fin attribué au post (voir ci-dessous). Noms de modèles et numéros de version ici plutôt que dans les slides.
 
-**Appel de fin (test accepté le 22/12/2026, 10 posts, un sur deux).** Avant d'écrire la dernière slide et la légende : `python scripts/tracker.py cta <slug>`. Même version aux deux endroits, et jamais les deux appels dans un post. La question ouverte reste dans les deux cas.
+**Appel de fin (test accepté le 22/12/2026, 10 posts, un sur deux).** La commande `python scripts/tracker.py cta <slug>` (étape 6) le donne avec le style. Même version aux deux endroits, et jamais les deux appels dans un post. La question ouverte reste dans les deux cas.
 - `partage` : « Envoyez ce post à [une personne précise] », tirée du sujet et du test d'envoi de l'étape 2. « Envoyez ce post à un parent qui a mis un jouet IA sous le sapin », pas « à un ami que ça intéresse ». Si aucune personne précise ne vient, revoir l'angle.
 - `commentaire` : « Donnez votre avis en commentaire » (slide), « Dites-moi en commentaire » (légende).
 - Post avec cadeau : hors test, ne pas lancer la commande (le DM a besoin du commentaire).
@@ -204,5 +211,5 @@ Chaque veille complète ou corrige cette section.
 
 ## Identité (validée le 21 décembre 2026)
 
-- **Trois couleurs, un rôle chacune** (voir templates/brand.json) : bleu #4F7CFF pour le mot clé des titres, une seule fois par slide (le sous-titre de couverture est en blanc) ; jaune #FFD23F uniquement pour surligner les preuves ; rouge #FF4D3D uniquement pour un badge URGENT. Jamais de bleu et de rouge sur la même slide.
+- **Trois couleurs, un rôle chacune** (voir templates/brand.json) : bleu #4F7CFF pour le mot clé des titres, une seule fois par slide (le sous-titre de couverture est en blanc) ; jaune #FFD23F uniquement pour surligner les preuves ; rouge #FF4D3D uniquement pour un badge URGENT. Jamais de bleu et de rouge sur la même slide. Exception : les 4 styles en test (`templates/styles.css`) ont leurs propres couleurs.
 - **Phrase de fin :** « Suivez @hex_actu. » suivi de « L'actu IA, sans le bruit. » ou « L'essentiel de l'IA. », en alternant. Une variante adaptée au sujet est permise si elle garde le même ton sobre. Noter dans le suivi laquelle a été utilisée.

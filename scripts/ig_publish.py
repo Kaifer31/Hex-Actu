@@ -63,6 +63,7 @@ def problems(post: Path, require_validated=True):
     if any(r["slug"] == post.name and r["step"] == "published" for r in read_csv(LEDGER)):
         out.append("déjà publié selon ledger.csv")
     out += cta_problems(post, (row or {}).get("cta"))
+    out += style_problems(post, (row or {}).get("style"))
     dm = post / "dm.json"
     if dm.exists():
         spec = json.loads(dm.read_text(encoding="utf-8"))
@@ -87,6 +88,16 @@ def cta_problems(post, cta):
         if (share, comment) != (cta == "partage", cta == "commentaire"):
             out.append(f"{name} : l'appel de fin doit être « {cta} » seulement (test de l'appel au partage)")
     return out
+
+
+def style_problems(post, style):
+    """Les slides doivent utiliser le style attribué par `tracker.py cta` (classe du <body>)."""
+    path = post / "slides.html"
+    if not style or not path.exists():
+        return []
+    found = re.search(r'<body[^>]*class="[^"]*\bstyle-(\w+)', path.read_text(encoding="utf-8"))
+    used = found.group(1) if found else "actuel"
+    return [] if used == style else [f"slides.html : style « {used} » au lieu de « {style} » (test des styles)"]
 
 
 def replaced_problem(old_slug):

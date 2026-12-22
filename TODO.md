@@ -50,6 +50,9 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
 7 bis. **Test de l'appel au partage** (accepté le 22/12/2026) : 10 posts, un sur deux finit par « Envoyez ce post à… » au lieu de
    l'appel à commenter. `tracker.py cta <slug>` attribue la version, bilan avec `ig_insights.py report`. Les posts GPT-6.2 Cyber et
    « IA et réflexion » du 22/12 ne comptent pas.
+7 ter. **Test des 5 styles** (accepté le 22/12/2026, mêmes 10 carrousels que 7 bis) : style actuel, affiche, câble, une de journal,
+   code caviardé, chacun une fois avec chaque appel de fin. Attribution : `tracker.py cta <slug>`. Premier post : jouets IA, en affiche.
+   Le style se juge sur la portée, l'appel sur les partages par personne touchée. 2 posts par style : des indices, pas des preuves.
 8. **Reels et TikTok** (décidé le 22/12/2026) : essai de 10 sujets en 2 semaines, chacun en carrousel et en Reel, avec la voix
    de l'utilisateur et sans visage. La même vidéo part sur TikTok, terminée à la main dans l'application (les règles de TikTok
    refusent un outil fait pour publier sur son propre compte). YouTube Shorts après l'essai. Formats inspirés des comptes anglophones.
