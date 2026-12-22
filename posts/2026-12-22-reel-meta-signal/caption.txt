@@ -1,0 +1,15 @@
+L'IA de Meta a lu des messages Signal, sans casser le chiffrement.
+
+> Muse, l'agent IA de Meta, est passé par les notifications d'un téléphone Android.
+> Reuters l'a testé avec les équipes de Signal et de l'AI Now Institute. Sur iPhone, les mêmes demandes ont été bloquées.
+> Meta parle d'« incidents isolés » et dit que Muse n'accède aux autres applis qu'avec les autorisations que tu lui donnes.
+> Muse est en France depuis le 7 décembre. On n'a trouvé aucun test de la version française.
+
+Bon à savoir : dans les réglages de Signal, tu peux masquer le nom et le message dans les notifications.
+
+Tu lui ouvres tes notifs, oui ou non ? Dis-moi en commentaire.
+
+Sources : Reuters (18 novembre 2026), Meta, Signal.
+Voix générée par IA. Écran de téléphone reconstitué.
+Vidéos : RDNE Stock project, Özgür Sürmeli, Guillaume Boulanger (Pexels), ProblemLöserTV (CC BY 3.0).
+Photos : Mika Baumeister, YiChuan Li, Chidera Faustina Okeke, Florian Olivo (Unsplash), PiarasÓ Mídheach / Web Summit Rio / Sportsfile (CC BY 2.0), Anthony Quintano (CC BY 2.0), LPS.1 (CC0). Images recadrées.
