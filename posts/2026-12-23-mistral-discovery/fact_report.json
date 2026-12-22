@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-22T22:01:03",
+ "empreinte": "10a18a83454ecb2a69f7adfa8b64c4619700ec3a1b5bf22c2c3dd99c037f5243",
+ "sources": [
+  {
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "def80d7c00f67d84afdf071dae6c434be463222f687a41727843d079a51b330a"
+  },
+  {
+   "url": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "89679afafd1c8f3ae3ded44a5bf1ff85b3685f3802ec3eeb125fce277e86ce7f"
+  },
+  {
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "8a57bc3a72b39a854d589b3b3153434e37135ba1511e53af9a67d4495290ac5f"
+  },
+  {
+   "url": "https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "16a59bac8ff7891e18870d278bceb3f8ea13fe5dad190b39842ae5ca61cff678"
+  },
+  {
+   "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "41b3522edd3ce1d5d1787a495a8e8561273246dc16e562e10f731cded033e692"
+  },
+  {
+   "url": "https://cryptography-letter.ai",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "6eb6147464e340c052212149562b666d6384f53c682275da8dd59f8ed1e4074c"
+  }
+ ],
+ "problemes": []
+}

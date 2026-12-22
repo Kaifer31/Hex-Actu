@@ -1,0 +1,12 @@
+« Notre manager, c'est ChatGPT » : l'intelligence artificielle s'invite entre les chefs et leurs équipes.
+
+> 55 % des cadres managers utilisent l'IA au travail au moins une fois par semaine, contre 42 % un an plus tôt, selon l'Apec.
+> Parmi ceux qui l'utilisent régulièrement, 60 % lui font rédiger des messages à leurs équipes.
+> Dans un test réalisé par Claude et supervisé par Ethan Mollick, Claude Opus 5.6 rend 52 % des travaux de bureau courants sans retouche, d'après des IA qui notent son travail.
+> Les employeurs et les dossiers du test sont inventés.
+
+Un message de votre chef écrit par l'IA : ça passe ? Envoyez ce post à un collègue qui a déjà eu le doute.
+
+Crédits : carrousel préparé avec Claude, un modèle d'Anthropic.
+Sources : AFP, Apec, Ethan Mollick (GitHub).
+Photos : Israel Andrade et Proxyclick (Unsplash), recadrées.

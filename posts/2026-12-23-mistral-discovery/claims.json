@@ -1,0 +1,584 @@
+[
+ {
+  "texte": "Sources : Anthropic, 18 décembre ; Mistral, 22 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Anthropic bride Claude.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+    "citation": "Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tout Claude serait bridé. La slide 2 précise : seulement la recherche en pre-training."
+  }
+ },
+ {
+  "texte": "Mistral promet l'inverse.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "we release what underpins our results: methodologies, datasets, and thinking traces",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "Openness is the bedrock of science.",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Mistral promettrait un accès sans aucune règle. Il promet de publier ses méthodes et données, dit slide 6."
+  }
+ },
+ {
+  "texte": "Claude dit non",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Claude refuserait tout. La phrase suivante limite au pre-training."
+  }
+ },
+ {
+  "texte": "Opus 5.6 bloque la recherche en pre-training des LLM.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+    "citation": "Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la recherche en IA serait bloquée. La phrase dit pre-training seulement."
+  }
+ },
+ {
+  "texte": "Dans l'appli, la demande part vers un modèle plus ancien.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Blocked work will fall back to an earlier Claude model automatically in our apps",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'API ferait pareil. La phrase dit « dans l'appli », l'API est au choix du développeur."
+  }
+ },
+ {
+  "texte": "Source : Anthropic, 18 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "I don't want Claude to help build dangerous models without safeguards [...]",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "I don’t want Claude to help build dangerous models without safeguards",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "La coupe changerait le sens : la suite ajoute une autre crainte, elle ne nuance pas."
+  },
+  "contre": {
+   "recherche": "Lu la suite de la phrase coupée",
+   "resultat": "Suite : « or to feed an intelligence explosion that humans can’t control », même sens"
+  }
+ },
+ {
+  "texte": "La peur d'une course",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "an important way to reduce the risks of accelerating AI development",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "to feed an intelligence explosion that humans can’t control",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "On inventerait une peur : l'auteur parle bien d'une accélération dangereuse."
+  }
+ },
+ {
+  "texte": "Un cofondateur d'Anthropic ne veut pas non plus que Claude aide des régimes autoritaires, comme la Chine, à rattraper les démocraties.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ce serait notre avis sur la Chine. La phrase l'attribue au cofondateur."
+  }
+ },
+ {
+  "texte": "Source : Sam McCandlish, Anthropic, 18 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Our internal research models do not have these limits [...]",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Our internal research models do not have these limits",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Coupe trompeuse : la suite dit seulement que les raisons sont expliquées plus bas."
+  }
+ },
+ {
+  "texte": "Sauf en interne",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Our internal research models do not have these limits",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune précaution en interne : la phrase suivante cite celles d'Anthropic."
+  }
+ },
+ {
+  "texte": "Anthropic garde cette capacité pour ses propres modèles.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "people might reasonably object that we’re keeping a capability for ourselves",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Our internal research models do not have these limits",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Anthropic le cacherait. C'est l'entreprise qui le reconnaît elle-même."
+  }
+ },
+ {
+  "texte": "L'entreprise dit pouvoir protéger ses découvertes et ralentir si besoin.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "we can guard it, test the models we build with it, and slow down if we need to",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "On garantirait que c'est vrai. La phrase dit « dit pouvoir »."
+  }
+ },
+ {
+  "texte": "Mistral réplique",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/",
+    "citation": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/",
+    "citation": "We believe this is highly unscientific and dangerous",
+    "nature": "presse"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "A scientist’s access to the best AI models should not depend on who signs their paycheck",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Mistral nommerait Anthropic. Le message vise une poignée d'entreprises, sans nom."
+  }
+ },
+ {
+  "texte": "L'entreprise française dénonce une poignée d'entreprises qui choisissent quels scientifiques ont accès aux IA de pointe.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/",
+    "citation": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/",
+    "citation": "We believe this is highly unscientific and dangerous",
+    "nature": "presse"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "A scientist’s access to the best AI models should not depend on who signs their paycheck",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ce serait un fait établi. « Dénonce » dit que c'est l'avis de Mistral."
+  }
+ },
+ {
+  "texte": "Photo : Arthur Mensch, PDG de Mistral. Jan2342342423, CC0, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sa réponse : publier",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "we release what underpins our results: methodologies, datasets, and thinking traces",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Mistral publierait tout. La source liste méthodes, données et traces."
+  }
+ },
+ {
+  "texte": "Une douzaine de scientifiques, une base de maths ouverte avec le CNRS et l'Inria, un modèle prévu avec le CERN.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "It numbers a dozen scientists",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "we are building an open mathematical dataset with CNRS, INRIA, and mathematicians worldwide",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "With CERN, Mistral signed a statement of intent to build a spec",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le modèle du CERN existerait déjà. La phrase dit « prévu »."
+  }
+ },
+ {
+  "texte": "Photo : tunnel du LHC, Julian Herzog, CC BY-SA 3.0, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "280",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+    "citation": "more than 280 cryptographers",
+    "nature": "presse"
+   },
+   {
+    "url": "https://cryptography-letter.ai",
+    "citation": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le chiffre serait exact : la légende dit « plus de 280 »."
+  }
+ },
+ {
+  "texte": "cryptographes protestent aussi",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+    "citation": "more than 280 cryptographers",
+    "nature": "presse"
+   },
+   {
+    "url": "https://cryptography-letter.ai",
+    "citation": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ils protesteraient contre le même blocage. La phrase suivante dit « d'autres blocages »."
+  }
+ },
+ {
+  "texte": "Ils visent d'autres blocages d'Anthropic et d'OpenAI, qui freinent la recherche de failles dans le chiffrement.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://cryptography-letter.ai",
+    "citation": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://cryptography-letter.ai",
+    "citation": "Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://cryptography-letter.ai",
+    "citation": "The current restrictions hinder that work",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ils voudraient un accès sans limite. La légende parle d'un accès, la lettre garde des garde-fous."
+  }
+ },
+ {
+  "texte": "Sources : lettre ouverte du 11 décembre ; Gizmodo",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Qui doit décider : les labos ou les chercheurs ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Donnez votre avis en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "L'essentiel de l'IA.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Anthropic bride Claude, Mistral promet l'inverse.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+    "citation": "Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research",
+    "nature": "presse"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "we release what underpins our results: methodologies, datasets, and thinking traces",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Même lecture que la couverture : la ligne suivante précise le blocage et la promesse."
+  }
+ },
+ {
+  "texte": "Depuis Claude Opus 5.6, la recherche en pre-training des LLM est bloquée et, dans l'appli, la demande part vers un modèle plus ancien.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+    "citation": "Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Blocked work will fall back to an earlier Claude model automatically in our apps",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Même l'API basculerait seule. « Dans l'appli » le limite."
+  }
+ },
+ {
+  "texte": "Anthropic veut éviter que des modèles dangereux se répandent.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Dangerous models could spread.",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "I don’t want Claude to help build dangerous models without safeguards",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ce serait la seule raison. La phrase dit ce que l'entreprise veut éviter, sans « seule »."
+  }
+ },
+ {
+  "texte": "Ses propres modèles de recherche n'ont pas ces limites.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "citation": "Our internal research models do not have these limits",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune règle du tout. « Ces limites » renvoie au blocage cité avant."
+  },
+  "contre": {
+   "recherche": "Relu tout l'article d'Anthropic : limites éventuelles sur les modèles internes",
+   "resultat": "L'article dit deux fois que ses modèles de recherche n'ont pas ces limites, et cite d'autres précautions"
+  }
+ },
+ {
+  "texte": "Mistral lance Mistral Discovery, une équipe de recherche qui veut publier ses méthodes et ses jeux de données.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "citation": "we release what underpins our results: methodologies, datasets, and thinking traces",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/",
+    "citation": "Introducing Mistral Discovery, our new research team with one goal",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tout serait déjà publié. La phrase dit « veut publier »."
+  }
+ },
+ {
+  "texte": "Sur un autre blocage, plus de 280 cryptographes demandent à Anthropic et à OpenAI un accès à leurs modèles de pointe.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+    "citation": "more than 280 cryptographers",
+    "nature": "presse"
+   },
+   {
+    "url": "https://cryptography-letter.ai",
+    "citation": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ils répondraient au blocage de décembre. La phrase dit « sur un autre blocage »."
+  }
+ },
+ {
+  "texte": "Dites-le en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Crédits : carrousel préparé avec Claude, un modèle d'Anthropic.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sources : Anthropic, Mistral, lettre ouverte des cryptographes, Gizmodo.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photos : Jan2342342423 (CC0), Julian Herzog (CC BY-SA 3.0), recadrées.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]

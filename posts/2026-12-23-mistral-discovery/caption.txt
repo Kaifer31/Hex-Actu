@@ -1,0 +1,12 @@
+Anthropic bride Claude, Mistral promet l'inverse.
+
+> Depuis Claude Opus 5.6, la recherche en pre-training des LLM est bloquée et, dans l'appli, la demande part vers un modèle plus ancien.
+> Anthropic veut éviter que des modèles dangereux se répandent. Ses propres modèles de recherche n'ont pas ces limites.
+> Mistral lance Mistral Discovery, une équipe de recherche qui veut publier ses méthodes et ses jeux de données.
+> Sur un autre blocage, plus de 280 cryptographes demandent à Anthropic et à OpenAI un accès à leurs modèles de pointe.
+
+Qui doit décider : les labos ou les chercheurs ? Dites-le en commentaire.
+
+Crédits : carrousel préparé avec Claude, un modèle d'Anthropic.
+Sources : Anthropic, Mistral, lettre ouverte des cryptographes, Gizmodo.
+Photos : Jan2342342423 (CC0), Julian Herzog (CC BY-SA 3.0), recadrées.
