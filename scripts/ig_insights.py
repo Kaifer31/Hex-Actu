@@ -62,6 +62,36 @@ def num(v):
         return 0
 
 
+def cta_report(rows):
+    """Bilan du test de l'appel de fin : partages pour 100 personnes touchées, par version."""
+    groups = {c: [r for r in rows if r.get("cta") == c and num(r.get("reach_24h"))] for c in tracker.CTAS}
+    if not any(groups.values()):
+        return
+    print("Test de l'appel de fin (24 h) :")
+    rates, shares = {}, 0
+    for c, rs in groups.items():
+        if not rs:
+            print(f"  {c:12} pas encore de chiffres")
+            continue
+        rates[c] = statistics.median(100 * num(r.get("shares_24h")) / num(r["reach_24h"]) for r in rs)
+        shares += sum(num(r.get("shares_24h")) for r in rs)
+        print(f"  {c:12} partages pour 100 personnes (médiane) {rates[c]:>5.2f}"
+              f"  commentaires/post {statistics.mean(num(r.get('comments_24h')) for r in rs):>5.1f}  ({len(rs)} posts)")
+    done = sum(len(rs) for rs in groups.values())
+    if done < tracker.CTA_TEST_SIZE:
+        print(f"  Trop tôt pour conclure : {done} posts mesurés sur {tracker.CTA_TEST_SIZE}.")
+    elif shares < 10:
+        print(f"  Pas de conclusion : {shares} partages en tout, il en faut au moins 10.")
+    elif rates["partage"] == rates["commentaire"]:
+        print("  Aucune différence entre les deux appels.")
+    elif rates["partage"] >= 2 * rates["commentaire"]:
+        print("  L'appel au partage fait au moins 2 fois mieux : proposer de le garder.")
+    elif rates["commentaire"] >= 2 * rates["partage"]:
+        print("  L'appel à commenter fait au moins 2 fois mieux : proposer d'y revenir.")
+    else:
+        print("  Écart de moins du double : pas de différence nette.")
+
+
 def cmd_report(_a):
     rows = [r for r in tracker.load() if r.get("reach_24h") not in (None, "")]
     if not rows:
@@ -77,6 +107,7 @@ def cmd_report(_a):
         for g, rs in sorted(groups.items()):
             print(f"  {label:7} {g:20} portée {statistics.median(num(r['reach_24h']) for r in rs):>7.0f}"
                   f"  abonnés/post {statistics.mean(num(r.get('follows_24h')) for r in rs):>5.1f}  ({len(rs)} posts)")
+    cta_report(rows)
     print("Par post (24 h) :")
     for r in rows:
         print(f"  {r['slug']:40} portée {num(r['reach_24h']):>6}  partages {num(r.get('shares_24h')):>4}"

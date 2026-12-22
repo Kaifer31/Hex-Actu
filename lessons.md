@@ -32,6 +32,8 @@ Format : date · slug · tes mots exacts · ce qui n'allait pas · nouvelle règ
 
 - 22/12/2026 · légendes · « fait les modif que tu as conseillé sur le reste » · les légendes finissaient par 4 hashtags · règle : aucun hashtag, mots-clés dans les phrases, une question et un appel à commenter ; bilan après 10 posts contre les 3 premiers posts · étapes mises à jour : skill carrousel-hexa (étape 9), `ig_publish.py` refuse une légende avec hashtag.
 
+- 22/12/2026 · appel au partage · « tu peux faire les tests que tu as conseillés pour l'appel au partage » · tous les posts finissaient par un appel à commenter, alors que le partage en message est le signal cité par le patron d'Instagram pour toucher des inconnus · règle : sur 10 posts, un sur deux demande d'envoyer le post à une personne précise, à la place de l'appel à commenter ; bilan sur les partages par personne touchée, seul un écart du double compte · étape mise à jour : skill carrousel-hexa (étapes 6 et 9), `tracker.py cta`, `ig_publish.py`, `ig_insights.py report`.
+
 - 22/12/2026 · Reels · « on part avec ma voix » et « le plus important c'est de t'inspirer de ce qu'il se fait dans le monde anglophone pour le faire en français » · règle : Reels avec la voix de l'utilisateur, sans visage ; s'inspirer des formats des comptes anglophones (structure, durée, rythme), jamais de leurs textes, images ou vidéos · étape : TODO.md, point 8.
 
 - 22/12/2026 · canal d'échange · « Est-ce qu'au final ce serait pas juste mieux que tu m'envoies tout, heu, ici, au moins c'est centralisé? » · les échanges étaient partagés entre Slack et les fils du projet · règle : sujets, aperçus et validations arrivent dans le fil du projet, plus sur Slack · étapes : routine/PROMPT.md, section Slack ; TODO.md, point 3.h.

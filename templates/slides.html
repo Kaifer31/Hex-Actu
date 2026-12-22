@@ -121,11 +121,12 @@
   <div class="num">{{n}}/{{total}}</div>
 </section>
 
-<!-- FINALE : question ouverte et neutre, puis la signature (alterner les deux formules de brand.json) -->
+<!-- FINALE : question ouverte et neutre, l'appel de fin donné par « tracker.py cta », puis la signature (alterner les deux formules de brand.json).
+     commentaire : Donnez votre avis en commentaire.   partage : Envoyez ce post à {{personne précise}}. -->
 <section class="slide finale">
   <div class="content center">
     <h2 class="big">{{question_debut}} <em>{{mot_cle}}</em> {{question_fin}}</h2>
-    <p class="cta">Donnez votre avis en commentaire.<br><b>Suivez @hex_actu.</b> {{signature}}</p>
+    <p class="cta">{{appel_de_fin}}<br><b>Suivez @hex_actu.</b> {{signature}}</p>
   </div>
   <div class="num">{{n}}/{{total}}</div>
 </section>

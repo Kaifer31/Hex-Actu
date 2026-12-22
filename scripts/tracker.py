@@ -6,6 +6,7 @@ Usage :
   python scripts/tracker.py set 2026-12-21-mistral instagram_url=https://... posted_at=...
   python scripts/tracker.py list [--status "Pour validation"]
   python scripts/tracker.py keywords
+  python scripts/tracker.py cta 2026-12-21-mistral      version du test « appel au partage » pour ce post
   python scripts/tracker.py queue-add --title "..." --score 18 --source URL
 
 Option future : synchroniser vers Google Sheets (gspread ou l'outil Google Workspace en ligne de commande).
@@ -27,8 +28,12 @@ FIELDS = ["slug", "status", "pillar", "format", "score", "title", "source", "sli
           "followers_at_post", "reach_24h", "likes_24h", "comments_24h", "saved_24h", "shares_24h",
           "followers_24h", "reach_7d", "likes_7d", "comments_7d", "saved_7d", "shares_7d",
           "followers_7d", "views_24h", "follows_24h", "profile_visits_24h",
-          "views_7d", "follows_7d", "profile_visits_7d", "dm_sent", "updated_at", "notes_utilisateur"]
+          "views_7d", "follows_7d", "profile_visits_7d", "dm_sent", "cta", "updated_at", "notes_utilisateur"]
 QUEUE_FIELDS = ["added_at", "title", "score", "source", "decision"]
+
+# Test de l'appel de fin (accord de l'utilisateur, 22/12/2026) : un post sur deux demande un partage.
+CTAS = ["partage", "commentaire"]
+CTA_TEST_SIZE = 10
 
 
 def load():
@@ -89,6 +94,25 @@ def cmd_set(a):
     print(f"Mis à jour : {a.slug}")
 
 
+def cmd_cta(a):
+    """Attribue la version de l'appel de fin. Relancer la commande sur le même post ne change rien."""
+    rows = load()
+    r = find(rows, a.slug)
+    if not r:
+        raise SystemExit(f"Slug introuvable : {a.slug}")
+    if not r.get("cta"):
+        used = [x["cta"] for x in rows if x.get("cta") and x.get("status") not in ("Refusé", "Abandonné")]
+        if len(used) >= CTA_TEST_SIZE:
+            print(f"Test complet ({len(used)} posts) : faire le bilan (ig_insights.py report). "
+                  "En attendant, garder l'appel à commenter.")
+            return
+        # La version la moins utilisée ; à égalité, le partage. Un post abandonné est donc remplacé.
+        r["cta"] = min(CTAS, key=used.count)
+        r["updated_at"] = datetime.now().isoformat(timespec="minutes")
+        save(rows)
+    print(f"{a.slug} : appel « {r['cta']} »")
+
+
 def cmd_list(a):
     for r in load():
         if a.status and r.get("status") != a.status:
@@ -138,6 +162,9 @@ def main():
     s.add_argument("slug")
     s.add_argument("pairs", nargs="+")
     s.set_defaults(f=cmd_set)
+    s = sub.add_parser("cta")
+    s.add_argument("slug")
+    s.set_defaults(f=cmd_cta)
     s = sub.add_parser("list")
     s.add_argument("--status")
     s.set_defaults(f=cmd_list)
