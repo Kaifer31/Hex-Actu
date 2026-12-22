@@ -188,19 +188,18 @@ L'utilisateur n'aime pas encore notre style d'écriture (lessons.md, 21/12/2026)
 dans notre ton d'actu professionnel :
 - **Une slide = une preuve + une seule phrase** de 15 à 25 mots qui dit ce qu'il faut en retenir. Pas d'empilement de faits
   façon dépêche (« Deux modèles, Flash et Nano. Poids ouverts : … ») : les détails vont dans la légende ou la fiche technique.
-- **Parler au lecteur** (à l'essai, 22/12) : au moins une slide intérieure dit « vous » et vise une situation précise : « Vous débutez dans votre métier ? … », « Vous codez avec Claude ? … ». Constat du 22/12 : 2 slides intérieures sur 30 le faisaient. Ne jamais prêter au lecteur le résultat d'une étude menée sur d'autres.
-- **Dire en français ce que dit la capture** (à l'essai, 22/12) : sous une citation en anglais, la phrase en donne le sens, pas seulement le contexte. « Trop compter sur l'IA peut user les compétences dont vous avez besoin » plutôt que « Anthropic cite ce risque ».
+- **L'impact d'abord** (retour du 22/12, avant/après rejeté : « Ct mieux avant plus impactant et efficace ») : le titre dit qui et quoi, chaque slide donne son fait tout de suite, en phrases courtes. Pas de relance artificielle (« un détail change la lecture »), pas de question adressée au lecteur pour introduire un fait (« Vous débutez dans votre métier ? »). En cas de doute, la version la plus directe gagne.
+- **Relier au lecteur** : au moins une slide sur deux dit ce que ça change pour lui (son travail, ses données, ses outils).
 - **Faire parler les autres** : introduire la réaction ou le chiffre par qui le dit. Structures à réécrire à notre façon :
   « Ce qui inquiète : si …, alors … », « [Qui il est] prévient : … », « Un point fait consensus : … ».
 - **Partir de l'image** (approuvé le 21/12) : la phrase parle de ce qu'on voit et ajoute ce que l'image ne dit pas. « 0,2 point : c'est tout ce qui sépare… » plutôt que « Sur l'indice X, A fait 40,4 contre 40,6 ».
 - **Finir sur le contraste** (approuvé le 21/12) : deux temps, la seconde partie renverse ou mesure la première. « Une seule carte suffit. Mais une carte de data center, pas celle de votre PC. »
-- **Laisser une porte ouverte** (approuvé le 21/12) : la couverture ou la slide annonce un « mais » que la suivante explique. « Mistral talonne DeepSeek. Mais pas tout seul. » La slide suivante répond dès ses premiers mots (à l'essai, 22/12) : « Mais réparer n'est qu'une moitié de l'histoire. » puis « La même IA sait attaquer. »
+- **Laisser une porte ouverte** (approuvé le 21/12) : la couverture ou la slide annonce un « mais » que la suivante explique. « Mistral talonne DeepSeek. Mais pas tout seul. »
 - **Mise en avant** : `<b>` s'affiche en bleu, donc **un seul groupe de mots par slide** (2 à 5 mots), celui qu'on lirait seul en survolant.
 - **Typographie** : espace insécable avant « ? », « ! », « : » dans les titres (`&nbsp;`), sinon le signe part seul à la ligne.
 - **Légende** : la phrase choc en première ligne, puis 3 à 5 points « > fait », puis ce que ça change.
 - **Formats à essayer** : « 96 heures après la sortie de X : ce que les gens en font » au prochain gros lancement ;
   « ce que ça change pour votre vie privée » ; frise chronologique (une date par slide, dernière slide « Et maintenant ? »).
-- **Pistes, pas encore des règles** : finir sur une question à laquelle on répond avec son vécu (« La dernière fois, l'IA vous a expliqué, ou a fait à votre place ? ») ; mettre en slide 2 le fait qui nuance le titre, au lieu de le garder pour la légende (« 101 élus n'ont pas voté »).
 Chaque veille complète ou corrige cette section.
 
 ## Identité (validée le 21 décembre 2026)

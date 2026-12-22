@@ -6,6 +6,8 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 ## Entraînement du 22/12/2026, 15 h 12 (écriture, 4 de nos carrousels réécrits)
 
+**Résultat : rejeté par l'utilisateur (« Ct mieux avant plus impactant et efficace »).** Ne pas reprendre les tournures de ces exercices. Les règles à l'essai sont retirées de la skill.
+
 Pas de collecte Instagram : pas de clés ni d'accès à l'API dans cet environnement. Aucun nouveau carrousel concurrent étudié. Matière : nos 6 carrousels en ligne ou programmés,
 les mécanismes notés le 21/12, et des articles et titres de Futurism et The Rundown AI (deux comptes de la liste).
 
@@ -19,7 +21,7 @@ Piste, vue dans des articles et pas des carrousels : la source se contredit elle
 https://www.therundown.ai/news https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop
 Pas concluant : les nouveaux titres. Sur 4 carrousels, un seul a été changé, les autres étaient déjà clairs.
 Mise en page à l'essai, pas dans templates/ : citations et barres plus grandes. Au-delà de 3 barres, ça déborde sur le texte, et `render.py` ne le signale pas : regarder les slides.
-À refaire avec les clés : une vraie collecte, pour confirmer ou retirer les règles « à l'essai, 22/12 ».
+À refaire avec les clés : une vraie collecte, en cherchant ce qui rend une slide plus directe.
 Exercices : `examples/entrainement/2026-12-22-ia-erode-reflexion/`, `2026-12-22-gpt-6-2-cyber/`, `2026-12-22-puces-chine/`, `2026-12-21-claude-opus-5-6/`.
 
 ## Entraînement du 21/12/2026, 22 h 22 (12 comptes, 7 planches étudiées, 1 tour : phrases et mise en page)
