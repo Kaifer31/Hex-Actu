@@ -55,8 +55,8 @@ def speak(body):
                            headers={"Authorization": f"Bearer {key}"}) as r:
             if r.status_code >= 400:
                 raise SystemExit(f"Mistral HTTP {r.status_code} : {r.text[:500].replace(key, '***')}")
-            for line in r.iter_lines(decode_unicode=True):
-                if line and line.startswith("data:") and line[5:].strip() != "[DONE]":
+            for line in r.iter_lines():
+                if line.startswith(b"data:") and line[5:].strip() != b"[DONE]":
                     event = json.loads(line[5:])
                     if event.get("type") == "speech.audio.delta":
                         audio += base64.b64decode(event["audio_data"])
