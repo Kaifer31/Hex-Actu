@@ -42,7 +42,7 @@ Statuts dans le suivi : Proposé, Accepté, Refusé, En construction, Pour valid
 - `TODO.md` : les tâches en cours, dans l'ordre décidé avec l'utilisateur. La relire en début de session.
 - `lessons.md` : chaque correction de l'utilisateur, avec ses mots exacts et la règle qui en découle.
 - `growth_log.md` : revue du lundi.
-- `routine/PROMPT.md` : consignes d'un passage, lancé à la main pour le moment (« lance un passage »).
+- `routine/PROMPT.md` : consignes de la routine quotidienne (choix à 9 h, validation à 10 h, publications à 12 h 30, 18 h et 21 h 30), à l'essai du 23 au 30/12/2026.
 
 ## Règles de travail
 
