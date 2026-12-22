@@ -1,4 +1,4 @@
-"""Voix clonée des Reels, avec Mistral (Voxtral TTS 3).
+"""Voix clonée des Reels, avec Mistral (Voxtral Mini TTS 3.1).
 
 Usage :
     python scripts/voice.py create <enregistrement> --name lucas     # crée la voix, affiche son identifiant
@@ -10,12 +10,15 @@ Usage :
 - Mistral accepte 30 s de référence au plus : le script garde les 29 premières secondes.
 - Le dépôt est public : le script refuse un enregistrement de voix placé dans le dépôt, et n'écrit
   l'audio généré dans le dépôt que sous posts/<slug>/export/ (ignoré par git).
+- Ton : balises devant une phrase courte, [emotion=surprised], [emotion=curious], [emotion=excited],
+  [emotion=amused]..., [pace=fast]. Liste : https://docs.mistral.ai/studio/audio/text-to-speech/emotion-tags
 - Chaque audio porte le marquage « généré par IA » de Mistral. À la publication, un Reel avec cette voix
   doit aussi porter l'étiquette IA (is_ai_generated=true).
 Doc : https://docs.mistral.ai/studio/audio/text-to-speech/voice-cloning
 """
 import argparse
 import base64
+import json
 import os
 import subprocess
 import tempfile
@@ -26,7 +29,8 @@ import requests
 from common import POSTS, ROOT, env
 
 API = os.getenv("MISTRAL_API_BASE", "https://api.mistral.ai/v1")
-MODEL = os.getenv("MISTRAL_TTS_MODEL", "voxtral-mini-tts-3-0")
+MODEL = os.getenv("MISTRAL_TTS_MODEL", "voxtral-mini-tts-3-1")
+EXPRESSIVENESS = 3  # réglage validé par l'utilisateur le 22/12/2026 (défaut de Mistral : 2, maximum 4)
 MAX_REF_SECONDS = 29  # le MP3 ajoute quelques centièmes : on reste sous la limite de 30 s
 
 
@@ -40,6 +44,27 @@ def call(method, path, body=None):
     if r.status_code >= 400:
         raise SystemExit(f"Mistral HTTP {r.status_code} : {r.text[:500].replace(key, '***')}")
     return r.json() if r.content else {}
+
+
+def speak(body):
+    """Audio lu en flux, comme le mode « Realtime » de la console avec lequel la voix a été validée."""
+    key = env("MISTRAL_API_KEY")
+    audio = b""
+    try:
+        with requests.post(f"{API}/audio/speech", json={**body, "stream": True}, timeout=180, stream=True,
+                           headers={"Authorization": f"Bearer {key}"}) as r:
+            if r.status_code >= 400:
+                raise SystemExit(f"Mistral HTTP {r.status_code} : {r.text[:500].replace(key, '***')}")
+            for line in r.iter_lines(decode_unicode=True):
+                if line and line.startswith("data:") and line[5:].strip() != "[DONE]":
+                    event = json.loads(line[5:])
+                    if event.get("type") == "speech.audio.delta":
+                        audio += base64.b64decode(event["audio_data"])
+    except requests.RequestException as e:
+        raise SystemExit(f"Mistral injoignable : {str(e).replace(key, '***')}")
+    if not audio:
+        raise SystemExit("Mistral n'a renvoyé aucun audio.")
+    return audio
 
 
 def sample_b64(path):
@@ -64,8 +89,8 @@ def check_out(out):
         parts = out.relative_to(POSTS).parts if out.is_relative_to(POSTS) else ()
         if len(parts) < 3 or parts[1] != "export":
             raise SystemExit("Refusé : dans le dépôt, l'audio va dans posts/<slug>/export/ (ignoré par git).")
-    if out.suffix not in (".mp3", ".wav"):
-        raise SystemExit("Le fichier de sortie doit finir par .mp3 ou .wav.")
+    if out.suffix != ".mp3":
+        raise SystemExit("Le fichier de sortie doit finir par .mp3.")
     return out
 
 
@@ -94,12 +119,12 @@ def main():
         if not text:
             raise SystemExit("Texte vide.")
         body = {"model": MODEL, "input": text, "language": "fr",
-                "response_format": out.suffix[1:], "watermarking": True}
+                "response_format": "mp3", "watermarking": True, "expressiveness": EXPRESSIVENESS}
         if a.ref:
             body["ref_audio"] = sample_b64(a.ref)
         else:
             body["voice_id"] = env("MISTRAL_VOICE_ID")
-        audio = base64.b64decode(call("POST", "/audio/speech", body)["audio_data"])
+        audio = speak(body)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_bytes(audio)
         print(f"{out} : {len(text)} caractères, environ {len(text) * 13 / 1e6:.3f} $")
