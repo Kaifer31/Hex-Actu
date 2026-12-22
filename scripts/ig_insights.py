@@ -3,6 +3,8 @@
 API (doc Meta « Insights ») : GET /<MEDIA_ID>/insights?metric=...  et  GET /<IG_USER_ID>?fields=followers_count
 Métriques demandées : reach, views, likes, comments, saved, shares, follows, profile_visits.
 Vérifié le 21/12/2026 sur un carrousel publié, en Unified Login : toutes acceptées par l'API.
+Pour un Reel, la doc ne donne ni `follows` ni `profile_visits`, mais deux mesures en plus : le temps moyen
+regardé et la part de vues passées avant 3 secondes. Pas encore essayé sur un vrai Reel.
 `follows` donne directement les abonnés gagnés grâce au post ; le relevé du nombre total d'abonnés
 (followers.csv) sert de contrôle.
 Les statistiques du compte ne sont pas disponibles sous 100 abonnés ; celles des posts, si.
@@ -21,15 +23,36 @@ from common import DATA, account, ig_request, append_csv
 import tracker
 
 METRICS = ["reach", "views", "likes", "comments", "saved", "shares", "follows", "profile_visits"]
+REEL_BASE = ["reach", "views", "likes", "comments", "saved", "shares"]
+# Nom chez Instagram -> colonne du suivi. Valeurs gardées telles que l'API les donne.
+REEL_EXTRA = {"ig_reels_avg_watch_time": "avg_watch", "reels_skip_rate": "skip_rate"}
 FOLLOWERS = DATA / "followers.csv"
 
 
-def fetch(media_id):
-    res = ig_request("GET", f"{media_id}/insights", params={"metric": ",".join(METRICS)})
+def is_reel(row):
+    return (row.get("format") or "").strip().lower() == "reel"
+
+
+def read_metrics(media_id, names):
+    res = ig_request("GET", f"{media_id}/insights", params={"metric": ",".join(names)})
     out = {}
     for m in res.get("data", []):
         vals = m.get("values") or [{}]
         out[m["name"]] = m.get("total_value", {}).get("value", vals[0].get("value", ""))
+    return out
+
+
+def fetch(row):
+    """Mesures du post, par nom de colonne. Celles qu'Instagram ne donne pas restent absentes."""
+    if not is_reel(row):
+        return read_metrics(row["media_id"], METRICS)
+    out = read_metrics(row["media_id"], REEL_BASE)
+    for name, col in REEL_EXTRA.items():
+        # Une par une : reels_skip_rate est encore « en développement », son refus ne doit pas bloquer l'autre.
+        try:
+            out[col] = read_metrics(row["media_id"], [name]).get(name, "")
+        except RuntimeError as e:
+            print(f"{row['slug']} : {name} indisponible ({e})")
     return out
 
 
@@ -39,6 +62,7 @@ def cmd_run(_a):
     append_csv(FOLLOWERS, {"at": datetime.now().isoformat(timespec="minutes"), "followers": followers},
                ["at", "followers"])
     rows = tracker.load()
+    failed = 0
     now = datetime.now(timezone.utc)
     for r in rows:
         if r.get("status") != "Publié" or not r.get("media_id") or not r.get("posted_at"):
@@ -47,12 +71,18 @@ def cmd_run(_a):
         age_h = (now - posted).total_seconds() / 3600
         for suffix, hours in (("24h", 24), ("7d", 168)):
             if age_h >= hours and not r.get(f"reach_{suffix}"):
-                stats = fetch(r["media_id"])
-                for k in METRICS:
+                try:
+                    stats = fetch(r)
+                except RuntimeError as e:
+                    print(f"{r['slug']} : stats {suffix} non lues ({e})")
+                    failed += 1
+                    continue
+                for k in METRICS + list(REEL_EXTRA.values()):
                     r[f"{k}_{suffix}"] = stats.get(k, "")
                 r[f"followers_{suffix}"] = followers
                 print(f"{r['slug']} : stats {suffix} enregistrées")
     tracker.save(rows)
+    return 1 if failed else 0
 
 
 def num(v):
@@ -109,6 +139,24 @@ def style_report(rows):
               f"  abonnés {sum(num(r.get('follows_24h')) for r in rs):>3}  ({len(rs)} post{'s' if len(rs) > 1 else ''})")
 
 
+def follows_mean(rows):
+    vals = [num(r.get("follows_24h")) for r in rows if not is_reel(r)]
+    return f"{statistics.mean(vals):>5.1f}" if vals else "    ?"
+
+
+def reel_report(rows):
+    """Les trois signaux cités par le patron d'Instagram : partages et likes par personne touchée, temps regardé."""
+    rows = [r for r in rows if is_reel(r) and num(r.get("reach_24h"))]
+    if not rows:
+        return
+    print("Reels (24 h) :")
+    for r in rows:
+        reach = num(r["reach_24h"])
+        print(f"  {r['slug']:40} pour 100 personnes : partages {100 * num(r.get('shares_24h')) / reach:.2f}"
+              f", likes {100 * num(r.get('likes_24h')) / reach:.2f}"
+              f"  temps moyen {r.get('avg_watch_24h') or '?'}  passés avant 3 s {r.get('skip_rate_24h') or '?'}")
+
+
 def cmd_report(_a):
     rows = [r for r in tracker.load() if r.get("reach_24h") not in (None, "")]
     if not rows:
@@ -123,21 +171,23 @@ def cmd_report(_a):
             groups.setdefault(key(r) or "?", []).append(r)
         for g, rs in sorted(groups.items()):
             print(f"  {label:7} {g:20} portée {statistics.median(num(r['reach_24h']) for r in rs):>7.0f}"
-                  f"  abonnés/post {statistics.mean(num(r.get('follows_24h')) for r in rs):>5.1f}  ({len(rs)} posts)")
+                  f"  abonnés/post {follows_mean(rs)}  ({len(rs)} posts)")
     cta_report(rows)
     style_report(rows)
+    reel_report(rows)
     print("Par post (24 h) :")
     for r in rows:
         print(f"  {r['slug']:40} portée {num(r['reach_24h']):>6}  partages {num(r.get('shares_24h')):>4}"
-              f"  enregistrements {num(r.get('saved_24h')):>4}  abonnés {num(r.get('follows_24h')):+d}")
+              f"  enregistrements {num(r.get('saved_24h')):>4}"
+              + ("  abonnés non donnés par Instagram" if is_reel(r) else f"  abonnés {num(r.get('follows_24h')):+d}"))
 
 
 def cmd_show(a):
     r = tracker.find(tracker.load(), a.slug)
     if not r or not r.get("media_id"):
         raise SystemExit("Post absent du suivi ou pas encore publié.")
-    stats = fetch(r["media_id"])
-    print(f"{a.slug} (publié {r.get('posted_at')}) : " + ", ".join(f"{k} {stats.get(k, '?')}" for k in METRICS))
+    stats = fetch(r)
+    print(f"{a.slug} (publié {r.get('posted_at')}) : " + ", ".join(f"{k} {v}" for k, v in stats.items()))
 
 
 def main():
@@ -149,7 +199,7 @@ def main():
     s.add_argument("slug")
     s.set_defaults(f=cmd_show)
     a = ap.parse_args()
-    a.f(a)
+    return a.f(a)
 
 
 if __name__ == "__main__":
