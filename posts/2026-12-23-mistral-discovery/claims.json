@@ -102,7 +102,7 @@
   "relecture": {}
  },
  {
-  "texte": "I don't want Claude to help build dangerous models without safeguards [...]",
+  "texte": "« Je ne veux pas que Claude aide à construire des modèles dangereux sans garde-fous [...] »",
   "type": "fait",
   "sources": [
    {
@@ -118,7 +118,8 @@
   "contre": {
    "recherche": "Lu la suite de la phrase coupée",
    "resultat": "Suite : « or to feed an intelligence explosion that humans can’t control », même sens"
-  }
+  },
+  "traduction": true
  },
  {
   "texte": "La peur d'une course",
@@ -161,13 +162,13 @@
   }
  },
  {
-  "texte": "Source : Sam McCandlish, Anthropic, 18 décembre",
+  "texte": "Source : Sam McCandlish, Anthropic, 18 décembre. Traduit de l'anglais",
   "type": "source",
   "sources": [],
   "relecture": {}
  },
  {
-  "texte": "Our internal research models do not have these limits [...]",
+  "texte": "« Nos modèles de recherche internes n'ont pas ces limites [...] »",
   "type": "fait",
   "sources": [
    {
@@ -179,7 +180,8 @@
   "relecture": {
    "verdict": "confirmé",
    "pire_lecture": "Coupe trompeuse : la suite dit seulement que les raisons sont expliquées plus bas."
-  }
+  },
+  "traduction": true
  },
  {
   "texte": "Sauf en interne",
@@ -332,6 +334,26 @@
   "type": "source",
   "sources": [],
   "relecture": {}
+ },
+ {
+  "texte": "Plus de",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+    "citation": "more than 280 cryptographers",
+    "nature": "presse"
+   },
+   {
+    "url": "https://cryptography-letter.ai",
+    "citation": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le chiffre serait exact : la légende dit « plus de 280 »."
+  }
  },
  {
   "texte": "280",

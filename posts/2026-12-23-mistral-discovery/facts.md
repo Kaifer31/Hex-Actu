@@ -17,7 +17,7 @@ Note : le carrousel parle d'Anthropic et il est préparé avec Claude, un modèl
   - « Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research » (https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976)
 - Dans l'appli, la demande part vers un modèle plus ancien.
   - « Blocked work will fall back to an earlier Claude model automatically in our apps » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
-- I don't want Claude to help build dangerous models without safeguards [...]
+- « Je ne veux pas que Claude aide à construire des modèles dangereux sans garde-fous [...] » (traduit)
   - « I don’t want Claude to help build dangerous models without safeguards » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
 - La peur d'une course
   - « an important way to reduce the risks of accelerating AI development » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
@@ -25,7 +25,7 @@ Note : le carrousel parle d'Anthropic et il est préparé avec Claude, un modèl
 - Un cofondateur d'Anthropic ne veut pas non plus que Claude aide des régimes autoritaires, comme la Chine, à rattraper les démocraties.
   - « I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
   - « By Sam McCandlish, Co-Founder and Responsible Scaling Officer » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
-- Our internal research models do not have these limits [...]
+- « Nos modèles de recherche internes n'ont pas ces limites [...] » (traduit)
   - « Our internal research models do not have these limits » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
 - Sauf en interne
   - « Our internal research models do not have these limits » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
@@ -48,7 +48,7 @@ Note : le carrousel parle d'Anthropic et il est préparé avec Claude, un modèl
   - « It numbers a dozen scientists » (https://mistral.ai/news/mistral-discovery/)
   - « we are building an open mathematical dataset with CNRS, INRIA, and mathematicians worldwide » (https://mistral.ai/news/mistral-discovery/)
   - « With CERN, Mistral signed a statement of intent to build a spec » (https://mistral.ai/news/mistral-discovery/)
-- 280
+- Plus de 280
   - « more than 280 cryptographers » (https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048)
   - « We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse » (https://cryptography-letter.ai)
 - cryptographes protestent aussi
