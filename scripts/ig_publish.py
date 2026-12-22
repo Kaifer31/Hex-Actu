@@ -46,8 +46,8 @@ def problems(post: Path, require_validated=True):
         out.append("caption.txt manquant ou vide")
     elif len(caption.read_text(encoding="utf-8")) > 2200:
         out.append("légende de plus de 2 200 caractères")
-    elif caption.read_text(encoding="utf-8").count("#") > 5:
-        out.append("plus de 5 hashtags")
+    elif caption.read_text(encoding="utf-8").count("#") > 0:
+        out.append("hashtag dans la légende (essai sans hashtag depuis le 22/12/2026)")
     report = post / "export" / "render_report.json"
     if report.exists() and json.loads(report.read_text(encoding="utf-8")):
         out.append("render.py a signalé des débordements")
