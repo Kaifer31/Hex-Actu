@@ -29,7 +29,8 @@ FIELDS = ["slug", "status", "pillar", "format", "score", "title", "source", "sli
           "followers_at_post", "reach_24h", "likes_24h", "comments_24h", "saved_24h", "shares_24h",
           "followers_24h", "reach_7d", "likes_7d", "comments_7d", "saved_7d", "shares_7d",
           "followers_7d", "views_24h", "follows_24h", "profile_visits_24h",
-          "views_7d", "follows_7d", "profile_visits_7d", "dm_sent", "cta", "style", "updated_at", "notes_utilisateur"]
+          "views_7d", "follows_7d", "profile_visits_7d",
+          "avg_watch_24h", "skip_rate_24h", "avg_watch_7d", "skip_rate_7d", "dm_sent", "cta", "style", "updated_at", "notes_utilisateur"]
 QUEUE_FIELDS = ["added_at", "title", "score", "source", "decision"]
 
 # Test de l'appel de fin (accord de l'utilisateur, 22/12/2026) : un post sur deux demande un partage.

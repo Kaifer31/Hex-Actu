@@ -1,7 +1,18 @@
 # Routine @hex_actu
 
-**Lancement à la main pour le moment** (décision de l'utilisateur du 21/12/2026) : un passage se fait quand il écrit « lance un passage ». Ne pas créer de tâche programmée sans sa demande.
-**À la fin de chaque passage**, envoyer une notification sur son téléphone (outil PushNotification) : une ligne qui dit ce qui l'attend (sujets à choisir, post à valider), ou qu'il n'y a rien à faire.
+**Routine quotidienne à l'essai du 23 au 30/12/2026** (demandée par l'utilisateur le 22/12/2026) : « à 9 heures, tu me fais choisir les sujets. À 10 heures, tu me les fais valider les trois d'un coup. Et après, tu publies aux heures que tu as données », « à 18 heures le reel », « on commence la routine dès demain ». Chaque jour : un Reel et deux carrousels. Tout se passe dans un seul fil du projet.
+
+## La journée (heure de Paris)
+
+- **7 h** : lire l'existant (étape 2 plus bas), chercher les actus de moins de 24 h (48 h au plus), vérifier chaque source, noter sur 25, écrire `proposals/`. Commencer les recherches des sujets les mieux notés.
+- **9 h, choix** : un message avec **10 sujets numérotés, du plus frais au plus ancien** : titre, score sur 25, date, Reel ou carrousel, une phrase, source. Finir par un conseil : un Reel, deux carrousels. L'utilisateur tient à ce format ; pas de carte à trois options. Un sujet sous 19/25 est signalé. Moins de 10 sujets valables : en envoyer moins et le dire. Sans réponse à 9 h 20 : préparer les sujets conseillés, sans rien publier.
+- **9 h à 10 h, construction** : skill `carrousel-hexa` pour les carrousels ; voix ElevenLabs « Lucas - 1 » et étiquette IA pour le Reel.
+- **10 h, validation** : les trois posts dans un seul message (aperçu vidéo, couverture, légende). Un « valider » vaut pour les posts montrés dans ce message, sauf ceux qu'il corrige ; un post corrigé est remontré.
+- **12 h 30** carrousel 1, **18 h** Reel, **21 h 30** carrousel 2, seulement après « valider » et avec le verrou de faits ouvert. Un post en retard ne décale pas les autres : il attend un créneau libre à 3 h d'écart, ou le lendemain. Pas assez de bons sujets : moins de posts.
+- **21 h 45, bilan** : posts en ligne, chiffres à 24 h, corrections du jour transformées en règles dans `lessons.md`, et trois lignes à l'utilisateur (ce qui a marché, ce qui a raté, ce qu'on garde). Un seul changement testé par semaine, choisi le lundi.
+- **30/12** : si le carrousel médian fait moins de la moitié des vues du Reel médian, proposer un carrousel par jour et un deuxième Reel (règle proposée, pas encore confirmée).
+
+Le détail de chaque tâche est dans « À chaque passage ». Quand les deux se contredisent, cette section l'emporte.
 
 Tu es la routine du compte @hex_actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/skills/carrousel-hexa/SKILL.md` avant tout.
 

@@ -1,0 +1,130 @@
+/* Les 4 styles en test (accord de l'utilisateur, 22/12/2026), en plus du style actuel (« actuel » : brand.css seul).
+   Charger après brand.css, puis choisir : <body class="style-affiche | style-cable | style-une | style-caviarde">.
+   Même balisage que brand.css, avec deux ajouts :
+   - couverture : <h1 class="big"><em>MOT GÉANT</em> le reste du titre</h1>, taille du mot géant avec style="--em:300px" ;
+   - slides intérieures : <h2 class="hit">3 à 6 mots</h2> avant <p class="tell"> (une phrase courte).
+   Modèles complets : examples/styles/<style>/slides.html. */
+
+@font-face { font-family: Abril; src: url("fonts/abril-fatface-latin-400-normal.woff2"); font-display: block; }
+@font-face { font-family: Archivo; src: url("fonts/archivo-black-latin-400-normal.woff2"); font-display: block; }
+@font-face { font-family: PTSerif; src: url("fonts/pt-serif-latin-400-normal.woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: PTSerif; src: url("fonts/pt-serif-latin-700-normal.woff2"); font-weight: 700; font-display: block; }
+
+/* ---------- Commun aux 4 styles ---------- */
+[class^="style-"] { --em: 300px; --v: 640px; }
+[class^="style-"] .slide { background: var(--fond); color: var(--encre); }
+[class^="style-"] :is(.src, .num, .credit) { color: inherit; font-weight: 500; opacity: .85; z-index: 2; }
+[class^="style-"] .cover .credit { left: var(--side); right: auto; font-size: 22px; }
+[class^="style-"] :is(.cover-id, .handle) { z-index: 3; color: inherit; text-shadow: none; }
+[class^="style-"] .cover-id .logo { box-shadow: none; }
+[class^="style-"] :is(.fade, .stage.cover-top::after) { display: none; }
+[class^="style-"] .content { z-index: 2; }
+[class^="style-"] .cover .content { top: 150px; }
+[class^="style-"] .cover .big { font-size: 112px; text-shadow: none; }
+[class^="style-"] .cover .big em { position: absolute; top: 0; left: 0; font-size: var(--em); line-height: 1; color: inherit; white-space: nowrap; }
+[class^="style-"] .lab .content { justify-content: flex-end; gap: 22px; }
+[class^="style-"] .lab .handle { margin-bottom: auto; }
+[class^="style-"] .stage { top: 130px; height: 560px; }
+[class^="style-"] .stage .quote { font-size: 60px; line-height: 1.28; }
+[class^="style-"] .hit { font-weight: 400; font-size: 120px; line-height: 1; }
+[class^="style-"] .tell { font-size: 44px; line-height: 1.24; font-weight: 600; min-height: 0; }
+[class^="style-"] .tell b { color: inherit; }
+[class^="style-"] .figure { flex: none; margin-bottom: auto; }
+[class^="style-"] .figure .value { font-size: var(--v); line-height: 1; color: inherit; }
+/* Barres : 3 lignes au plus en grand. À partir de 4, ajouter la classe .serre. */
+[class^="style-"] .bars { width: 960px; display: flex; flex-direction: column; gap: 34px; }
+[class^="style-"] .bars .ttl { font-size: 34px; font-weight: 600; }
+[class^="style-"] .bars .row { position: relative; font-size: 44px; font-weight: 700; padding-bottom: 62px; }
+[class^="style-"] .bars .row span { float: right; font-weight: 800; }
+[class^="style-"] .bars .row i { position: absolute; left: 0; bottom: 0; height: 48px; background: var(--gris); }
+[class^="style-"] .bars .row.me i { background: var(--encre); }
+[class^="style-"] .bars.serre { gap: 20px; }
+[class^="style-"] .bars.serre .row { font-size: 34px; padding-bottom: 32px; }
+[class^="style-"] .bars.serre .row i { height: 22px; }
+[class^="style-"] .finale .cta b { color: inherit; }
+
+/* ---------- 1. Affiche : aplat jaune, photo en deux couleurs, un mot géant ---------- */
+.style-affiche { --fond: #FFD23F; --encre: #0B0D10; --gris: rgba(11,13,16,.28); --em: 320px; }
+.style-affiche .bleed { top: 300px; height: 660px; filter: grayscale(1) contrast(1.5) brightness(1.12); mix-blend-mode: multiply;
+  -webkit-mask: linear-gradient(transparent, #000 26%); mask: linear-gradient(transparent, #000 26%); }
+.style-affiche .cover .big { color: var(--fond); }
+.style-affiche .cover .big em { color: var(--encre); }
+.style-affiche .cover::before, .style-affiche .photo-bas::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: #0B0D10; z-index: 1; }
+.style-affiche .cover .credit { color: #fff; }
+.style-affiche :is(.hit) { font-family: var(--title); text-transform: uppercase; font-size: 138px; }
+.style-affiche .quote { background: #0B0D10; border: 0; border-radius: 0; color: #fff; }
+/* Slide photo : ajouter .photo-bas */
+.style-affiche .stage.cover-top { top: 0; height: 800px; }
+.style-affiche .stage.cover-top img { filter: grayscale(1) contrast(1.5) brightness(1.12); mix-blend-mode: multiply; }
+.style-affiche .photo-bas::before { height: 620px; }
+.style-affiche .photo-bas { color: #fff; }
+.style-affiche .photo-bas .hit { color: var(--fond); }
+/* Chiffre géant : ajouter .bleu */
+.style-affiche .bleu { background: #4F7CFF; }
+.style-affiche .bleu .value { color: #0B0D10; }
+.style-affiche .bleu { color: #fff; }
+.style-affiche .finale { background: #0B0D10; color: #fff; }
+.style-affiche .finale .big, .style-affiche .finale .big em { color: var(--fond); }
+
+/* ---------- 2. Câble : un dessin qui continue d'une slide à l'autre ----------
+   Le tracé est écrit une fois en haut du fichier (<path id="fil">). Chaque slide k (0, 1, 2…) en montre sa part :
+   <svg class="fil" viewBox="{1080 × k} 0 1080 1350"><use href="#fil"/><use href="#fil" class="pointille"/></svg> */
+.style-cable { --fond: #FF7A45; --encre: #0B0D10; --gris: #fff; --em: 150px; }
+.style-cable .fil { position: absolute; inset: 0; width: 1080px; height: 1350px; fill: none; stroke: #0B0D10; stroke-width: 46; stroke-linecap: round; }
+.style-cable .fil .pointille { stroke: #fff; stroke-width: 7; stroke-dasharray: 1 34; }
+.style-cable .dessin { position: absolute; inset: 0; width: 1080px; height: 1350px; fill: none; stroke: #0B0D10; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; z-index: 1; }
+.style-cable .stage { z-index: 1; }
+.style-cable :is(.cover .big, .hit, .finale .big, .figure .value) { font-family: Archivo; text-transform: none; letter-spacing: -3px; }
+.style-cable .cover .big { font-size: 100px; }
+.style-cable .hit { font-size: 100px; }
+.style-cable .stage.fit > * { background: #fff; border: 12px solid #0B0D10; border-radius: 34px; padding: 40px; }
+.style-cable .stage.fit .bars { width: 960px; gap: 22px; }
+.style-cable .stage.fit .bars { --gris: #B9BDC4; }
+.style-cable .stage.cover-top { top: 150px; height: 540px; left: 60px; right: 60px; }
+.style-cable .stage.cover-top img { border: 12px solid #0B0D10; border-radius: 34px; }
+.style-cable .finale .big { font-size: 96px; }
+.style-cable .finale .big em { color: #fff; }
+
+/* ---------- 3. Une de journal ---------- (date : <div class="handle" data-date="Mardi 22 décembre 2026">) */
+.style-une { --fond: #F1ECE0; --encre: #141210; --gris: #A8A296; --em: 210px; }
+.style-une :is(.cover-id, .handle) { font: 400 70px/1 Abril; letter-spacing: 0; border-bottom: 6px solid #141210; padding-bottom: 12px; justify-content: space-between; align-items: flex-end; }
+.style-une .cover-id { top: 48px; right: var(--side); }
+.style-une :is(.cover-id, .handle) .logo { display: none; }
+.style-une :is(.cover-id, .handle)::after { content: attr(data-date); font: 700 26px/1.2 PTSerif; }
+.style-une .cover .content { top: 160px; }
+.style-une .cover .big { font: 700 46px/1.24 PTSerif; text-transform: none; letter-spacing: 0; }
+.style-une .cover .big em { font: 400 var(--em)/.95 Abril; letter-spacing: -2px; }
+.style-une .bleed { top: 600px; left: var(--side); width: 960px; height: 440px; filter: grayscale(1) contrast(1.35); }
+.style-une .hit { font-family: Abril; font-size: 122px; line-height: .98; letter-spacing: -2px; }
+.style-une .tell { font: 400 43px/1.3 PTSerif; }
+.style-une .tell :is(b, strong) { font-weight: 700; }
+.style-une .stage { top: 170px; height: 520px; }
+.style-une .stage.cover-top { top: 170px; height: 540px; left: var(--side); right: var(--side); }
+.style-une .stage img { filter: grayscale(1) contrast(1.35); }
+.style-une .stage.fit img { filter: none; border-radius: 0; }
+.style-une .quote { background: none; border: 0; border-top: 3px solid; border-bottom: 3px solid; border-radius: 0; padding: 36px 0; font-family: PTSerif; }
+.style-une .figure .value { font-family: Abril; }
+.style-une .bars { font-family: PTSerif; }
+.style-une .finale .big { font: 400 118px/1 Abril; text-transform: none; letter-spacing: -2px; }
+.style-une .finale .big em { color: inherit; text-decoration: underline; text-decoration-thickness: 8px; text-underline-offset: 14px; }
+
+/* ---------- 4. Code caviardé : ce qui manque est barré de noir ----------
+   À réserver aux sujets où une information manque, est cachée ou refusée.
+   Lignes de code : <div class="stage code"><p style="--x:1"><i style="width:220px"></i>…</p>…</div>. Mot caché : <span class="noir">█████</span>.
+   Phrase clé : <mark>. */
+.style-caviarde { --fond: #F7F7F4; --encre: #0B0D10; --gris: #C9CAC6; }
+.style-caviarde :is(.cover .big, .hit, .finale .big, .figure .value) { font-family: Archivo; text-transform: none; letter-spacing: -3px; line-height: 1.1; }
+.style-caviarde .cover .big { font-size: 106px; }
+.style-caviarde .cover .big em { position: static; font-size: inherit; line-height: inherit; }
+.style-caviarde .hit { font-size: 104px; }
+.style-caviarde mark { background: #FFD23F; padding: 0 16px; border-radius: 0; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.style-caviarde .cover mark { display: inline-block; }
+.style-caviarde .noir { background: #0B0D10; color: #0B0D10; }
+.style-caviarde .stage.code { display: block; top: 160px; height: 680px; padding: 0 60px; overflow: hidden; }
+.style-caviarde .stage.code p { display: flex; gap: 18px; height: 62px; padding-left: calc(var(--x, 0) * 52px); }
+.style-caviarde .stage.code i { height: 42px; background: #0B0D10; }
+.style-caviarde .stage.cover-top img { filter: grayscale(1) contrast(1.3); }
+.style-caviarde .stage.cover-top { top: 150px; height: 540px; }
+.style-caviarde .quote { background: none; border: 0; border-left: 14px solid #0B0D10; border-radius: 0; padding: 10px 0 10px 44px; }
+.style-caviarde .finale .big { font-size: 104px; }
+.style-caviarde .finale .big em { color: inherit; background: #FFD23F; }
