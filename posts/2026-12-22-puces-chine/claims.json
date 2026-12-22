@@ -1,0 +1,456 @@
+[
+ {
+  "texte": "Photo : Pokiiri, CC BY-SA 4.0, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "331 à 0 : le Congrès veut priver la Chine des meilleures puces IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "clearing the measure unanimously by a bipartisan vote of 331-0",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "citation": "passed by a vote of 331-0 on Monday",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit to--",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "La loi serait déjà en vigueur : « veut » et la slide 2 disent que la signature manque."
+  },
+  "contre": {
+   "recherche": "« seulement les plus avancées ? »",
+   "resultat": "Oui : le texte distingue les puces « restricted » (Blackwell), interdites, et « covered » (H200), sous licence. « Meilleures » se limite aux premières."
+  }
+ },
+ {
+  "texte": "331 - 0",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "clearing the measure unanimously by a bipartisan vote of 331-0",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "citation": "passed by a vote of 331-0 on Monday",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Vote des deux chambres : la phrase dessous précise la Chambre."
+  }
+ },
+ {
+  "texte": "Le vote de la Chambre américaine, lundi.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "clearing the measure unanimously by a bipartisan vote of 331-0",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "citation": "passed by a vote of 331-0 on Monday",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : lundi 21 décembre."
+  }
+ },
+ {
+  "texte": "Le Sénat avait déjà dit oui à l'unanimité.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "The Senate unanimously passed the bill early Sunday and it now heads to President Donald Trump",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "citation": "it heads to US President Donald Trump for his signature",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Vote nominal au Sénat : on dit seulement « à l’unanimité »."
+  }
+ },
+ {
+  "texte": "Il manque la signature de Trump.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "The Senate unanimously passed the bill early Sunday and it now heads to President Donald Trump",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "citation": "it heads to US President Donald Trump for his signature",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Trump aurait promis de signer : non, on dit que sa signature manque."
+  }
+ },
+ {
+  "texte": "Source : ABC News, 21 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "15 jours",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "The Commerce Department would be barred from issuing export licenses for restricted chips to companies inside China and could issue licenses for covered chips with 15 days",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "Not fewer than 15 days prior to approving any license",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Délai mal compris : la phrase dessous l’explique."
+  }
+ },
+ {
+  "texte": "Les puces Blackwell de Nvidia seraient interdites de vente en Chine.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "\"restricted,\" which would include Nvidia's advanced Blackwell chips, and \"covered,\" which includes the older Nvidia H200 chips",
+    "nature": "presse"
+   },
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "The Commerce Department would be barred from issuing export licenses for restricted chips to companies inside China and could issue licenses for covered chips with 15 days",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit to--",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Interdites partout : la phrase dit « en Chine ». Conditionnel, la loi n’est pas signée."
+  }
+ },
+ {
+  "texte": "Pour les H200, plus anciennes, le Congrès serait prévenu 15 jours avant.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "\"restricted,\" which would include Nvidia's advanced Blackwell chips, and \"covered,\" which includes the older Nvidia H200 chips",
+    "nature": "presse"
+   },
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "The Commerce Department would be barred from issuing export licenses for restricted chips to companies inside China and could issue licenses for covered chips with 15 days",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "Not fewer than 15 days prior to approving any license",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "H200 en vente libre : non, il faut une licence, d’où le préavis au Congrès."
+  }
+ },
+ {
+  "texte": "Et la France ?",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Le texte prévoit un suivi des puces IA de data center exportées vers un pays étranger, sans se limiter à la Chine.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "shall require any covered integrated circuit product that is exported, reexported, or in-country transferred to or within a foreign country to be secured by a chip security mechanism",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "components that are not designed or marketed for artificial intelligence datacenter use",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "La France serait visée nommément : la phrase dit « un pays étranger », sans la nommer comme cible."
+  },
+  "contre": {
+   "recherche": "Exemption pour les alliés cherchée dans le texte définitif (« allies », « exempt »).",
+   "resultat": "Aucune exemption dans l’article sur le suivi ; les méthodes peuvent varier selon les régions, dit en slide 5."
+  }
+ },
+ {
+  "texte": "Capture : texte de loi S. 6088, govinfo.gov",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Audits sur place, attestations ou localisation par ping : la méthode reste à choisir.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "periodic on-site audits or inventories",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "periodic attestations by a U.S.-headquartered entity",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "ping-based location verification",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "may select various chip security mechanisms tailored for different geographical regions and parties",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un GPS dans chaque puce : la phrase liste trois méthodes possibles."
+  }
+ },
+ {
+  "texte": "La loi n'impose pas de kill switch.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "Nothing in this section may be construed to direct the Under Secretary--",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le kill switch serait interdit : non, la phrase dit que la loi ne l’impose pas."
+  },
+  "contre": {
+   "recherche": "« kill switch », « geofencing » et « disable » cherchés dans tout le texte définitif.",
+   "resultat": "Aucun article ne l’impose ; la règle d’interprétation l’écarte."
+  }
+ },
+ {
+  "texte": "Photo : Gregory Rocher, Ifremer, CC BY 4.0",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "We firmly oppose the U.S. overstretching the concept of national security, abusing export controls and imposing illicit sanctions.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+    "citation": "We firmly oppose the U.S. overstretching the concept of national security, abusing export controls and imposing illicit sanctions.",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Citation complète, sans coupe."
+  }
+ },
+ {
+  "texte": "Pékin a réagi lundi, après le vote du Sénat : la Chine annonce des mesures pour protéger ses intérêts.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+    "citation": "We firmly oppose the U.S. overstretching the concept of national security, abusing export controls and imposing illicit sanctions.",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+    "citation": "the U.S. Senate has passed legislation",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+    "citation": "China will take measures to firmly protect its sovereignty, security and development interests",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+    "citation": "December 21, 2026",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Mesures précises déjà prises : non, « annonce des mesures » sans détail, comme le texte officiel."
+  }
+ },
+ {
+  "texte": "Source : ministère chinois des Affaires étrangères",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivre les puces à l'étranger : sécurité ou contrôle ?",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Donnez votre avis en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "L'actu IA, sans le bruit.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "101 élus de la Chambre n'ont pas voté.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "101 lawmakers skipped the vote",
+    "nature": "presse"
+   },
+   {
+    "url": "https://clerk.house.gov/Votes/2026382",
+    "citation": "not voting: 101",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ils s’y opposeraient : on dit seulement qu’ils n’ont pas voté."
+  },
+  "contre": {
+   "recherche": "Autre raison de l’absence ?",
+   "resultat": "ABC donne 331 présents sur le vote et 101 absents, sans motif."
+  }
+ },
+ {
+  "texte": "La Maison-Blanche n'a pas dit si Trump signera.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "citation": "The White House did not respond to questions about whether Trump would sign the bill",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "citation": "it heads to US President Donald Trump for his signature",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Trump refuserait : non, on dit qu’il n’y a pas de réponse."
+  },
+  "contre": {
+   "recherche": "Recherche « Trump sign veto Export Controls Modernization Act » le 22/12.",
+   "resultat": "Aucune signature ni aucun veto annoncé."
+  }
+ },
+ {
+  "texte": "Le suivi des puces exportées serait exigé dans l'année qui suit la signature.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "shall require any covered integrated circuit product that is exported, reexported, or in-country transferred to or within a foreign country to be secured by a chip security mechanism",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "citation": "Not later than one year after the date of the enactment of this Act",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Suivi immédiat : la phrase donne le délai d’un an."
+  }
+ },
+ {
+  "texte": "Sécurité, ou contrôle ?",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Dites-moi en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sources : texte de loi S. 6088, ministère chinois des Affaires étrangères, ABC News, Al Jazeera, NPR.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photos : Pokiiri (CC BY-SA 4.0, recadrée), Gregory Rocher / Ifremer (CC BY 4.0).",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]

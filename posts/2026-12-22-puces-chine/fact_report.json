@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-22T09:31:49",
+ "empreinte": "a7390a68499779b188fddba3653ad88b8166bfff4df81d1fdde831980923aad9",
+ "sources": [
+  {
+   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "80b79c23450a0e70b1c1016879315d472cd820baa2cc3dc12f671c9ceb5841a5"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "a05a3a0e5e80834024718b91e840b4bb6acf63744fe3f67a944bf317aca83b90"
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "fe1a0e7f472c869a3e12d2f44533b28bec30f29c2a1cfc1f0df04486b67d5a1e"
+  },
+  {
+   "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "87644ae711462a9cb90a40a68e56626f4fc8c25ae5e9f3f27d7bd4dab96ff576"
+  },
+  {
+   "url": "https://clerk.house.gov/Votes/2026382",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "93586242c39115aefa42ddf32774ad24d018300fa3ddd1901f8a93ebf0f4b343"
+  }
+ ],
+ "problemes": []
+}
