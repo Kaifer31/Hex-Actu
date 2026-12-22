@@ -1,0 +1,254 @@
+{
+ "_note": "Modèle : comptes, chiffres et liens inventés, à remplacer. Les idées viennent du premier tableau (22/12/2026).",
+ "tableau": 0,
+ "date": "2026-12-22",
+ "theme": "la première image d'un Reel",
+ "titre": "Comment arrêter le pouce dès la première image",
+ "idees": [
+  {
+   "nom": "Donner un ordre",
+   "note": 9,
+   "pourquoi": "On obéit avant de réfléchir, donc on reste.",
+   "pour_nous": "ouvrir par « Regarde ce pouce », jamais par le nom d'une IA.",
+   "innovation": false,
+   "exemples": [
+    {
+     "compte": "compte_a",
+     "chiffre": "1 M de vues, 1 × son habitude",
+     "lien": "https://www.instagram.com/exemple/1a/",
+     "alt": "Exemple A",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_b",
+     "chiffre": "800 000 vues, 3 × son habitude",
+     "lien": "https://www.instagram.com/exemple/1b/",
+     "alt": "Exemple B",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_c",
+     "chiffre": "pas de chiffre, c'est un pari",
+     "lien": "https://www.instagram.com/exemple/1c/",
+     "alt": "Exemple C",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 256,
+     "h": 342
+    }
+   ]
+  },
+  {
+   "nom": "Objet étrange, bandeau simple",
+   "note": 8,
+   "pourquoi": "L'image pose une question, le bandeau y répond.",
+   "pour_nous": "le même bandeau, en jaune, lisible sans le son.",
+   "innovation": false,
+   "exemples": [
+    {
+     "compte": "compte_a",
+     "chiffre": "2 M de vues, 2 × son habitude",
+     "lien": "https://www.instagram.com/exemple/2a/",
+     "alt": "Exemple A",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_b",
+     "chiffre": "800 000 vues, 3 × son habitude",
+     "lien": "https://www.instagram.com/exemple/2b/",
+     "alt": "Exemple B",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_c",
+     "chiffre": "pas de chiffre, c'est un pari",
+     "lien": "https://www.instagram.com/exemple/2c/",
+     "alt": "Exemple C",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 256,
+     "h": 342
+    }
+   ]
+  },
+  {
+   "nom": "Pointillés sur la preuve",
+   "note": 8,
+   "pourquoi": "L'œil va droit au détail qui compte.",
+   "pour_nous": "entourer le geste ou le mot qui prouve l'info.",
+   "innovation": false,
+   "exemples": [
+    {
+     "compte": "compte_a",
+     "chiffre": "3 M de vues, 3 × son habitude",
+     "lien": "https://www.instagram.com/exemple/3a/",
+     "alt": "Exemple A",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_b",
+     "chiffre": "800 000 vues, 3 × son habitude",
+     "lien": "https://www.instagram.com/exemple/3b/",
+     "alt": "Exemple B",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_c",
+     "chiffre": "pas de chiffre, c'est un pari",
+     "lien": "https://www.instagram.com/exemple/3c/",
+     "alt": "Exemple C",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 256,
+     "h": 342
+    }
+   ]
+  },
+  {
+   "nom": "Le vrai face à l'IA",
+   "note": 6,
+   "pourquoi": "On compare tout seul, sans explication.",
+   "pour_nous": "à garder pour les images générées par IA.",
+   "innovation": false,
+   "exemples": [
+    {
+     "compte": "compte_a",
+     "chiffre": "4 M de vues, 4 × son habitude",
+     "lien": "https://www.instagram.com/exemple/4a/",
+     "alt": "Exemple A",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_b",
+     "chiffre": "800 000 vues, 3 × son habitude",
+     "lien": "https://www.instagram.com/exemple/4b/",
+     "alt": "Exemple B",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_c",
+     "chiffre": "pas de chiffre, c'est un pari",
+     "lien": "https://www.instagram.com/exemple/4c/",
+     "alt": "Exemple C",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 256,
+     "h": 342
+    }
+   ]
+  },
+  {
+   "nom": "Papier découpé",
+   "note": 7,
+   "pourquoi": "Ça paraît fait à la main.",
+   "pour_nous": "l'opposé du look IA, pour la fin du Reel.",
+   "innovation": true,
+   "exemples": [
+    {
+     "compte": "compte_a",
+     "chiffre": "5 M de vues, 5 × son habitude",
+     "lien": "https://www.instagram.com/exemple/5a/",
+     "alt": "Exemple A",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_b",
+     "chiffre": "800 000 vues, 3 × son habitude",
+     "lien": "https://www.instagram.com/exemple/5b/",
+     "alt": "Exemple B",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_c",
+     "chiffre": "pas de chiffre, c'est un pari",
+     "lien": "https://www.instagram.com/exemple/5c/",
+     "alt": "Exemple C",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 256,
+     "h": 342
+    }
+   ]
+  },
+  {
+   "nom": "Acteur connu, mot « terrifiant »",
+   "note": 3,
+   "pourquoi": "Un visage connu arrête, mais n'a aucun rapport.",
+   "pour_nous": "non : la photo trompe et le mot exagère.",
+   "innovation": false,
+   "exemples": [
+    {
+     "compte": "compte_a",
+     "chiffre": "6 M de vues, 6 × son habitude",
+     "lien": "https://www.instagram.com/exemple/6a/",
+     "alt": "Exemple A",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_b",
+     "chiffre": "800 000 vues, 3 × son habitude",
+     "lien": "https://www.instagram.com/exemple/6b/",
+     "alt": "Exemple B",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 257,
+     "h": 400
+    },
+    {
+     "compte": "compte_c",
+     "chiffre": "pas de chiffre, c'est un pari",
+     "lien": "https://www.instagram.com/exemple/6c/",
+     "alt": "Exemple C",
+     "src": "/_blob/00000000000000000000000000000000",
+     "w": 256,
+     "h": 342
+    }
+   ]
+  }
+ ],
+ "ensemble": {
+  "idees": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "images": [
+   {
+    "src": "/_blob/00000000000000000000000000000000",
+    "w": 1080,
+    "h": 1920,
+    "alt": "Ouverture"
+   },
+   {
+    "src": "/_blob/00000000000000000000000000000000",
+    "w": 1080,
+    "h": 1920,
+    "alt": "Milieu"
+   },
+   {
+    "src": "/_blob/00000000000000000000000000000000",
+    "w": 1080,
+    "h": 1920,
+    "alt": "Fin"
+   }
+  ],
+  "texte": "**À l'ouverture :** l'ordre (1), le bandeau (2), les pointillés (3).\n**Ensuite :** un seul chiffre, énorme.\n**Pour finir :** « Mais. », en papier découpé (5)."
+ }
+}

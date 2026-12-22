@@ -40,7 +40,8 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
       meilleurs, un cadeau au moins 1 fois sur 3, lire les vrais chiffres avant de choisir.
    Différence voulue avec le guide : il demande de remplacer les mots techniques par des mots simples ;
    l'utilisateur préfère garder les termes techniques en anglais (lessons.md, 21/12/2026).
-4. **Entraînement** : skill `.claude/skills/entrainement-carrousel/` (remplace la veille). L'utilisateur la lance (« entraîne-toi 15 min ») pour faire progresser l'écriture, les catégories et les images.
+4. **Entraînement** : skill `.claude/skills/entrainement-carrousel/`, pour les Reels et les carrousels. L'utilisateur la lance (« entraîne-toi 20 min », « étudie… »).
+   Boucle décidée le 22/12/2026 : chercher, montrer un vision board, il trie, construire, tester, repartir de la faiblesse. Mise en page et suivi : `scripts/vision_board.py`.
 5. **Routine automatique** : en pause, voir 3.f.
 6. **Jeton Meta** : vérifier sa date d'expiration et le régénérer avant.
 7. **Cadeau et collecte d'e-mails : en attente** (décision du 21/12/2026). À lancer quand le compte a au moins 1 000 abonnés

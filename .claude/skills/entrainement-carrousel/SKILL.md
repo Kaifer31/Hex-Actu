@@ -1,81 +1,113 @@
 ---
 name: entrainement-carrousel
-description: Entraînement chronométré pour améliorer les carrousels de @hex_actu (écriture, titres, mise en page, rythme, légende). Étudie les carrousels IA qui surperforment sur Instagram, réécrit un de nos posts, compare avant/après et garde les règles qui marchent. À utiliser dès que l'utilisateur dit « entraîne-toi 15 min », « améliore ton style », « améliore tes carrousels », « travaille ton écriture », « veille 20 min », « veille insta », ou demande de s'inspirer des gros comptes.
+description: Entraînement de @hex_actu, pour les Reels et les carrousels. Cherche ce qui marche sur Instagram, le montre à l'utilisateur sur un vision board (images, chiffres, notes, idées, maquette d'ensemble), construit avec ce qu'il garde, teste et recommence sur la faiblesse trouvée. À utiliser dès que l'utilisateur dit « entraîne-toi », « entraîne-toi 15 min », « étudie… », « fais-moi un vision board », « améliore ton style », « améliore les Reels », « améliore tes carrousels », « travaille ton écriture », « veille insta », ou demande de s'inspirer des gros comptes.
 ---
 
-# Entraînement carrousel
+# Entraînement
 
-But : que le prochain carrousel soit **visiblement meilleur**. Une séance qui ne produit que des notes est ratée :
-elle finit toujours par un avant/après rendu et des règles à jour.
-Priorités de l'utilisateur, dans l'ordre : l'**écriture**, puis le **style du carrousel** (mise en page, rythme, images), puis les catégories de posts.
+But : que le prochain post soit **visiblement meilleur**, avec des idées que l'utilisateur a choisies lui-même.
+Quand il dit « étudie » ou « entraîne-toi », il attend un **vision board**, pas des notes ni une réécriture faite seul.
 
-On reprend des **mécanismes** (type d'accroche, structure de phrase, ordre des slides, composition).
-Jamais les **contenus** : ni texte traduit ou recopié, ni image reprise (garde-fous de CLAUDE.md).
+La boucle, décidée avec lui le 22/12/2026 :
 
-## 0. Départ
+1. **Chercher** ce qui marche, chiffres à l'appui.
+2. **Montrer** un vision board.
+3. **Il trie** : « ça j'aime bien, ça je prends pas ».
+4. **Construire** un post complet avec ce qu'il a gardé.
+5. **Tester** sur un vrai post, après son « valider ».
+6. **Trouver la faiblesse** : elle devient le thème du vision board suivant.
 
-1. `python scripts/chrono.py start <minutes>` (15 si l'utilisateur ne dit rien).
-   Relancer `python scripts/chrono.py` à la fin de **chaque tour** et suivre ce qu'il répond. Ne pas s'arrêter avant le dernier
-   cinquième du temps, ne pas dépasser. Ne jamais annoncer une durée sans l'avoir lue là.
-2. Lire `lessons.md`, `style_watch.md` et les sections « Style visuel », « Ton » et « Écriture » de `.claude/skills/carrousel-hexa/SKILL.md`.
-   Les mots de l'utilisateur dans `lessons.md` passent avant tout ce que font les autres comptes.
-3. Si nos posts ont des chiffres (`python scripts/ig_insights.py report`), noter lequel a le mieux marché : nos résultats comptent plus que ceux des autres.
+On reprend des **mécanismes** (accroche, rythme, composition). Jamais les **contenus** : ni texte traduit ou recopié, ni image reprise
+dans un post. Les captures des autres comptes servent au tableau, qui reste privé. Elles n'entrent jamais dans le dépôt, qui est public.
 
-## 1. Collecte (moins de 2 min)
+## 0. Choisir le thème
 
-```bash
-python scripts/ig_watch.py run --minutes 1.5 --ai-only --max-per-account 2 --top 12
-```
-Donne les carrousels IA qui dépassent le plus la normale de leur compte, avec toutes les slides (miniature pour les vidéos),
-sans ceux déjà étudiés. Comptes : `data/watch_accounts.txt`. Sortie : `data/watch/<date>/`.
-**Une seule collecte par séance**, et pas de `competitors.py` juste avant ou après : le quota de l'API Instagram est commun à la publication
-et aux stats, et 3 collectes d'affilée l'épuisent (« Application request limit reached », 21/12/2026). Dans ce cas, attendre une heure et
-travailler sur les planches déjà téléchargées. Pour les tours suivants, puiser dans `posts.json` et les 12 planches de départ.
-Trop peu de résultats : quelques nouveaux comptes avec `--accounts`. Ajouter au fichier ceux qui sont lisibles et utiles.
-Un post de moins de 24 h est sous-estimé par « × médiane » : le juger à ses likes par heure.
+1. `python scripts/chrono.py start <minutes>` (20 si l'utilisateur ne dit rien). Relancer `python scripts/chrono.py` à chaque étape.
+   Ne jamais annoncer une durée sans l'avoir lue là.
+2. Lire `lessons.md`, `style_watch.md`, puis `python scripts/vision_board.py report` : idées gardées et pas encore essayées, désaccords sur les notes.
+3. **Un seul thème par tableau**, précis : « la première image d'un Reel », « la fin d'un carrousel ». Dans l'ordre :
+   ce que l'utilisateur demande ; sinon la faiblesse que montrent nos chiffres (`python scripts/ig_insights.py report`) ; sinon sa dernière correction.
+4. Vérifier l'accès aux posts (étape 1). Sans aucun accès, le dire **avant** de commencer et ne pas remplacer par des souvenirs.
 
-## 2. Un tour (à répéter tant que le chrono dit « continuer »)
+## 1. Chercher
 
-Choisir **un seul** thème par tour, celui où nous sommes le plus faibles :
-A. phrases des slides · B. titres de couverture · C. mise en page et images · D. rythme et enchaînement · E. légende.
+Il faut **3 exemples par idée**, de 2 comptes différents au moins. Avec un seul compte, ce n'est pas encore un mécanisme : le dire sur le tableau.
 
-1. **Étudier** 3 à 5 planches et leurs légendes (`posts.json`). Pour chacune : qu'est-ce qui fait passer à la slide suivante ?
-   Qu'est-ce que la phrase ajoute à l'image ? Où est le contraste ou la surprise ?
-2. **Trouver le mécanisme** : une phrase, vue sur au moins **3 carrousels de 2 comptes différents**. Sinon, c'est une piste, pas une règle.
-   Un gros score peut venir du sujet : vérifier que le mécanisme se retrouve sur des sujets différents.
-3. **Réécrire** un de nos carrousels avec ce mécanisme, dans `examples/entrainement/AAAA-MM-JJ-<slug>/slides.html`
-   (CSS et images appelés depuis `templates/` et `posts/`, sans copie). Partir du dernier post publié, ou d'un sujet accepté.
-   Mêmes faits que `facts.md`, aucun fait ajouté. Pour un titre : en écrire 5, garder le meilleur.
-4. **Rendre et regarder** : `python scripts/render.py <dossier> --contact`, puis ouvrir les slides.
-5. **Juger** avec la grille ci-dessous, avant et après. Si l'après ne gagne pas, recommencer ou abandonner la règle, et le dire.
-6. `python scripts/ig_watch.py seen <liens étudiés>`, puis `python scripts/chrono.py`.
+- **Reels** : page `instagram.com/<compte>/reels/` dans le navigateur de l'utilisateur, si les outils sont là. Les vues sont sous chaque Reel. Lecture seule : ni like, ni abonnement, ni commentaire.
+- **Carrousels** : `python scripts/ig_watch.py run --minutes 1.5 --ai-only --max-per-account 2 --top 12`, **une seule collecte par séance**,
+  jamais dans l'heure qui précède une publication : le quota de l'API est commun. Le navigateur n'y touche pas.
+- Comptes : `data/watch_accounts.txt`. Ajouter ceux qui sont utiles.
+- **Comparer à l'habitude du compte**, jamais au chiffre brut : vues divisées par la médiane de ses 10 à 12 derniers posts, sans les posts épinglés.
+  Un post de moins de 24 h est sous-estimé.
+- Un gros score peut venir du sujet : vérifier que l'idée marche aussi sur un autre sujet.
+- **Innover de temps en temps** : une idée par tableau, quand on en trouve une bonne, prise hors des comptes d'actu IA (presse, affiche, dessin de données, cinéma).
+  La marquer « innovation ». Sans chiffre, écrire « pas de chiffre, c'est un pari ».
 
-### Grille (0 ou 1 par ligne)
+## 2. Montrer : le vision board
 
-- Lue seule, la couverture donne envie d'ouvrir et dit de quoi on parle.
-- La slide 2 apporte un fait fort, pas du contexte.
-- Chaque phrase dit quelque chose que l'image ne dit pas.
-- Chaque slide laisse une raison de passer à la suivante.
-- Il y a au moins un contraste chiffré ou concret.
-- Au moins une slide parle du lecteur.
-- Lu à voix haute, ça sonne comme quelqu'un qui raconte, pas comme une dépêche ni une traduction.
-- Rien n'est plus fort que la source, et aucune slide n'en contredit une autre.
-- Chaque slide se lit en 3 secondes sur un téléphone.
-- Les règles de `lessons.md` sont respectées (termes techniques en anglais, pas d'explication à côté, pas d'argot).
+Format validé par l'utilisateur le 22/12/2026, avec « un peu plus d'exemples pour chaque idée ». Très visuel, peu de texte.
 
-## 3. Clôture (dernier cinquième du temps)
+- **4 à 9 idées** (6 en général). Chacune : une grande image et deux petites, le compte et le chiffre de chaque exemple, la note sur 10,
+  pourquoi ça marche, ce qu'on en ferait **pour nous**, une ligne vide où il écrit « j'aime » ou « je prends pas ».
+- **L'ensemble** : trois images de notre version (ouverture, milieu, fin) qui réunissent les meilleures idées. De vraies maquettes rendues
+  en 1080 × 1920 (Reel) ou 1080 × 1350 (carrousel), avec nos polices, nos couleurs et de vraies photos. C'est le plus important : il montre le résultat, pas la théorie.
+- **La note** dit l'intérêt pour nous, pas la taille du chiffre. Un post qui marche mais qui exagère ou trompe a une mauvaise note, avec la raison.
+- Garder une idée à éviter quand elle apprend quelque chose.
 
-1. **Règles d'écriture** : mettre à jour la section « Écriture » de la skill `carrousel-hexa`, directement.
-   3 nouvelles règles au plus par séance, marquées « (à l'essai, JJ/MM) ». Remplacer ou fusionner plutôt qu'empiler : 12 règles au plus.
-   Une règle passe de « à l'essai » à acquise quand l'utilisateur l'approuve ou quand nos chiffres la confirment ; elle sort si l'un des deux la contredit.
-2. **Mise en page** (`templates/`) : ne pas la modifier seul. Montrer l'avant/après et attendre l'accord.
-3. `style_watch.md` : une section datée en tête (ce qui marche avec liens, mécanismes, pistes non confirmées, ce qu'on ne reprend pas).
-4. Images IA : si une idée en demande une, la lister pour l'utilisateur, ne pas la générer.
-5. Planche : `python scripts/before_after.py <avant> <après> --out examples/entrainement/<dossier>/avant-apres.jpg`. L'envoyer à l'utilisateur.
-6. Committer et pousser sur `main` (jamais `data/watch/`).
+Fabrication :
 
-## 4. Bilan à l'utilisateur
+1. Recadrer chaque capture sur le post seul, sans curseur ni bouton.
+2. Créer un tableau blanc (type Whiteboard des artifacts), y envoyer les images, noter l'adresse `/_blob/…` de chacune.
+3. Écrire `data/watch/<date>/board.json` (modèle : `examples/entrainement/vision-board/board.json`).
+4. `python scripts/vision_board.py build <board.json> --out <dossier>` met en page et refuse un tableau incomplet. Envoyer les fichiers listés dans `ops.json`.
+5. `python scripts/vision_board.py save <board.json>`.
+6. Donner le lien dans le fil : une phrase sur le thème, l'idée préférée, et la question « qu'est-ce que tu gardes ? ».
 
-Court : la planche avant/après, 3 choses apprises (avec un exemple de phrase avant → après), ce qui est déjà appliqué,
-ce qui attend son accord, le temps réellement passé. Finir par une question sur l'avant/après.
-Sa réaction va dans `lessons.md` avec ses mots exacts : c'est elle qui tranche.
+## 3. Il trie
+
+Lire ses réponses dans le fil et sur le tableau. Pour chaque idée : `python scripts/vision_board.py verdict <tableau> <n°> aime|refuse "ses mots exacts"`.
+Une idée sans réponse reste en attente : ne pas décider à sa place. S'il corrige la forme du tableau, modifier `vision_board.py`, pas seulement ce tableau.
+
+## 4. Construire
+
+Un post complet avec les idées gardées, et elles seules. Carrousel : skill `carrousel-hexa`. Reel : règles ci-dessous. Faits, sources et verrou restent obligatoires.
+On construit pour un sujet accepté ou un essai, **jamais en modifiant un post qu'il a déjà validé**.
+
+**L'examen des anciens refus**, avant de lui montrer quoi que ce soit. Un seul « oui » : corriger ou jeter.
+
+- Est-ce plus mou que l'original : suspense, relance, question au lecteur pour amener un fait ? (« plus impactant et efficace » avant)
+- Le Reel tremble, balaie ou montre des écrans dessinés ? (« trop AI et pas assez humain »)
+- La première image est banale ou laide ?
+- La couverture est chargée ou floue ?
+- Un terme technique est traduit ou expliqué à côté ?
+- Le sujet n'ouvre aucun débat ? (« subtil mais polémique »)
+- Une phrase est plus forte que la source ?
+- Une autre leçon de `lessons.md` est oubliée ?
+
+Ajouter une ligne ici à chaque nouveau refus qui pourrait se répéter.
+
+### Reels : un « dopamine shot »
+
+Mots de l'utilisateur, 22/12/2026. Lecture de Claude, à corriger s'il précise :
+
+- La première image surprend sans le son : un geste, un objet étrange ou un ordre simple. Pas de logo ni de nom d'IA en ouverture.
+- Une récompense toutes les 2 à 3 secondes : un chiffre, une preuve, un retournement. Aucun plan ne répète le précédent.
+- Coupes franches, un nouveau plan toutes les 1 à 2 s, vraies vidéos et photos plein écran.
+- L'intensité vient des images et du rythme, jamais d'un fait gonflé.
+
+## 5. Tester
+
+- **Un seul changement important par test**, pour savoir ce qui a joué. Ne pas casser un test déjà en cours (styles, appel de fin).
+- Publication seulement après « valider ». Puis `python scripts/vision_board.py tested <tableau> <n°> <slug>`, et le résultat quand les chiffres arrivent.
+- Comparer à la médiane de nos posts du même format. Moins de 5 posts : un indice, pas une preuve.
+- Une idée devient une règle de `carrousel-hexa` ou de la section Reels quand l'utilisateur l'approuve sur un vrai post ou que nos chiffres la confirment.
+  12 règles d'écriture au plus : fusionner ou remplacer. Ce que l'utilisateur refuse sort, même avec de bons chiffres ailleurs.
+
+## 6. Clôture
+
+1. `style_watch.md` : une section datée en tête (thème, idées gardées et refusées, liens, ce qu'on ne reprend pas).
+2. `lessons.md` : ses réactions, mot pour mot, avec la règle qui en découle.
+3. `python scripts/ig_watch.py seen <liens étudiés>`.
+4. Bilan court dans le fil : ce qu'il a gardé, ce qui est construit, la faiblesse trouvée et le thème conseillé pour le prochain tableau.
+5. Les modèles de `templates/` ne changent qu'avec son accord.
+6. Committer sur une branche et ouvrir une pull request. Jamais `data/watch/`, ni une capture d'un autre compte.
