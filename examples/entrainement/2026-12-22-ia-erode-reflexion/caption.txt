@@ -1,0 +1,13 @@
+Ces développeurs ont codé avec l'IA. Ils ont moins retenu.
+
+> 52 développeurs, un quiz : 50 % avec l'IA, 67 % sans.
+> Ceux qui lui demandaient des explications : 65 % ou plus.
+> Ceux qui lui laissaient l'essentiel du travail : moins de 40 %.
+> Une petite étude, dans un seul métier, menée par Anthropic, le créateur de Claude.
+
+La dernière fois, l'IA vous a expliqué, ou a fait à votre place ? Dites-moi en commentaire.
+
+Ce post a été préparé avec Claude, le modèle d'Anthropic.
+
+Sources : contribution d'Anthropic, étude d'Anthropic sur le code, Politico, Gizmodo.
+Photo : dcJohn (CC BY 2.0, recadrée). Tableau : Marie-Antoinette Petit-Jean (domaine public).

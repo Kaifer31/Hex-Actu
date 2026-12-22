@@ -6,6 +6,8 @@ Usage :
   python scripts/tracker.py set 2026-12-21-mistral instagram_url=https://... posted_at=...
   python scripts/tracker.py list [--status "Pour validation"]
   python scripts/tracker.py keywords
+  python scripts/tracker.py cta 2026-12-21-mistral      style et appel de fin de ce post (test sur 10 carrousels)
+  python scripts/tracker.py cta 2026-12-21-mistral --style caviarde   même chose, en choisissant le style
   python scripts/tracker.py queue-add --title "..." --score 18 --source URL
 
 Option future : synchroniser vers Google Sheets (gspread ou l'outil Google Workspace en ligne de commande).
@@ -27,8 +29,16 @@ FIELDS = ["slug", "status", "pillar", "format", "score", "title", "source", "sli
           "followers_at_post", "reach_24h", "likes_24h", "comments_24h", "saved_24h", "shares_24h",
           "followers_24h", "reach_7d", "likes_7d", "comments_7d", "saved_7d", "shares_7d",
           "followers_7d", "views_24h", "follows_24h", "profile_visits_24h",
-          "views_7d", "follows_7d", "profile_visits_7d", "dm_sent", "updated_at", "notes_utilisateur"]
+          "views_7d", "follows_7d", "profile_visits_7d", "dm_sent", "cta", "style", "updated_at", "notes_utilisateur"]
 QUEUE_FIELDS = ["added_at", "title", "score", "source", "decision"]
+
+# Test de l'appel de fin (accord de l'utilisateur, 22/12/2026) : un post sur deux demande un partage.
+CTAS = ["partage", "commentaire"]
+# Test des styles (accord de l'utilisateur, 22/12/2026) : 5 styles, chacun une fois avec chaque appel.
+# 5 est impair : en alternant les appels, le second tour donne à chaque style l'autre appel.
+STYLES = ["affiche", "cable", "une", "caviarde", "actuel"]
+CELLS = [(STYLES[i % len(STYLES)], CTAS[i % len(CTAS)]) for i in range(len(STYLES) * len(CTAS))]
+CTA_TEST_SIZE = len(CELLS)
 
 
 def load():
@@ -89,6 +99,36 @@ def cmd_set(a):
     print(f"Mis à jour : {a.slug}")
 
 
+def cmd_cta(a):
+    """Attribue ensemble le style et l'appel de fin : la première case libre du test.
+    Relancer la commande sur le même post ne change rien, sauf avec un autre --style avant publication."""
+    rows = load()
+    r = find(rows, a.slug)
+    if not r:
+        raise SystemExit(f"Slug introuvable : {a.slug}")
+    if r.get("cta") and (not a.style or a.style == r.get("style")):
+        print(f"{a.slug} : style « {r.get('style') or 'non attribué'} », appel « {r['cta']} »")
+        return
+    if r.get("cta") and r.get("status") == "Publié":
+        raise SystemExit("Post déjà publié : son style et son appel ne changent plus.")
+    # Un post refusé ou abandonné libère sa case.
+    used = {(x.get("style"), x.get("cta")) for x in rows
+            if x is not r and x.get("cta") and x.get("status") not in ("Refusé", "Abandonné")}
+    free = [c for c in CELLS if c not in used]
+    if not free:
+        print("Test complet (10 posts) : faire le bilan (ig_insights.py report). "
+              "En attendant, garder le style actuel et l'appel à commenter.")
+        return
+    if a.style:
+        free = [c for c in free if c[0] == a.style]
+        if not free:
+            raise SystemExit(f"Le style « {a.style} » a déjà ses deux posts.")
+    r["style"], r["cta"] = free[0]
+    r["updated_at"] = datetime.now().isoformat(timespec="minutes")
+    save(rows)
+    print(f"{a.slug} : style « {r['style']} », appel « {r['cta']} »")
+
+
 def cmd_list(a):
     for r in load():
         if a.status and r.get("status") != a.status:
@@ -138,6 +178,10 @@ def main():
     s.add_argument("slug")
     s.add_argument("pairs", nargs="+")
     s.set_defaults(f=cmd_set)
+    s = sub.add_parser("cta")
+    s.add_argument("slug")
+    s.add_argument("--style", choices=STYLES)
+    s.set_defaults(f=cmd_cta)
     s = sub.add_parser("list")
     s.add_argument("--status")
     s.set_defaults(f=cmd_list)

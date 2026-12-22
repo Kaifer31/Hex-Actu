@@ -33,7 +33,7 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    f. **Passages à la main pour le moment** (décision du 21/12/2026) : l'utilisateur écrit « lance un passage », Claude suit
       `routine/PROMPT.md` et envoie une notification à la fin. Consignes Slack et environnement prêts.
       Programmation automatique seulement quand l'utilisateur la demandera.
-   h. **Interface avec l'utilisateur : Slack** (décidé le 21/12/2026), salon privé `#hex-actu`. La routine poste un message par sujet
+   h. **Remplacé le 22/12/2026 : tout passe par les fils du projet Claude, plus par Slack.** Avant : **Interface avec l'utilisateur : Slack** (décidé le 21/12/2026), salon privé `#hex-actu`. La routine poste un message par sujet
       proposé ; l'utilisateur choisit ; il reçoit ensuite l'aperçu vidéo, la couverture et la légende, et répond
       « valider » ou ses corrections. Les gros changements se font dans une session Claude Code.
    g. Les 5 règles qui ont sauvé le compte du guide : gros sujets d'abord, suivre la saga, moins de posts mais
@@ -47,6 +47,12 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    et environ 5 000 vues. D'ici là, pas de post avec cadeau : la règle « 1 post sur 3 » (3.c et 3.g) est suspendue.
    Première idée : « Les modèles IA du moment : lequel pour quoi, à quel prix », une page.
    Cap actuel : faire grandir le compte d'abord, choisir la monétisation plus tard, avec de vrais chiffres.
+7 bis. **Test de l'appel au partage** (accepté le 22/12/2026) : 10 posts, un sur deux finit par « Envoyez ce post à… » au lieu de
+   l'appel à commenter. `tracker.py cta <slug>` attribue la version, bilan avec `ig_insights.py report`. Les posts GPT-6.2 Cyber et
+   « IA et réflexion » du 22/12 ne comptent pas.
+7 ter. **Test des 5 styles** (accepté le 22/12/2026, mêmes 10 carrousels que 7 bis) : style actuel, affiche, câble, une de journal,
+   code caviardé, chacun une fois avec chaque appel de fin. Attribution : `tracker.py cta <slug>`. Premier post : jouets IA, en affiche.
+   Le style se juge sur la portée, l'appel sur les partages par personne touchée. 2 posts par style : des indices, pas des preuves.
 8. **Reels et TikTok** (décidé le 22/12/2026) : essai de 10 sujets en 2 semaines, chacun en carrousel et en Reel, avec la voix
    de l'utilisateur et sans visage. La même vidéo part sur TikTok, terminée à la main dans l'application (les règles de TikTok
    refusent un outil fait pour publier sur son propre compte). YouTube Shorts après l'essai. Formats inspirés des comptes anglophones.

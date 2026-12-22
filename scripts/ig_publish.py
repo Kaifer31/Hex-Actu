@@ -19,6 +19,7 @@ Usage :
 """
 import argparse
 import json
+import re
 import shutil
 import sys
 import time
@@ -61,6 +62,8 @@ def problems(post: Path, require_validated=True):
         out.append(f"statut « {row.get('status')} » : seul un post « Validé » peut être publié")
     if any(r["slug"] == post.name and r["step"] == "published" for r in read_csv(LEDGER)):
         out.append("déjà publié selon ledger.csv")
+    out += cta_problems(post, (row or {}).get("cta"))
+    out += style_problems(post, (row or {}).get("style"))
     dm = post / "dm.json"
     if dm.exists():
         spec = json.loads(dm.read_text(encoding="utf-8"))
@@ -68,6 +71,33 @@ def problems(post: Path, require_validated=True):
             if not spec.get(k):
                 out.append(f"dm.json : champ {k} manquant")
     return out, jpgs
+
+
+def cta_problems(post, cta):
+    """La légende et les slides doivent porter la version attribuée par `tracker.py cta`, et elle seule."""
+    if not cta:
+        return []
+    out = []
+    for name in ("caption.txt", "slides.html"):
+        path = post / name
+        text = path.read_text(encoding="utf-8") if path.exists() else ""
+        if name == "slides.html":  # dernière slide seulement, sans les commentaires du modèle
+            text = re.sub(r"(?s)<!--.*?-->", "", text).rpartition("<section")[2]
+        text = re.sub(r"\s+", " ", text.replace("&nbsp;", " ")).lower()
+        share, comment = "envoyez ce post" in text, "en commentaire" in text
+        if (share, comment) != (cta == "partage", cta == "commentaire"):
+            out.append(f"{name} : l'appel de fin doit être « {cta} » seulement (test de l'appel au partage)")
+    return out
+
+
+def style_problems(post, style):
+    """Les slides doivent utiliser le style attribué par `tracker.py cta` (classe du <body>)."""
+    path = post / "slides.html"
+    if not style or not path.exists():
+        return []
+    found = re.search(r'<body[^>]*class="[^"]*\bstyle-(\w+)', path.read_text(encoding="utf-8"))
+    used = found.group(1) if found else "actuel"
+    return [] if used == style else [f"slides.html : style « {used} » au lieu de « {style} » (test des styles)"]
 
 
 def replaced_problem(old_slug):
