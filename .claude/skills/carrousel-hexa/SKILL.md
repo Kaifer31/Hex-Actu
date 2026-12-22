@@ -75,7 +75,7 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 1. Quand les slides et la légende sont écrites et rendues : `python scripts/fact_gate.py init posts/<slug>` crée `claims.json`, une entrée par phrase affichée.
 2. Remplir chaque entrée : citation mot pour mot et lien ; `calcul` ou `compte` si le chiffre est déduit ; `officiel: true` seulement si la capture montre le post de l'intéressé lui-même.
 3. Phrase absolue ou négative : faire une vraie recherche de contre-exemple et la noter dans `contre`.
-4. `relecture` : écrire la pire lecture possible de la phrase. Si cette lecture est fausse, réécrire la phrase.
+4. `relecture` : écrire la pire lecture possible de la phrase. Si cette lecture est fausse, réécrire la phrase. Faire pareil pour les étiquettes des graphiques : « mainly delegated » se dit « déléguer l'essentiel », pas « tout déléguer ».
 5. `python scripts/fact_gate.py check posts/<slug>` jusqu'à « VERROU OUVERT ». On corrige le texte ou la preuve, jamais la règle pour faire passer un post.
 
 Le script contrôle les citations, les chiffres et le nombre de sources. Il ne juge pas le sens : c'est le rôle des points 3 et 4.
@@ -188,17 +188,19 @@ L'utilisateur n'aime pas encore notre style d'écriture (lessons.md, 21/12/2026)
 dans notre ton d'actu professionnel :
 - **Une slide = une preuve + une seule phrase** de 15 à 25 mots qui dit ce qu'il faut en retenir. Pas d'empilement de faits
   façon dépêche (« Deux modèles, Flash et Nano. Poids ouverts : … ») : les détails vont dans la légende ou la fiche technique.
-- **Relier au lecteur** : au moins une slide sur deux dit ce que ça change pour lui (son travail, ses données, ses outils).
+- **Parler au lecteur** (à l'essai, 22/12) : au moins une slide intérieure dit « vous » et vise une situation précise : « Vous débutez dans votre métier ? … », « Vous codez avec Claude ? … ». Constat du 22/12 : 2 slides intérieures sur 30 le faisaient. Ne jamais prêter au lecteur le résultat d'une étude menée sur d'autres.
+- **Dire en français ce que dit la capture** (à l'essai, 22/12) : sous une citation en anglais, la phrase en donne le sens, pas seulement le contexte. « Trop compter sur l'IA peut user les compétences dont vous avez besoin » plutôt que « Anthropic cite ce risque ».
 - **Faire parler les autres** : introduire la réaction ou le chiffre par qui le dit. Structures à réécrire à notre façon :
   « Ce qui inquiète : si …, alors … », « [Qui il est] prévient : … », « Un point fait consensus : … ».
 - **Partir de l'image** (approuvé le 21/12) : la phrase parle de ce qu'on voit et ajoute ce que l'image ne dit pas. « 0,2 point : c'est tout ce qui sépare… » plutôt que « Sur l'indice X, A fait 40,4 contre 40,6 ».
 - **Finir sur le contraste** (approuvé le 21/12) : deux temps, la seconde partie renverse ou mesure la première. « Une seule carte suffit. Mais une carte de data center, pas celle de votre PC. »
-- **Laisser une porte ouverte** (approuvé le 21/12) : la couverture ou la slide annonce un « mais » que la suivante explique. « Mistral talonne DeepSeek. Mais pas tout seul. »
+- **Laisser une porte ouverte** (approuvé le 21/12) : la couverture ou la slide annonce un « mais » que la suivante explique. « Mistral talonne DeepSeek. Mais pas tout seul. » La slide suivante répond dès ses premiers mots (à l'essai, 22/12) : « Mais réparer n'est qu'une moitié de l'histoire. » puis « La même IA sait attaquer. »
 - **Mise en avant** : `<b>` s'affiche en bleu, donc **un seul groupe de mots par slide** (2 à 5 mots), celui qu'on lirait seul en survolant.
 - **Typographie** : espace insécable avant « ? », « ! », « : » dans les titres (`&nbsp;`), sinon le signe part seul à la ligne.
 - **Légende** : la phrase choc en première ligne, puis 3 à 5 points « > fait », puis ce que ça change.
 - **Formats à essayer** : « 96 heures après la sortie de X : ce que les gens en font » au prochain gros lancement ;
   « ce que ça change pour votre vie privée » ; frise chronologique (une date par slide, dernière slide « Et maintenant ? »).
+- **Pistes, pas encore des règles** : finir sur une question à laquelle on répond avec son vécu (« La dernière fois, l'IA vous a expliqué, ou a fait à votre place ? ») ; mettre en slide 2 le fait qui nuance le titre, au lieu de le garder pour la légende (« 101 élus n'ont pas voté »).
 Chaque veille complète ou corrige cette section.
 
 ## Identité (validée le 21 décembre 2026)

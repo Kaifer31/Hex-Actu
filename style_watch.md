@@ -4,6 +4,24 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement du 22/12/2026, 15 h 12 (écriture, 4 de nos carrousels réécrits)
+
+Pas de collecte Instagram : pas de clés ni d'accès à l'API dans cet environnement. Aucun nouveau carrousel concurrent étudié. Matière : nos 6 carrousels en ligne ou programmés,
+les mécanismes notés le 21/12, et des articles et titres de Futurism et The Rundown AI (deux comptes de la liste).
+
+Constats sur nous (30 slides intérieures) :
+- 2 slides sur 30 disent « vous ». C'est notre plus gros manque, déjà noté le 21/12 et pas corrigé.
+- Sous les citations en anglais, la phrase donne souvent le contexte sans dire ce que la citation dit.
+- Un fait fort dormait dans une légende : 101 élus n'ont pas voté (puces et Chine).
+
+Mécanismes retravaillés : relance en fin de slide, avec la réponse dès les premiers mots de la suivante (futurism et evolving.ai, 21/12) ; phrase qui part de l'image.
+Piste, vue dans des articles et pas des carrousels : la source se contredit elle-même. The Rundown titre sur quatre États qui citent « labs' own warnings » ; Futurism laisse parler Anthropic, puis retourne ses propres chiffres.
+https://www.therundown.ai/news https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop
+Pas concluant : les nouveaux titres. Sur 4 carrousels, un seul a été changé, les autres étaient déjà clairs.
+Mise en page à l'essai, pas dans templates/ : citations et barres plus grandes. Au-delà de 3 barres, ça déborde sur le texte, et `render.py` ne le signale pas : regarder les slides.
+À refaire avec les clés : une vraie collecte, pour confirmer ou retirer les règles « à l'essai, 22/12 ».
+Exercices : `examples/entrainement/2026-12-22-ia-erode-reflexion/`, `2026-12-22-gpt-6-2-cyber/`, `2026-12-22-puces-chine/`, `2026-12-21-claude-opus-5-6/`.
+
 ## Entraînement du 21/12/2026, 22 h 22 (12 comptes, 7 planches étudiées, 1 tour : phrases et mise en page)
 
 Mécanismes vus sur plusieurs comptes :
