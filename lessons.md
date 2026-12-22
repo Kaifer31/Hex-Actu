@@ -29,3 +29,7 @@ Format : date · slug · tes mots exacts · ce qui n'allait pas · nouvelle règ
 - 21/12/2026 · messages Slack · « Quand tu m'envoies sur slack envoies moi l'aperçu vidéo c'est plus simple et moins de texte j'arrive pas à tout lire soit plus concis » · les messages de validation contenaient toute la légende et des détails, sans vidéo · règle : la vidéo, le titre, « valider ou corrections ? », rien de plus · étape : routine/PROMPT.md, section Slack.
 
 - 21/12/2026 · notifications Slack · « pourquoi sur slack tu réponds avec mon profil ça fait que j'ai pas les notifs » · le connecteur écrit au nom de l'utilisateur · règle : tous les envois passent par le bot Hexa (`scripts/slack.py`) · étape : routine/PROMPT.md, section Slack.
+
+- 22/12/2026 · légendes · « fait les modif que tu as conseillé sur le reste » · les légendes finissaient par 4 hashtags · règle : aucun hashtag, mots-clés dans les phrases, une question et un appel à commenter ; bilan après 10 posts contre les 3 premiers posts · étapes mises à jour : skill carrousel-hexa (étape 9), `ig_publish.py` refuse une légende avec hashtag.
+
+- 22/12/2026 · Reels · « on part avec ma voix » et « le plus important c'est de t'inspirer de ce qu'il se fait dans le monde anglophone pour le faire en français » · règle : Reels avec la voix de l'utilisateur, sans visage ; s'inspirer des formats des comptes anglophones (structure, durée, rythme), jamais de leurs textes, images ou vidéos · étape : TODO.md, point 8.

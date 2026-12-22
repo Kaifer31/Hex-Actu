@@ -114,7 +114,7 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 
 ## Étape 9 — Légende
 
-- `caption.txt` : 3 à 6 lignes, le fait principal, notre angle, la question finale, mots-clés en français. 5 hashtags au maximum. Noms de modèles et numéros de version ici plutôt que dans les slides.
+- `caption.txt` : 3 à 6 lignes, le fait principal, notre angle, la question finale, mots-clés en français placés dans les phrases (Instagram les lit pour la recherche). **Aucun hashtag** (essai depuis le 22/12/2026 : chez Metricool, 24,3 millions de posts, ceux avec hashtag font 31,7 % de vues en moins ; corrélation seulement, bilan après 10 posts). Finir par une question et un appel clair à commenter. Noms de modèles et numéros de version ici plutôt que dans les slides.
 
 ## Étape 10 — DM
 

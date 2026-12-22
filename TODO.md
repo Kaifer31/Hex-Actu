@@ -47,3 +47,7 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    et environ 5 000 vues. D'ici là, pas de post avec cadeau : la règle « 1 post sur 3 » (3.c et 3.g) est suspendue.
    Première idée : « Les modèles IA du moment : lequel pour quoi, à quel prix », une page.
    Cap actuel : faire grandir le compte d'abord, choisir la monétisation plus tard, avec de vrais chiffres.
+8. **Reels et TikTok** (décidé le 22/12/2026) : essai de 10 sujets en 2 semaines, chacun en carrousel et en Reel, avec la voix
+   de l'utilisateur et sans visage. La même vidéo part sur TikTok, terminée à la main dans l'application (les règles de TikTok
+   refusent un outil fait pour publier sur son propre compte). YouTube Shorts après l'essai. Formats inspirés des comptes anglophones.
+   Continuer si le Reel médian fait au moins 2 fois les vues du carrousel médian, ou amène plus d'abonnés ; sinon arrêter.
