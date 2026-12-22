@@ -29,6 +29,8 @@ Lis `CLAUDE.md` et `lessons.md` avant de commencer. Chaque étape produit un fic
 4. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` avec, du plus frais au plus ancien, pour chaque sujet : numéro, titre, **date de publication**, pilier, angle en une phrase, format, nombre de slides, score détaillé, source principale (lien), cadeau DM possible.
 5. Ajouter chaque sujet au suivi : `python scripts/tracker.py add --slug … --status Proposé …`.
 6. Présenter la liste à l'utilisateur et demander : « oui / non pour chaque numéro ». Mettre à jour les statuts en Accepté ou Refusé. Ne rien construire avant la réponse.
+   **Présentation (règle de l'utilisateur, 22/12/2026)** : une seule liste de 10 sujets par jour, pour le Reel et les deux carrousels, dans un message.
+   Du plus frais au plus ancien, chaque sujet avec son score /25, sa date, « Reel » ou « carrousel », et sa source. L'utilisateur répond par numéros. Pas de carte à options.
 
 ## Étape 1 — Préflight
 

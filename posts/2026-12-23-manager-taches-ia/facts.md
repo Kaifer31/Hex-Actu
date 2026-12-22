@@ -1,0 +1,85 @@
+# Faits et sources
+
+Relu le 22/12/2026. Détail et contrôles : claims.json.
+
+Note : les propos de Carole et de Cécile Dejoux ont été recueillis par l'AFP. Sa dépêche est traitée comme source d'origine, sans deuxième source indépendante. L'étude sur les tâches est faite par Claude, notée par des IA, supervisée par Ethan Mollick.
+
+- « Notre manager,
+  - « Avec mes collègues, on disait en rigolant : +Notre manager, c'est ChatGPT+ » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- c'est ChatGPT » Des chefs font écrire leurs messages par l'IA.
+  - « Avec mes collègues, on disait en rigolant : +Notre manager, c'est ChatGPT+ » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+  - « Rédiger des messages à destination de vos collaborateurs » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+  - « 75% 75% 73% 73% 70% 60% » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+- Elle fait aussi une partie du travail de bureau.
+  - « 52% of the everyday work and 11% of the demanding work needed nothing more from a person » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- 60 %
+  - « 75% 75% 73% 73% 70% 60% » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+  - « Rédiger des messages à destination de vos collaborateurs » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+  - « Cadres managers utilisateurs réguliers d’IA (55%) » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+- Écrit par l'IA
+  - « Rédiger des messages à destination de vos collaborateurs » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+- Parmi les cadres managers qui utilisent régulièrement l'IA, 60 % lui font rédiger des messages à leurs équipes.
+  - « 75% 75% 73% 73% 70% 60% » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+  - « Rédiger des messages à destination de vos collaborateurs » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+  - « Cadres managers utilisateurs réguliers d’IA (55%) » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+- « Je trouve ça irrespectueux »
+  - « "Je trouve ça irrespectueux" » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- Ça passe mal
+  - « "Je trouve ça irrespectueux", fustige-t-elle » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+  - « Ce qui n'est pas toujours du goût des salariés. » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- Carole travaille dans une start-up de la mode.
+  - « relate Carole (prénom d'emprunt), qui travaille dans une start-up de la mode » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- Tout ce que produit son manager passe par l'IA, dit-elle.
+  - « Tout ce qu'il produit passe par l'IA, même les messages aux employés » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- 52 %
+  - « **52%** is the answer of the graders of this study, for all 5,324 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- fini sans retouche
+  - « **52%** is the answer of the graders of this study, for all 5,324 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « needed nothing more from a person » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- C'est la part des travaux de bureau courants que Claude Opus 5.6 a rendus prêts, d'après un test sur 5 324 tâches.
+  - « **52%** is the answer of the graders of this study, for all 5,324 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « All of them ran on Claude Opus 5.6 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « needed nothing more from a person » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- Travaux courants jugés finis, selon le correcteur
+  - « **52%** is the answer of the graders of this study, for all 5,324 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « **45%** is the answer of judges from other companies » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « **33%** is the answer by the list of mistakes of a neutral judge from another company, the strictest of all » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- Le même modèle 52 %
+  - « **52%** is the answer of the graders of this study, for all 5,324 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « They are AI agents, and they run on the model that did the work » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- Des IA concurrentes 45 %
+  - « **45%** is the answer of judges from other companies » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- Le juge le plus sévère 33 %
+  - « **33%** is the answer by the list of mistakes of a neutral judge from another company, the strictest of all » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- Une IA note l'IA
+  - « They are AI agents, and they run on the model that did the work » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- D'autres juges sont plus sévères.
+  - « **45%** is the answer of judges from other companies » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « **33%** is the answer by the list of mistakes of a neutral judge from another company, the strictest of all » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- Et sur les travaux difficiles, même l'IA qui se note tombe à 11 %.
+  - « The graders of this study say 11% of all 5,319 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « They are AI agents, and they run on the model that did the work » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- Garder l'humain
+  - « Quand il est avec ses équipes, il doit privilégier l'humain. » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- Pour la professeure Cécile Dejoux, l'IA peut aider à produire.
+  - « Quand il est en travail de production et d'organisation, là, il peut utiliser l'IA » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+  - « tranche la professeure au Conservatoire national des arts et métiers » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- Avec son équipe, le manager doit privilégier l'humain.
+  - « Quand il est avec ses équipes, il doit privilégier l'humain. » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- « Notre manager, c'est ChatGPT » : l'intelligence artificielle s'invite entre les chefs et leurs équipes.
+  - « Avec mes collègues, on disait en rigolant : +Notre manager, c'est ChatGPT+ » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+  - « les managers s'emparent de plus en plus de cette technologie pour interagir avec leurs équipes » (https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf)
+- 55 % des cadres managers utilisent l'IA au travail au moins une fois par semaine, contre 42 % un an plus tôt, selon l'Apec.
+  - « 42% 30% 55% 47% Managers Non managers » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+  - « Part de cadres utilisant l’IA au travail au moins une fois par semaine » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+- Parmi ceux qui l'utilisent régulièrement, 60 % lui font rédiger des messages à leurs équipes.
+  - « 75% 75% 73% 73% 70% 60% » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+  - « Rédiger des messages à destination de vos collaborateurs » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+  - « Cadres managers utilisateurs réguliers d’IA (55%) » (https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf)
+- Dans un test réalisé par Claude et supervisé par Ethan Mollick, Claude Opus 5.6 rend 52 % des travaux de bureau courants sans retouche, d'après des IA qui notent son travail.
+  - « **52%** is the answer of the graders of this study, for all 5,324 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « The study is by Claude, overseen by Ethan Mollick » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « All of them ran on Claude Opus 5.6 » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+  - « They are AI agents, and they run on the model that did the work » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)
+- Les employeurs et les dossiers du test sont inventés.
+  - « The employers, people and records are invented » (https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md)

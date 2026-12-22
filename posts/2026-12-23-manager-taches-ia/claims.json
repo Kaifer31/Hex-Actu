@@ -1,0 +1,627 @@
+[
+ {
+  "texte": "Photo d'illustration : Israel Andrade, Unsplash, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "« Notre manager,",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "Avec mes collègues, on disait en rigolant : +Notre manager, c'est ChatGPT+",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tout le monde le dirait. C'est la phrase d'une salariée et de ses collègues."
+  }
+ },
+ {
+  "texte": "c'est ChatGPT » Des chefs font écrire leurs messages par l'IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "Avec mes collègues, on disait en rigolant : +Notre manager, c'est ChatGPT+",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Rédiger des messages à destination de vos collaborateurs",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "75% 75% 73% 73% 70% 60%",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les chefs le feraient. « Des chefs » ne dit pas combien, la slide 2 le chiffre."
+  }
+ },
+ {
+  "texte": "Elle fait aussi une partie du travail de bureau.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "52% of the everyday work and 11% of the demanding work needed nothing more from a person",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'IA remplacerait les employés. « Une partie », et le test est décrit ensuite."
+  }
+ },
+ {
+  "texte": "60 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "75% 75% 73% 73% 70% 60%",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Rédiger des messages à destination de vos collaborateurs",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Cadres managers utilisateurs réguliers d’IA (55%)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "60 % de tous les managers. La phrase dit : parmi les utilisateurs réguliers."
+  }
+ },
+ {
+  "texte": "Écrit par l'IA",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Rédiger des messages à destination de vos collaborateurs",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous leurs messages. La phrase dit « des messages »."
+  }
+ },
+ {
+  "texte": "Parmi les cadres managers qui utilisent régulièrement l'IA, 60 % lui font rédiger des messages à leurs équipes.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "75% 75% 73% 73% 70% 60%",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Rédiger des messages à destination de vos collaborateurs",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Cadres managers utilisateurs réguliers d’IA (55%)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "60 % de tous les managers ou à chaque message. La base est donnée dans la phrase."
+  }
+ },
+ {
+  "texte": "Source : Apec, enquête de mars 2026",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "« Je trouve ça irrespectueux »",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "\"Je trouve ça irrespectueux\"",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Elle parlerait des messages seuls. Elle vise l'usage que son manager fait de l'IA."
+  }
+ },
+ {
+  "texte": "Ça passe mal",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "\"Je trouve ça irrespectueux\", fustige-t-elle",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "Ce qui n'est pas toujours du goût des salariés.",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ça passerait mal partout. La slide donne un seul témoignage, présenté comme tel."
+  }
+ },
+ {
+  "texte": "Carole travaille dans une start-up de la mode.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "relate Carole (prénom d'emprunt), qui travaille dans une start-up de la mode",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "On exposerait une vraie personne. Le prénom est modifié, et c'est écrit."
+  }
+ },
+ {
+  "texte": "Tout ce que produit son manager passe par l'IA, dit-elle.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "Tout ce qu'il produit passe par l'IA, même les messages aux employés",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ce serait vérifié par nous. « Dit-elle » l'attribue."
+  },
+  "contre": {
+   "recherche": "Cherché dans la dépêche une réponse du manager",
+   "resultat": "Aucune : la phrase reste attribuée à la salariée"
+  }
+ },
+ {
+  "texte": "Source : AFP, 22 décembre. Prénom modifié",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "52 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**52%** is the answer of the graders of this study, for all 5,324",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "52 % de tout le travail de bureau. La phrase dit travaux courants, dans un test."
+  }
+ },
+ {
+  "texte": "fini sans retouche",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**52%** is the answer of the graders of this study, for all 5,324",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "needed nothing more from a person",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un humain aurait vérifié. La slide suivante dit que c'est une IA qui note."
+  },
+  "contre": {
+   "recherche": "Cherché dans l'étude les autres notes",
+   "resultat": "45 % et 33 % avec d'autres juges : affichés slide 5"
+  }
+ },
+ {
+  "texte": "C'est la part des travaux de bureau courants que Claude Opus 5.6 a rendus prêts, d'après un test sur 5 324 tâches.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**52%** is the answer of the graders of this study, for all 5,324",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "All of them ran on Claude Opus 5.6",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "needed nothing more from a person",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un résultat prouvé par des humains. « D'après un test », et la slide 5 montre les juges plus sévères."
+  }
+ },
+ {
+  "texte": "Source : étude faite par Claude, supervisée par Ethan Mollick, décembre 2026",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Travaux courants jugés finis, selon le correcteur",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**52%** is the answer of the graders of this study, for all 5,324",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**45%** is the answer of judges from other companies",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**33%** is the answer by the list of mistakes of a neutral judge from another company, the strictest of all",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Les trois notes porteraient sur les mêmes travaux. La source dit « Échantillons différents »."
+  }
+ },
+ {
+  "texte": "Le même modèle 52 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**52%** is the answer of the graders of this study, for all 5,324",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "They are AI agents, and they run on the model that did the work",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le modèle aurait noté sa propre copie exacte. C'est le même modèle, d'autres agents."
+  }
+ },
+ {
+  "texte": "Des IA concurrentes 45 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**45%** is the answer of judges from other companies",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toutes les IA concurrentes. Ce sont deux juges sur trois, tirés pour chaque travail."
+  }
+ },
+ {
+  "texte": "Le juge le plus sévère 33 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**33%** is the answer by the list of mistakes of a neutral judge from another company, the strictest of all",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un juge humain. L'étude parle d'un juge d'une autre entreprise, 70 travaux, échantillon signalé."
+  }
+ },
+ {
+  "texte": "Une IA note l'IA",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "They are AI agents, and they run on the model that did the work",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'étude serait nulle. La slide dit juste qui note."
+  }
+ },
+ {
+  "texte": "D'autres juges sont plus sévères.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**45%** is the answer of judges from other companies",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**33%** is the answer by the list of mistakes of a neutral judge from another company, the strictest of all",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ils jugeraient les mêmes 5 324 travaux. Les échantillons différents sont signalés."
+  }
+ },
+ {
+  "texte": "Et sur les travaux difficiles, même l'IA qui se note tombe à 11 %.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "The graders of this study say 11% of all 5,319",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "They are AI agents, and they run on the model that did the work",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'IA échouerait sur 89 %. Elle dit que 11 % n'ont plus besoin de personne."
+  }
+ },
+ {
+  "texte": "Source : Ethan Mollick, GitHub. Échantillons différents",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Garder l'humain",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "Quand il est avec ses équipes, il doit privilégier l'humain.",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Notre avis. La slide nomme la professeure."
+  }
+ },
+ {
+  "texte": "Pour la professeure Cécile Dejoux, l'IA peut aider à produire.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "Quand il est en travail de production et d'organisation, là, il peut utiliser l'IA",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "tranche la professeure au Conservatoire national des arts et métiers",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Elle recommanderait l'IA partout. La phrase suivante donne sa limite."
+  }
+ },
+ {
+  "texte": "Avec son équipe, le manager doit privilégier l'humain.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "Quand il est avec ses équipes, il doit privilégier l'humain.",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Notre avis. C'est la suite de la phrase attribuée à la professeure."
+  }
+ },
+ {
+  "texte": "Source : AFP. Photo d'illustration : Proxyclick, Unsplash",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Un message de votre chef écrit par l'IA : ça passe ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Envoyez ce post à un collègue qui a déjà eu le doute.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "L'actu IA, sans le bruit.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "« Notre manager, c'est ChatGPT » : l'intelligence artificielle s'invite entre les chefs et leurs équipes.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "Avec mes collègues, on disait en rigolant : +Notre manager, c'est ChatGPT+",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+    "citation": "les managers s'emparent de plus en plus de cette technologie pour interagir avec leurs équipes",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Partout et toujours. La phrase décrit une tendance."
+  }
+ },
+ {
+  "texte": "55 % des cadres managers utilisent l'IA au travail au moins une fois par semaine, contre 42 % un an plus tôt, selon l'Apec.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "42% 30% 55% 47% Managers Non managers",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Part de cadres utilisant l’IA au travail au moins une fois par semaine",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les chefs, hors cadres compris. La phrase dit cadres managers."
+  }
+ },
+ {
+  "texte": "Parmi ceux qui l'utilisent régulièrement, 60 % lui font rédiger des messages à leurs équipes.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "75% 75% 73% 73% 70% 60%",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Rédiger des messages à destination de vos collaborateurs",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+    "citation": "Cadres managers utilisateurs réguliers d’IA (55%)",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "60 % de tous les managers. « Parmi ceux » donne la base."
+  }
+ },
+ {
+  "texte": "Dans un test réalisé par Claude et supervisé par Ethan Mollick, Claude Opus 5.6 rend 52 % des travaux de bureau courants sans retouche, d'après des IA qui notent son travail.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "**52%** is the answer of the graders of this study, for all 5,324",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "The study is by Claude, overseen by Ethan Mollick",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "All of them ran on Claude Opus 5.6",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "They are AI agents, and they run on the model that did the work",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Mollick aurait noté lui-même. La phrase dit que Claude a fait le test et que des IA notent."
+  },
+  "contre": {
+   "recherche": "Cherché les autres notes dans l'étude",
+   "resultat": "45 % et 33 % avec d'autres juges : affichés slide 5"
+  }
+ },
+ {
+  "texte": "Les employeurs et les dossiers du test sont inventés.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+    "citation": "The employers, people and records are invented",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Les métiers aussi. Les tâches viennent d'une base officielle, seuls employeurs et dossiers sont inventés."
+  }
+ },
+ {
+  "texte": "Crédits : carrousel préparé avec Claude, un modèle d'Anthropic.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sources : AFP, Apec, Ethan Mollick (GitHub).",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photos : Israel Andrade et Proxyclick (Unsplash), recadrées.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]
