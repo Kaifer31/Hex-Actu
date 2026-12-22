@@ -39,6 +39,7 @@ Lis `CLAUDE.md` et `lessons.md` avant de commencer. Chaque étape produit un fic
 ## Étape 2 — Test d'envoi et format
 
 - Écrire dans `meta.json` le message qu'on taperait en envoyant le post à un ami. « Regarde ça », « c'est dingue », « il te faut ça » passent. « Intéressant » ne passe pas : chercher l'angle surprenant d'abord.
+- **Test du débat** (retour du 22/12/2026, « subtil mais polémique ») : écrire dans `meta.json` les deux camps que le sujet oppose, chacun défendable (`debate`). La couverture met les faits en contradiction, la question finale demande de choisir. On ne tranche pas et on n'exagère pas. Pas de camp possible : chercher un autre angle.
 - Choisir UN format, qui fixe le nombre de slides :
 
 | Format | Slides | Usage |

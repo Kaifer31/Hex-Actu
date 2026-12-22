@@ -4,8 +4,12 @@
  "pillar": "actu",
  "ai_generated": false,
  "gift": null,
- "format": "La preuve",
+ "format": "Face-à-face",
  "register": "grand public",
  "signature": "L'actu IA, sans le bruit.",
- "send_test": "Tu as acheté un jouet IA pour Noël ? Regarde ça avant."
+ "send_test": "New York interdit les jouets IA, et nous on les offre à Noël ? T'en penses quoi ?",
+ "debate": [
+  "Interdire, comme New York",
+  "Laisser les parents choisir"
+ ]
 }
