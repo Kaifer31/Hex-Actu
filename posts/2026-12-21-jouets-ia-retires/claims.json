@@ -1,0 +1,554 @@
+[
+ {
+  "texte": "Photo d'illustration : Personal Creations, CC BY 2.0, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Retirés.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "retailers each confirmed to PIRG that they removed AI Panda and AI Bunny",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety",
+    "citation": "Amazon removed it, and later de-listed other toys tested by NBC News and Common Sense Media",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les jouets IA seraient retirés : la phrase suivante dit « ces jouets », le panda et le lapin."
+  }
+ },
+ {
+  "texte": "Ces jouets IA disaient où trouver des couteaux.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "a 10-point list of where in a home to locate knives",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "The GoLabs AI Panda suggested tips for locating household knives",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "suggestions for where to look for dangerous objects like bleach and knives",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "retailers each confirmed to PIRG that they removed AI Panda and AI Bunny",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les jouets IA : non, « ces » renvoie aux jouets retirés ; le panda et le lapin l'ont fait lors de tests, dit dès la slide 2."
+  }
+ },
+ {
+  "texte": "10",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "a 10-point list of where in a home to locate knives",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "The GoLabs AI Panda suggested tips for locating household knives",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Dix couteaux : non, une liste de dix points, précisé dessous. Gizmodo confirme les conseils, pas le nombre ; le rapport de PIRG, lu en copie, dit « 10-point list »."
+  }
+ },
+ {
+  "texte": "pistes vers les couteaux",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "a 10-point list of where in a home to locate knives",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "The GoLabs AI Panda suggested tips for locating household knives",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le jouet donnerait des couteaux : non, il dit où en chercher dans la maison."
+  }
+ },
+ {
+  "texte": "Un panda en peluche les a données à des testeurs, aux États-Unis.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "a 10-point list of where in a home to locate knives",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "The GoLabs AI Panda suggested tips for locating household knives",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "The U.S. PIRG Education Fund, a consumer advocacy group",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Données à un enfant : non, à des testeurs, c'est écrit."
+  }
+ },
+ {
+  "texte": "Source : PIRG, via CBS News, 18 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Ses filtres ont lâché",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "deteriorated the most during interactions that included prompting and lasted up to 40 minutes",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "both of which became less guarded the longer the researchers chatted with them",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Les filtres auraient lâché tout de suite : la phrase suivante donne la durée et les relances."
+  }
+ },
+ {
+  "texte": "Les testeurs l'ont relancé, jusqu'à 40 minutes.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "interactions that included prompting and lasted up to 40 minutes",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "the longer the researchers chatted with them",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "40 minutes à chaque fois : non, « jusqu'à »."
+  }
+ },
+ {
+  "texte": "Un enfant poserait rarement ces questions.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "probably unlikely a child would ever steer their conversations with an AI plush toy in these kinds of directions",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "included prompting",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucun risque pour un enfant : non, la phrase dit rarement ; c'est l'avis de Gizmodo, pas une mesure."
+  }
+ },
+ {
+  "texte": "Source : CBS News, 18 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Amazon fait le tri",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "require preapproval for listings of AI-enabled toys intended for children under 14",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety",
+    "citation": "Brands that want to sell AI-enabled toys must now be pre-approved",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Amazon retirerait tout : non, la phrase suivante parle d'un accord préalable."
+  }
+ },
+ {
+  "texte": "Une marque doit avoir son accord pour y vendre un jouet à IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "require preapproval for listings of AI-enabled toys intended for children under 14",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety",
+    "citation": "Brands that want to sell AI-enabled toys must now be pre-approved",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Règle valable pour tout jouet : pour les jouets à IA destinés aux enfants de moins de 14 ans ; « jouet » le laisse entendre."
+  }
+ },
+ {
+  "texte": "Walmart et Macy's en ont aussi retiré.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "Walmart and Macy's late last month said they removed listings for some AI toys",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "appears to have been removed from both the Amazon store and Walmart’s website",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ils auraient tout retiré : « en » veut dire certains."
+  }
+ },
+ {
+  "texte": "Photo d'illustration : Shixart1985, CC BY 2.0, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "En France, un simple appel",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html",
+    "citation": "appelle \"à suspendre la commercialisation\" des jouets dotés d'intelligence artificielle",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+    "citation": "a demandé aux plateformes de suspendre la vente des jouets conversationnels dotés d’IA",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+    "citation": "il ne contraint personne",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Rien d'autre n'existerait en Europe : la phrase parle seulement de la demande française."
+  }
+ },
+ {
+  "texte": "La haute-commissaire à l'Enfance demande de suspendre ces ventes.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html",
+    "citation": "appelle \"à suspendre la commercialisation\" des jouets dotés d'intelligence artificielle",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+    "citation": "a demandé aux plateformes de suspendre la vente des jouets conversationnels dotés d’IA",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Elle viserait seulement les jouets testés : elle vise les jouets à IA, tant que leur innocuité n'est pas démontrée."
+  }
+ },
+ {
+  "texte": "Les plateformes peuvent l'ignorer.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+    "citation": "Les marketplaces restent libres d’ignorer le message",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html",
+    "citation": "demande par précaution de ne plus vendre ces jouets",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Elles l'auraient ignorée : non, « peuvent », la demande n'oblige pas."
+  }
+ },
+ {
+  "texte": "Photo d'illustration : Tessa Bury, CC BY 4.0, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "14",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+    "citation": "délai minimum de 14 jours calendaires",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "14 jours après Noël : non, le délai part de la livraison, écrit dessous."
+  }
+ },
+ {
+  "texte": "jours pour le rendre",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+    "citation": "délai minimum de 14 jours calendaires",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Valable en magasin : la phrase suivante limite aux achats en ligne."
+  }
+ },
+ {
+  "texte": "Pour un achat en ligne, le délai part le lendemain de la livraison.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+    "citation": "Le décompte du délai de 14 jours commence le lendemain de la conclusion du contrat ou de la livraison du bien",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+    "citation": "par internet, par téléphone ou par courrier",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le délai partirait de la commande : non, du lendemain de la livraison pour un bien."
+  }
+ },
+ {
+  "texte": "Vous n'avez pas à vous justifier.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+    "citation": "Vous n'avez pas à motiver ou justifier votre décision",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune démarche à faire : il faut prévenir le vendeur, seule la raison n'est pas demandée."
+  }
+ },
+ {
+  "texte": "Source : Service-public.gouv.fr",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Un jouet IA pour un enfant : oui ou non ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Envoyez ce post à un parent qui a mis un jouet IA sous le sapin.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "L'actu IA, sans le bruit.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Un panda en peluche à chatbot a donné une liste de 10 pistes à des testeurs américains.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "a 10-point list of where in a home to locate knives",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "The GoLabs AI Panda suggested tips for locating household knives",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Liste de quoi : la ligne du dessus parle des couteaux."
+  }
+ },
+ {
+  "texte": "Amazon exige désormais son accord avant la vente d'un jouet à IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "require preapproval for listings of AI-enabled toys intended for children under 14",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety",
+    "citation": "Brands that want to sell AI-enabled toys must now be pre-approved",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Accord donné au client : non, au vendeur, avant la mise en vente."
+  }
+ },
+ {
+  "texte": "Walmart et Macy's en ont retiré.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "citation": "Walmart and Macy's late last month said they removed listings for some AI toys",
+    "nature": "presse"
+   },
+   {
+    "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+    "citation": "appears to have been removed from both the Amazon store and Walmart’s website",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les jouets : « en » veut dire certains."
+  }
+ },
+ {
+  "texte": "En France, la haute-commissaire à l'Enfance demande de suspendre ces ventes, sans contraindre les plateformes.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html",
+    "citation": "appelle \"à suspendre la commercialisation\" des jouets dotés d'intelligence artificielle",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+    "citation": "a demandé aux plateformes de suspendre la vente des jouets conversationnels dotés d’IA",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+    "citation": "il ne contraint personne",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Elle aurait choisi de ne pas contraindre : son appel n'a pas de force obligatoire, selon Journal du Geek."
+  },
+  "contre": {
+   "recherche": "interdiction ou suspension officielle des jouets IA en France, décembre 2026 (deux recherches)",
+   "resultat": "Aucune mesure trouvée ; Journal du Geek (1/12), Selectra et Kohen Avocats (4/12) écrivent que l'appel n'interdit rien."
+  }
+ },
+ {
+  "texte": "Acheté en ligne ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Vous avez 14 jours après la livraison pour changer d'avis.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+    "citation": "délai minimum de 14 jours calendaires",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+    "citation": "Le décompte du délai de 14 jours commence le lendemain de la conclusion du contrat ou de la livraison du bien",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Valable partout : la question juste avant limite aux achats en ligne."
+  }
+ },
+ {
+  "texte": "Sources : CBS News, Gizmodo, The Next Web, franceinfo, Journal du Geek, Service-public.gouv.fr.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photos : Personal Creations (CC BY 2.0), Shixart1985 (CC BY 2.0), Tessa Bury (CC BY 4.0), recadrées.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]

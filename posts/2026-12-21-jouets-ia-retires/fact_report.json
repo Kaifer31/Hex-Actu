@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-22T15:37:56",
+ "empreinte": "bf4ca9b5e53998440e4b447993e1a93f96530c9bafdb397381df857b64934777",
+ "sources": [
+  {
+   "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "57c559b8009cdee61549efae86e0a8aba2f09c9828a44ebe516d46bde85a1f00"
+  },
+  {
+   "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "c3d932d20a55e0e89ffc4e4a16cc7586bfe831fac364a760dc124bed2851f0bc"
+  },
+  {
+   "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "04c81959c50965620a3f50e4b8e17d33bca918b2df6e2fadc33c0b068cc7b2d2"
+  },
+  {
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "730cf6dab871b5a4b3d9768c59cbb3b3dd0c628138a43d23ca20489b8e627aae"
+  },
+  {
+   "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "49152eef084ef2a770b21fba8eac39a42daa6713f47716e908b54774b48c539a"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "aedc1ad16f8407426c65f39c19eaf4c91a0d1369c8652971cbcf3be60f6a378d"
+  }
+ ],
+ "problemes": []
+}
