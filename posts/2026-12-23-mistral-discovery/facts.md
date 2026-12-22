@@ -1,0 +1,79 @@
+# Faits et sources
+
+Relu le 22/12/2026. Détail et contrôles : claims.json.
+
+Note : le carrousel parle d'Anthropic et il est préparé avec Claude, un modèle d'Anthropic. C'est écrit dans la légende. La lettre des cryptographes (11/12) vise d'autres blocages que celui du pre-training.
+
+- Anthropic bride Claude.
+  - « Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs) » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+  - « Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research » (https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976)
+- Mistral promet l'inverse.
+  - « we release what underpins our results: methodologies, datasets, and thinking traces » (https://mistral.ai/news/mistral-discovery/)
+  - « Openness is the bedrock of science. » (https://mistral.ai/news/mistral-discovery/)
+- Claude dit non
+  - « Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs) » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Opus 5.6 bloque la recherche en pre-training des LLM.
+  - « Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs) » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+  - « Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research » (https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976)
+- Dans l'appli, la demande part vers un modèle plus ancien.
+  - « Blocked work will fall back to an earlier Claude model automatically in our apps » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- « Je ne veux pas que Claude aide à construire des modèles dangereux sans garde-fous [...] » (traduit)
+  - « I don’t want Claude to help build dangerous models without safeguards » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- La peur d'une course
+  - « an important way to reduce the risks of accelerating AI development » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+  - « to feed an intelligence explosion that humans can’t control » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Un cofondateur d'Anthropic ne veut pas non plus que Claude aide des régimes autoritaires, comme la Chine, à rattraper les démocraties.
+  - « I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+  - « By Sam McCandlish, Co-Founder and Responsible Scaling Officer » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- « Nos modèles de recherche internes n'ont pas ces limites [...] » (traduit)
+  - « Our internal research models do not have these limits » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Sauf en interne
+  - « Our internal research models do not have these limits » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Anthropic garde cette capacité pour ses propres modèles.
+  - « people might reasonably object that we’re keeping a capability for ourselves » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+  - « Our internal research models do not have these limits » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- L'entreprise dit pouvoir protéger ses découvertes et ralentir si besoin.
+  - « we can guard it, test the models we build with it, and slow down if we need to » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Mistral réplique
+  - « A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it. » (https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/)
+  - « We believe this is highly unscientific and dangerous » (https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/)
+  - « A scientist’s access to the best AI models should not depend on who signs their paycheck » (https://mistral.ai/news/mistral-discovery/)
+- L'entreprise française dénonce une poignée d'entreprises qui choisissent quels scientifiques ont accès aux IA de pointe.
+  - « A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it. » (https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/)
+  - « We believe this is highly unscientific and dangerous » (https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/)
+  - « A scientist’s access to the best AI models should not depend on who signs their paycheck » (https://mistral.ai/news/mistral-discovery/)
+- Sa réponse : publier
+  - « we release what underpins our results: methodologies, datasets, and thinking traces » (https://mistral.ai/news/mistral-discovery/)
+- Une douzaine de scientifiques, une base de maths ouverte avec le CNRS et l'Inria, un modèle prévu avec le CERN.
+  - « It numbers a dozen scientists » (https://mistral.ai/news/mistral-discovery/)
+  - « we are building an open mathematical dataset with CNRS, INRIA, and mathematicians worldwide » (https://mistral.ai/news/mistral-discovery/)
+  - « With CERN, Mistral signed a statement of intent to build a spec » (https://mistral.ai/news/mistral-discovery/)
+- Plus de 280
+  - « more than 280 cryptographers » (https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048)
+  - « We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse » (https://cryptography-letter.ai)
+- cryptographes protestent aussi
+  - « more than 280 cryptographers » (https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048)
+  - « We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse » (https://cryptography-letter.ai)
+- Ils visent d'autres blocages d'Anthropic et d'OpenAI, qui freinent la recherche de failles dans le chiffrement.
+  - « We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse » (https://cryptography-letter.ai)
+  - « Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it » (https://cryptography-letter.ai)
+  - « The current restrictions hinder that work » (https://cryptography-letter.ai)
+- Anthropic bride Claude, Mistral promet l'inverse.
+  - « Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs) » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+  - « Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research » (https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976)
+  - « we release what underpins our results: methodologies, datasets, and thinking traces » (https://mistral.ai/news/mistral-discovery/)
+- Depuis Claude Opus 5.6, la recherche en pre-training des LLM est bloquée et, dans l'appli, la demande part vers un modèle plus ancien.
+  - « Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs) » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+  - « Anthropic is standing by its decision to block its new Claude Opus 5.6 model from assisting with external large language model pretraining research » (https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976)
+  - « Blocked work will fall back to an earlier Claude model automatically in our apps » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Anthropic veut éviter que des modèles dangereux se répandent.
+  - « Dangerous models could spread. » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+  - « I don’t want Claude to help build dangerous models without safeguards » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Ses propres modèles de recherche n'ont pas ces limites.
+  - « Our internal research models do not have these limits » (https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Mistral lance Mistral Discovery, une équipe de recherche qui veut publier ses méthodes et ses jeux de données.
+  - « we release what underpins our results: methodologies, datasets, and thinking traces » (https://mistral.ai/news/mistral-discovery/)
+  - « Introducing Mistral Discovery, our new research team with one goal » (https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/)
+- Sur un autre blocage, plus de 280 cryptographes demandent à Anthropic et à OpenAI un accès à leurs modèles de pointe.
+  - « more than 280 cryptographers » (https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048)
+  - « We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse » (https://cryptography-letter.ai)

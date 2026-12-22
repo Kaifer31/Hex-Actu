@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-22T22:01:26",
+ "empreinte": "cd3984d958938f8ed63f2436de849bad9c3977da7491d748403498109275aa96",
+ "sources": [
+  {
+   "url": "https://www.boursorama.com/bourse/actualites/notre-manager-c-est-chatgpt-quand-l-ia-s-invite-dans-les-pratiques-d-encadrement-5702690033b8629c11cf35daa413dcdf",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "86c5bede614754a273c7457dac16e5507c0967ac899aa10f18063b079853b64b"
+  },
+  {
+   "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "cf75ff430af7ed8b06466361173c1674917100ddccc80dc8cda3c73cb32e6ce1"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/emollick/onet-tasks/main/README.md",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "b2a2aebfe8e8c1b95b89c8ae52dae5ae966e9fef3b84b9e9f6d35e613642f183"
+  }
+ ],
+ "problemes": []
+}

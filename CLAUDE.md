@@ -34,6 +34,7 @@ Statuts dans le suivi : Proposé, Accepté, Refusé, En construction, Pour valid
 ## Organisation
 
 - `.claude/skills/carrousel-hexa/SKILL.md` : la recette d'un carrousel, à suivre à chaque fois.
+- `.claude/skills/entrainement-carrousel/SKILL.md` : l'entraînement (vision board, tri par l'utilisateur, essai), pour les Reels et les carrousels.
 - `templates/` : cadre de marque et modèles de slides HTML 1080 × 1350, `brand.json`.
 - `scripts/` : rendu, publication, DM, stats, suivi, veille.
 - `posts/AAAA-MM-JJ-slug/` : un dossier par post (`slides.html`, `facts.md`, `caption.txt`, `dm.json`, `meta.json`, `export/`).
