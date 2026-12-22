@@ -4,6 +4,39 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement 2 du 22/12/2026, 15 h 23 (innover, 6 directions sur le sujet GPT-6.2 Cyber)
+
+Avis de l'utilisateur : « Les 5 premiers sont pas mal après à voir ce qui marche ». Test sur 10 carrousels (skill, étape 6 ; `templates/styles.css`). Planche : `examples/entrainement/2026-12-22-directions/planche.jpg`.
+Sources d'idées hors Instagram :
+- Affiche suisse : grille, sans serif, très peu de couleurs, photo noir et blanc. https://www.nb.admin.ch/en/the-international-style-1950-1970
+- Unes de Libération et de Society : partir de l'image, un titre composé peut suffire. https://www.konbini.com/photographes/comment-la-presse-francaise-fabrique-ses-meilleures-couvertures
+- Mona Chalabi : dessiner les données à la main et à l'échelle. https://datajournalism.com/read/handbook/two/working-with-data/experiencing-data/the-web-as-a-medium-for-data-visualisation
+
+Directions : affiche (aplat jaune, photo en deux couleurs, un mot géant), câble (un dessin qui continue d'une slide à l'autre), une de journal, code caviardé, croquis, ticket.
+Vu en petit, comme dans un fil : l'affiche ressort le plus, nos couvertures actuelles sont sombres. Jugement de Claude, pas une mesure.
+Essai sur un deuxième sujet (puces et Chine) : affiche et une se transposent sans effort ; câble demande un dessin par sujet ; code caviardé marche surtout quand il manque quelque chose.
+À noter : l'affiche utilise le jaune en fond, alors que la charte le réserve au surlignage. À trancher avec l'utilisateur.
+
+## Entraînement du 22/12/2026, 15 h 12 (écriture, 4 de nos carrousels réécrits)
+
+**Résultat : rejeté par l'utilisateur (« Ct mieux avant plus impactant et efficace »).** Ne pas reprendre les tournures de ces exercices. Les règles à l'essai sont retirées de la skill.
+
+Pas de collecte Instagram : pas de clés ni d'accès à l'API dans cet environnement. Aucun nouveau carrousel concurrent étudié. Matière : nos 6 carrousels en ligne ou programmés,
+les mécanismes notés le 21/12, et des articles et titres de Futurism et The Rundown AI (deux comptes de la liste).
+
+Constats sur nous (30 slides intérieures) :
+- 2 slides sur 30 disent « vous ». C'est notre plus gros manque, déjà noté le 21/12 et pas corrigé.
+- Sous les citations en anglais, la phrase donne souvent le contexte sans dire ce que la citation dit.
+- Un fait fort dormait dans une légende : 101 élus n'ont pas voté (puces et Chine).
+
+Mécanismes retravaillés : relance en fin de slide, avec la réponse dès les premiers mots de la suivante (futurism et evolving.ai, 21/12) ; phrase qui part de l'image.
+Piste, vue dans des articles et pas des carrousels : la source se contredit elle-même. The Rundown titre sur quatre États qui citent « labs' own warnings » ; Futurism laisse parler Anthropic, puis retourne ses propres chiffres.
+https://www.therundown.ai/news https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop
+Pas concluant : les nouveaux titres. Sur 4 carrousels, un seul a été changé, les autres étaient déjà clairs.
+Mise en page à l'essai, pas dans templates/ : citations et barres plus grandes. Au-delà de 3 barres, ça déborde sur le texte, et `render.py` ne le signale pas : regarder les slides.
+À refaire avec les clés : une vraie collecte, en cherchant ce qui rend une slide plus directe.
+Exercices : `examples/entrainement/2026-12-22-ia-erode-reflexion/`, `2026-12-22-gpt-6-2-cyber/`, `2026-12-22-puces-chine/`, `2026-12-21-claude-opus-5-6/`.
+
 ## Entraînement du 21/12/2026, 22 h 22 (12 comptes, 7 planches étudiées, 1 tour : phrases et mise en page)
 
 Mécanismes vus sur plusieurs comptes :

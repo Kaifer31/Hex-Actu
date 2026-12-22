@@ -39,6 +39,7 @@ Lis `CLAUDE.md` et `lessons.md` avant de commencer. Chaque étape produit un fic
 ## Étape 2 — Test d'envoi et format
 
 - Écrire dans `meta.json` le message qu'on taperait en envoyant le post à un ami. « Regarde ça », « c'est dingue », « il te faut ça » passent. « Intéressant » ne passe pas : chercher l'angle surprenant d'abord.
+- **Test du débat** (retour du 22/12/2026, « subtil mais polémique ») : écrire dans `meta.json` les deux camps que le sujet oppose, chacun défendable (`debate`). La couverture met les faits en contradiction, la question finale demande de choisir. On ne tranche pas et on n'exagère pas. Pas de camp possible : chercher un autre angle.
 - Choisir UN format, qui fixe le nombre de slides :
 
 | Format | Slides | Usage |
@@ -75,7 +76,7 @@ Règle : on construit à 19/25 ou plus, avec la taille à 3 ou plus. En mode suj
 1. Quand les slides et la légende sont écrites et rendues : `python scripts/fact_gate.py init posts/<slug>` crée `claims.json`, une entrée par phrase affichée.
 2. Remplir chaque entrée : citation mot pour mot et lien ; `calcul` ou `compte` si le chiffre est déduit ; `officiel: true` seulement si la capture montre le post de l'intéressé lui-même.
 3. Phrase absolue ou négative : faire une vraie recherche de contre-exemple et la noter dans `contre`.
-4. `relecture` : écrire la pire lecture possible de la phrase. Si cette lecture est fausse, réécrire la phrase.
+4. `relecture` : écrire la pire lecture possible de la phrase. Si cette lecture est fausse, réécrire la phrase. Faire pareil pour les étiquettes des graphiques : « mainly delegated » se dit « déléguer l'essentiel », pas « tout déléguer ».
 5. `python scripts/fact_gate.py check posts/<slug>` jusqu'à « VERROU OUVERT ». On corrige le texte ou la preuve, jamais la règle pour faire passer un post.
 
 Le script contrôle les citations, les chiffres et le nombre de sources. Il ne juge pas le sens : c'est le rôle des points 3 et 4.
@@ -88,6 +89,13 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 - La plupart des slides sont des preuves. Chaque preuve est accompagnée de notre phrase : contexte, explication, angle français (règle anti-agrégateur).
 
 ## Étape 6 — Construction HTML
+
+**Style du post (test accepté le 22/12/2026, 10 carrousels, 5 styles × 2 appels de fin).** Avant d'écrire les slides : `python scripts/tracker.py cta <slug>` donne ensemble le style et l'appel de fin.
+- `affiche`, `cable`, `une`, `caviarde` : partir de `examples/styles/<style>/slides.html`, charger `brand.css` puis `styles.css`, garder `<body class="style-…">`. `actuel` : le modèle habituel, sans `styles.css`.
+- Slide intérieure : `<h2 class="hit">` de 3 à 6 mots, puis `<p class="tell">` d'une phrase courte. Couverture : un mot ou un chiffre géant dans `<em>` ; régler `--em` pour qu'il tienne sur la largeur.
+- `caviarde` seulement si le sujet parle d'une chose absente, cachée ou refusée ; `cable` demande un dessin simple par sujet. Si le style ne va pas au sujet : `tracker.py cta <slug> --style <autre>`, et le dire à la validation.
+- Plus de 3 barres : `<div class="bars serre">`.
+- `ig_publish.py` refuse un post dont le style ne correspond pas. Bilan : `ig_insights.py report`, chiffres seulement, sans gagnant automatique.
 
 - Copier `templates/` dans le dossier du post (avec `fonts/`) et remplir `slides.html` : garder les modèles utiles parmi couverture, phrase + visuel, capture, citation, chiffre, fiche technique, photo, « ce qu'il faut retenir », cadeau, finale. Ne pas réécrire le CSS de marque dans le post : seulement de petits ajouts propres au post.
 - `render.py` charge Anton et Inter depuis `templates/fonts/` et signale « police non chargée » si une slide retombe sur une police de secours (Arial, plus large, fait déborder les titres) : ne jamais valider un rendu avec cet avertissement.
@@ -116,7 +124,7 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 
 - `caption.txt` : 3 à 6 lignes, le fait principal, notre angle, la question finale, mots-clés en français placés dans les phrases (Instagram les lit pour la recherche). **Aucun hashtag** (essai depuis le 22/12/2026 : chez Metricool, 24,3 millions de posts, ceux avec hashtag font 31,7 % de vues en moins ; corrélation seulement, bilan après 10 posts). Finir par une question, puis l'appel de fin attribué au post (voir ci-dessous). Noms de modèles et numéros de version ici plutôt que dans les slides.
 
-**Appel de fin (test accepté le 22/12/2026, 10 posts, un sur deux).** Avant d'écrire la dernière slide et la légende : `python scripts/tracker.py cta <slug>`. Même version aux deux endroits, et jamais les deux appels dans un post. La question ouverte reste dans les deux cas.
+**Appel de fin (test accepté le 22/12/2026, 10 posts, un sur deux).** La commande `python scripts/tracker.py cta <slug>` (étape 6) le donne avec le style. Même version aux deux endroits, et jamais les deux appels dans un post. La question ouverte reste dans les deux cas.
 - `partage` : « Envoyez ce post à [une personne précise] », tirée du sujet et du test d'envoi de l'étape 2. « Envoyez ce post à un parent qui a mis un jouet IA sous le sapin », pas « à un ami que ça intéresse ». Si aucune personne précise ne vient, revoir l'angle.
 - `commentaire` : « Donnez votre avis en commentaire » (slide), « Dites-moi en commentaire » (légende).
 - Post avec cadeau : hors test, ne pas lancer la commande (le DM a besoin du commentaire).
@@ -188,6 +196,7 @@ L'utilisateur n'aime pas encore notre style d'écriture (lessons.md, 21/12/2026)
 dans notre ton d'actu professionnel :
 - **Une slide = une preuve + une seule phrase** de 15 à 25 mots qui dit ce qu'il faut en retenir. Pas d'empilement de faits
   façon dépêche (« Deux modèles, Flash et Nano. Poids ouverts : … ») : les détails vont dans la légende ou la fiche technique.
+- **L'impact d'abord** (retour du 22/12, avant/après rejeté : « Ct mieux avant plus impactant et efficace ») : le titre dit qui et quoi, chaque slide donne son fait tout de suite, en phrases courtes. Pas de relance artificielle (« un détail change la lecture »), pas de question adressée au lecteur pour introduire un fait (« Vous débutez dans votre métier ? »). En cas de doute, la version la plus directe gagne.
 - **Relier au lecteur** : au moins une slide sur deux dit ce que ça change pour lui (son travail, ses données, ses outils).
 - **Faire parler les autres** : introduire la réaction ou le chiffre par qui le dit. Structures à réécrire à notre façon :
   « Ce qui inquiète : si …, alors … », « [Qui il est] prévient : … », « Un point fait consensus : … ».
@@ -203,5 +212,5 @@ Chaque veille complète ou corrige cette section.
 
 ## Identité (validée le 21 décembre 2026)
 
-- **Trois couleurs, un rôle chacune** (voir templates/brand.json) : bleu #4F7CFF pour le mot clé des titres, une seule fois par slide (le sous-titre de couverture est en blanc) ; jaune #FFD23F uniquement pour surligner les preuves ; rouge #FF4D3D uniquement pour un badge URGENT. Jamais de bleu et de rouge sur la même slide.
+- **Trois couleurs, un rôle chacune** (voir templates/brand.json) : bleu #4F7CFF pour le mot clé des titres, une seule fois par slide (le sous-titre de couverture est en blanc) ; jaune #FFD23F uniquement pour surligner les preuves ; rouge #FF4D3D uniquement pour un badge URGENT. Jamais de bleu et de rouge sur la même slide. Exception : les 4 styles en test (`templates/styles.css`) ont leurs propres couleurs.
 - **Phrase de fin :** « Suivez @hex_actu. » suivi de « L'actu IA, sans le bruit. » ou « L'essentiel de l'IA. », en alternant. Une variante adaptée au sujet est permise si elle garde le même ton sobre. Noter dans le suivi laquelle a été utilisée.

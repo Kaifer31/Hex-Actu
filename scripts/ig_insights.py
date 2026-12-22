@@ -92,6 +92,23 @@ def cta_report(rows):
         print("  Écart de moins du double : pas de différence nette.")
 
 
+def style_report(rows):
+    """Chiffres du test des styles. Deux posts par style : des indices, donc pas de gagnant annoncé."""
+    rows = [r for r in rows if r.get("style") and r.get("cta")]
+    if not rows:
+        return
+    print(f"Test des styles (24 h), {len(rows)} posts mesurés sur {tracker.CTA_TEST_SIZE}. Indices, pas des preuves :")
+    for s in tracker.STYLES:
+        rs = [r for r in rows if r["style"] == s]
+        if not rs:
+            print(f"  {s:10} pas encore de chiffres")
+            continue
+        print(f"  {s:10} portée {' et '.join(str(num(r['reach_24h'])) for r in rs):>14}"
+              f"  partages {sum(num(r.get('shares_24h')) for r in rs):>3}"
+              f"  enregistrements {sum(num(r.get('saved_24h')) for r in rs):>3}"
+              f"  abonnés {sum(num(r.get('follows_24h')) for r in rs):>3}  ({len(rs)} post{'s' if len(rs) > 1 else ''})")
+
+
 def cmd_report(_a):
     rows = [r for r in tracker.load() if r.get("reach_24h") not in (None, "")]
     if not rows:
@@ -108,6 +125,7 @@ def cmd_report(_a):
             print(f"  {label:7} {g:20} portée {statistics.median(num(r['reach_24h']) for r in rs):>7.0f}"
                   f"  abonnés/post {statistics.mean(num(r.get('follows_24h')) for r in rs):>5.1f}  ({len(rs)} posts)")
     cta_report(rows)
+    style_report(rows)
     print("Par post (24 h) :")
     for r in rows:
         print(f"  {r['slug']:40} portée {num(r['reach_24h']):>6}  partages {num(r.get('shares_24h')):>4}"
