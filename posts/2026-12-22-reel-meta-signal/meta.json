@@ -6,5 +6,10 @@
  "ai_reason": "voix clonée (ElevenLabs)",
  "signature": "mot barré",
  "voice": "Lucas - 1",
- "mode": "choisi par l'utilisateur dans le fil du projet le 22/12/2026"
+ "mode": "choisi par l'utilisateur dans le fil du projet le 22/12/2026",
+ "derogation": {
+  "mots": "pour le moment que insta et publie pour 19h",
+  "ecart_min": 30,
+  "jusqua": "2026-12-22T21:00:00"
+ }
 }

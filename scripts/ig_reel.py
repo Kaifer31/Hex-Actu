@@ -43,8 +43,9 @@ def problems(post: Path):
         out.append("hashtag dans la légende")
     if not (post / "facts.md").exists():
         out.append("facts.md manquant (fact-check obligatoire)")
-    meta = post / "meta.json"
-    if not meta.exists() or "ai_generated" not in json.loads(meta.read_text(encoding="utf-8")):
+    path = post / "meta.json"
+    meta = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    if "ai_generated" not in meta:
         out.append("meta.json : dire si le Reel contient de l'IA (ai_generated), voix clonée comprise")
     row = tracker.find(tracker.load(), post.name)
     if not row:
@@ -53,7 +54,7 @@ def problems(post: Path):
         out.append(f"statut « {row.get('status')} » : seul un Reel « Validé » peut être publié")
     if any(r["slug"] == post.name and r["step"] == "published" for r in read_csv(ig.LEDGER)):
         out.append("déjà publié selon ledger.csv")
-    return out + ig.cadence_problems()
+    return out + ig.cadence_problems(derog=meta.get("derogation"))
 
 
 def online(url):
