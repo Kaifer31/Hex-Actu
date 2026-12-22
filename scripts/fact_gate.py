@@ -150,6 +150,10 @@ def open_page(url, quotes):
     try:
         r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0 (compatible; fact-check)"})
         r.raise_for_status()
+        if r.content[:5] == b"%PDF-":
+            import io
+            from pypdf import PdfReader
+            return norm(" ".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(r.content)).pages)), None
         text = html_text(r.text)
     except requests.RequestException as e:
         code = getattr(e.response, "status_code", None)

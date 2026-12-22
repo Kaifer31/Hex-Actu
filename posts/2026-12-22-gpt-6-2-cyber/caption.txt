@@ -1,0 +1,10 @@
+Cette IA a réparé un routeur sans son code source.
+
+> GPT-6.2 Cyber est le nouveau modèle de cybersécurité d'OpenAI.
+> Il analyse des logiciels compilés et des firmwares, là où le code source manque.
+> Il passe aussi par Amazon Bedrock, pour des clients choisis.
+
+Une IA qui trouve les failles : bouclier, ou arme ? Dites-moi en commentaire.
+
+Sources : OpenAI, The Next Web.
+Photos : Douglas Perkins (CC BY 4.0, recadrée), Florian Hirzinger (CC BY-SA 3.0).

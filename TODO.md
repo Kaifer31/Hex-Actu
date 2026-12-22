@@ -33,7 +33,7 @@ Ordre décidé avec l'utilisateur le 21/12/2026.
    f. **Passages à la main pour le moment** (décision du 21/12/2026) : l'utilisateur écrit « lance un passage », Claude suit
       `routine/PROMPT.md` et envoie une notification à la fin. Consignes Slack et environnement prêts.
       Programmation automatique seulement quand l'utilisateur la demandera.
-   h. **Interface avec l'utilisateur : Slack** (décidé le 21/12/2026), salon privé `#hex-actu`. La routine poste un message par sujet
+   h. **Remplacé le 22/12/2026 : tout passe par les fils du projet Claude, plus par Slack.** Avant : **Interface avec l'utilisateur : Slack** (décidé le 21/12/2026), salon privé `#hex-actu`. La routine poste un message par sujet
       proposé ; l'utilisateur choisit ; il reçoit ensuite l'aperçu vidéo, la couverture et la légende, et répond
       « valider » ou ses corrections. Les gros changements se font dans une session Claude Code.
    g. Les 5 règles qui ont sauvé le compte du guide : gros sujets d'abord, suivre la saga, moins de posts mais

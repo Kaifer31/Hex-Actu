@@ -1,0 +1,377 @@
+[
+ {
+  "texte": "Photo : Douglas Perkins, CC BY 4.0, recadrée",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Cette IA a réparé un routeur sans son code source.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "the model developed and tested a firmware patch for a router and verified on the device itself that the original exploit no longer worked",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "patch compiled binaries directly",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "even without access to the original source code",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les routeurs seraient réparables ainsi : c'est un cas unique, au passé, raconté par OpenAI."
+  },
+  "contre": {
+   "recherche": "« GPT-6.2 Cyber firmware source code » : le modèle a-t-il eu le code ?",
+   "resultat": "OpenAI cite ce cas juste après avoir dit que le modèle corrige des binaires sans le code d'origine ; The New Stack l'écrit aussi pour ce routeur."
+  }
+ },
+ {
+  "texte": "[...] verified on the device itself that the original exploit no longer worked.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "the model developed and tested a firmware patch for a router and verified on the device itself that the original exploit no longer worked",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Citation coupée au début, signalée par les crochets."
+  }
+ },
+ {
+  "texte": "GPT-6.2 Cyber, d'OpenAI, a corrigé le firmware, puis vérifié sur l'appareil que l'attaque ne marchait plus.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "the model developed and tested a firmware patch for a router and verified on the device itself that the original exploit no longer worked",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "We've also seen GPT‑6.2 Cyber patch compiled binaries directly",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'attaque visée est celle d'origine, pas toutes les attaques possibles."
+  }
+ },
+ {
+  "texte": "Source : OpenAI, 21 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "ExploitBench Plus, taux de réussite",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Titre du graphique : taux de réussite à ce test seulement."
+  }
+ },
+ {
+  "texte": "GPT-6.2 Cyber 82,7 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "We've also seen GPT‑6.2 Cyber patch compiled binaries directly",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Résultat publié par OpenAI, dit sur la slide."
+  }
+ },
+ {
+  "texte": "Gemini Titanium 63,5 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Résultat du modèle de Google publié par OpenAI, dit sur la slide."
+  }
+ },
+ {
+  "texte": "Mythos 5.2 36,5 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Résultat du modèle d'Anthropic publié par OpenAI, dit sur la slide."
+  }
+ },
+ {
+  "texte": "Transformer une faille connue de Chrome en attaque : il y arrive dans 82,7 % des cas.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome's renderer",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le modèle piraterait Chrome en vrai : c'est un test, sur des failles déjà connues."
+  }
+ },
+ {
+  "texte": "Ce sont les chiffres d'OpenAI.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune vérification indépendante n'est suggérée."
+  }
+ },
+ {
+  "texte": "Données : OpenAI, 21 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "6 failles",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "combine six vulnerabilities across the kernel and userspace to give a remote attacker root access without credentials",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Six failles dans un seul appareil, précisé dessous."
+  }
+ },
+ {
+  "texte": "Le modèle les a enchaînées pour prendre le contrôle d'un boîtier de sécurité réseau, à distance et sans mot de passe.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "combine six vulnerabilities across the kernel and userspace to give a remote attacker root access without credentials",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "analyze the firmware of a proprietary network security appliance",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Une vraie attaque contre une entreprise : c'était une analyse demandée par OpenAI."
+  },
+  "contre": {
+   "recherche": "« authentification requise ? »",
+   "resultat": "OpenAI écrit « without credentials » : sans identifiants."
+  }
+ },
+ {
+  "texte": "OpenAI a prévenu le fabricant.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "We privately notified the vendor through our coordinated vulnerability disclosure process",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le fabricant n'est pas nommé, et on ne dit pas que c'est corrigé."
+  }
+ },
+ {
+  "texte": "Vous n'y aurez pas accès : il est réservé à des clients choisis.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "available to select customers, including through Amazon Bedrock",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un lecteur peut être client de Daybreak Red : rare, la phrase le précise avec « clients choisis »."
+  }
+ },
+ {
+  "texte": "OpenAI prévoit de l'ouvrir à bien plus de défenseurs l'an prochain.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "In the new year, we plan to expand access to many more defenders",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Ce n'est pas une ouverture au grand public : « défenseurs »."
+  }
+ },
+ {
+  "texte": "Photo : Florian Hirzinger, CC BY-SA 3.0",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Une IA qui trouve les failles : bouclier ou arme ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Donnez votre avis en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "L'essentiel de l'IA.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "GPT-6.2 Cyber est le nouveau modèle de cybersécurité d'OpenAI.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "our strongest model for finding exploits",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "We've also seen GPT‑6.2 Cyber patch compiled binaries directly",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Nouveau à la date du 21 décembre."
+  }
+ },
+ {
+  "texte": "Il analyse des logiciels compilés et des firmwares, là où le code source manque.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "identify vulnerabilities in compiled software and firmware",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "even without access to the original source code",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il sait aussi travailler avec le code source ; la phrase ne dit pas le contraire."
+  }
+ },
+ {
+  "texte": "Il passe aussi par Amazon Bedrock, pour des clients choisis.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "citation": "available to select customers, including through Amazon Bedrock",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Bedrock n'ouvre pas l'accès à tous : « clients choisis »."
+  }
+ },
+ {
+  "texte": "Une IA qui trouve les failles : bouclier, ou arme ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Dites-moi en commentaire.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sources : OpenAI, The Next Web.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photos : Douglas Perkins (CC BY 4.0, recadrée), Florian Hirzinger (CC BY-SA 3.0).",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]

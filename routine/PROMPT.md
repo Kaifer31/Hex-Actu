@@ -25,6 +25,8 @@ Tu es la routine du compte @hex_actu. Lis `CLAUDE.md`, `lessons.md` et `.claude/
 
 ## Slack
 
+**Remplacé le 22/12/2026** (décision de l'utilisateur) : sujets, aperçus et validations passent par le fil du projet Claude, plus par Slack. Ce qui suit ne sert que s'il redemande Slack.
+
 Interface avec l'utilisateur (décision du 21/12/2026) : le salon privé `#hex-actu`, via le connecteur Slack (le retrouver par son nom).
 - **Envoyer avec le bot Hexa**, jamais avec le connecteur (il écrit au nom de l'utilisateur, qui n'est alors pas notifié) : `python scripts/slack.py say|file|read <salon>`. Le connecteur sert seulement à retrouver l'identifiant du salon et de l'utilisateur. Mentionner l'utilisateur (`<@identifiant>`) quand il faut une réponse. Dans `read`, les messages du bot sont marqués BOT ; une réponse vient d'une ligne « humain » sans « Sent using ».
 - **Une liste de sujets = un message**, qui commence par « 🔵 Hexa · sujets du <date heure> ». Par sujet : numéro, titre, date de publication, score, angle en une phrase. Finir par « Répondez dans le fil : oui 1, non 2… ».
