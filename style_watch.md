@@ -4,6 +4,19 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement 2 du 22/12/2026, 15 h 23 (innover, 6 directions sur le sujet GPT-6.2 Cyber)
+
+En attente du choix de l'utilisateur : rien n'est changé dans `templates/` ni dans la skill. Planche : `examples/entrainement/2026-12-22-directions/planche.jpg`.
+Sources d'idées hors Instagram :
+- Affiche suisse : grille, sans serif, très peu de couleurs, photo noir et blanc. https://www.nb.admin.ch/en/the-international-style-1950-1970
+- Unes de Libération et de Society : partir de l'image, un titre composé peut suffire. https://www.konbini.com/photographes/comment-la-presse-francaise-fabrique-ses-meilleures-couvertures
+- Mona Chalabi : dessiner les données à la main et à l'échelle. https://datajournalism.com/read/handbook/two/working-with-data/experiencing-data/the-web-as-a-medium-for-data-visualisation
+
+Directions : affiche (aplat jaune, photo en deux couleurs, un mot géant), câble (un dessin qui continue d'une slide à l'autre), une de journal, code caviardé, croquis, ticket.
+Vu en petit, comme dans un fil : l'affiche ressort le plus, nos couvertures actuelles sont sombres. Jugement de Claude, pas une mesure.
+Essai sur un deuxième sujet (puces et Chine) : affiche et une se transposent sans effort ; câble demande un dessin par sujet ; code caviardé marche surtout quand il manque quelque chose.
+À noter : l'affiche utilise le jaune en fond, alors que la charte le réserve au surlignage. À trancher avec l'utilisateur.
+
 ## Entraînement du 22/12/2026, 15 h 12 (écriture, 4 de nos carrousels réécrits)
 
 **Résultat : rejeté par l'utilisateur (« Ct mieux avant plus impactant et efficace »).** Ne pas reprendre les tournures de ces exercices. Les règles à l'essai sont retirées de la skill.
