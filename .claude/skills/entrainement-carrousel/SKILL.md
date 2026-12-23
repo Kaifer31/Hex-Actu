@@ -112,6 +112,9 @@ Choisir **un à trois outils** selon le sujet, jamais tous par réflexe, et vari
 | Scène vécue (la table de Noël, le message à 3 h) | Le sujet touche un moment que tout le monde connaît : le montrer, pas l'expliquer |
 | Première réponse avant 10 s | Le Reel promet un geste, un prix ou un exemple. Rien de vide au milieu : ni « enregistre la vidéo », ni alerte de plus |
 | Repère toujours écrit (numéro, titre fixe) | Il y a plusieurs étapes ou exemples |
+| Carte de fin de 2 s (nom, promesse, « abonne-toi ») | L'histoire est finie. Sans parole, jamais à la place de la conclusion |
+| La télé jaune (personnage) | Une réaction aide à comprendre l'info. Elle change de tête selon le moment |
+| Partir de l'argent ou de l'appareil, puis amener l'IA | Au choix du sujet : ce que le spectateur paie ou tient en main |
 
 Chaque idée gardée dans un prochain tableau s'ajoute ici, chaque idée refusée va dans l'examen.
 

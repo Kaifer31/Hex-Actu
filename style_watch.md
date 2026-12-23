@@ -4,6 +4,20 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement Reels du 23/12/2026, 22 h 45 à 23 h 30 (tableau 6 : les 5 premières secondes)
+
+Tableau : https://claude.ai/artifact/RN9Yncjb5JQbo3zCYtJmHF. Idées en attente du tri de l'utilisateur. 60 Reels de 3 comptes, regardés à 0, 1, 2 et 3 s. Des indices, pas des preuves.
+
+- La forme aide, le sujet décide. Titre fixe dès la première seconde chez @le_raphine : 12 Reels sur 24 au-dessus de 50 000 vues, contre 1 sur 12 sans titre. Ne se confirme pas chez @sofianequiparle.
+- Nommer la chose (« GPT-6.3 Astra : démos », 1,5 million) plutôt qu'une étiquette vague (« on y est »), chez @unefille.ia. Contre-exemple : « j'étais la seule à ne pas savoir ça ? », 1,9 million.
+- Montrer le geste sur l'appareil avant 5 s : code de batterie à 4 s (1,9 million, 27 envois pour 1 000 vues), touche Windows à 5 s (605 000).
+- L'ordinateur est le sujet le plus régulier : 6 sur 6 au-dessus de 50 000 vues chez @le_raphine, contre 0 sur 5 pour les autres astuces de téléphone (hors WhatsApp). Vu aussi chez @unefille.ia et @sofianequiparle.
+- « X vient de tuer Y » : 1 Reel sur 5 décolle.
+- Part de hasard : le même Reel reposté fait 317 000 puis 4 355 vues. Ne pas juger une idée sur un seul essai.
+- Chez nous : « Le mot secret » ne dit « IA » qu'à 6 s, alors qu'on le regarde 5 s en moyenne.
+- Grille à essayer : sujet à 0 s, risque ou promesse avant 2 s, geste avant 5 s.
+- On ne reprend ni les textes, ni les images des autres comptes.
+
 ## Apprentissage du 23/12/2026, 18 h 33 à 19 h (tableau 5 : ce qui fait qu'on s'abonne après un Reel)
 
 Tableau : https://claude.ai/artifact/1dcB6bck8dvcDxq4vnhm2A. Les 6 idées sont gardées par l'utilisateur (23/12, 19 h 32). Des indices, pas des preuves.
