@@ -7,7 +7,7 @@ Source : https://faq.whatsapp.com/688464770796037/?cms_platform=iphone (« Comme
 - /reset-all-ais : « toutes les discussions individuelles et de groupe que vous avez lancées avec Meta AI ».
 - « Une fois que vous avez supprimé une discussion avec Meta AI, elle ne peut être restaurée. »
 - Les commandes ne marchent pas en discussion incognito, « car les messages de ce type de discussion ne sont ni enregistrés ni stockés ».
-- Réponse de Meta AI après la commande, filmée sur le téléphone de l'utilisateur : « The AI will be reset to its default state. The AI's copy of this conversation will be deleted from Meta servers. » À l'écran, traduite : « La copie […] sera supprimée des serveurs de Meta. »
+- Réponse de Meta AI après la commande, filmée sur le téléphone de l'utilisateur : « The AI will be reset to its default state. The AI's copy of this conversation will be deleted from Meta servers. » À l'écran, résumée : « Meta répond que sa copie sera supprimée. » (le champ de saisie d'un plan a été vidé au montage)
 
 Limite : la page décrit « Supprimer pour moi ». L'enregistrement montre le message après suppression (« You deleted this message », sans doute « pour tout le monde »), un cas que la page ne détaille pas. Le Reel ne parle que des échanges avec Meta AI.
 
