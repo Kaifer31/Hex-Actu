@@ -6,7 +6,7 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 ## Entraînement Reels du 23/12/2026, 22 h 45 à 23 h 30 (tableau 6 : les 5 premières secondes)
 
-Tableau : https://claude.ai/artifact/RN9Yncjb5JQbo3zCYtJmHF. Idées en attente du tri de l'utilisateur. 60 Reels de 3 comptes, regardés à 0, 1, 2 et 3 s. Des indices, pas des preuves.
+Tableau : https://claude.ai/artifact/RN9Yncjb5JQbo3zCYtJmHF. Idées en attente du tri de l'utilisateur. 60 Reels de 3 comptes, regardés à 0, 1, 2 et 3 s, puis les couvertures de 93 Reels de @doktor_tech. Des indices, pas des preuves.
 
 - La forme aide, le sujet décide. Titre fixe dès la première seconde chez @le_raphine : 12 Reels sur 24 au-dessus de 50 000 vues, contre 1 sur 12 sans titre. Ne se confirme pas chez @sofianequiparle.
 - Nommer la chose (« GPT-6.3 Astra : démos », 1,5 million) plutôt qu'une étiquette vague (« on y est »), chez @unefille.ia. Contre-exemple : « j'étais la seule à ne pas savoir ça ? », 1,9 million.
@@ -15,6 +15,8 @@ Tableau : https://claude.ai/artifact/RN9Yncjb5JQbo3zCYtJmHF. Idées en attente d
 - « X vient de tuer Y » : 1 Reel sur 5 décolle.
 - Part de hasard : le même Reel reposté fait 317 000 puis 4 355 vues. Ne pas juger une idée sur un seul essai.
 - Chez nous : « Le mot secret » ne dit « IA » qu'à 6 s, alors qu'on le regarde 5 s en moyenne.
+- Le plus net de la séance, chez @doktor_tech (93 Reels, classés par Claude d'après les couvertures) : une nouvelle fonction ou « après la mise à jour », médiane 821 500 vues, 9 Reels sur 12 au-dessus de 500 000 ; le reste, médiane 243 000, 21 sur 81. Son meilleur, 4,4 millions : la mascotte Muse dans WhatsApp, avec une flèche rouge dessus. Contre-exemple : « nouvelle fonction WhatsApp, sans numéro », 58 700.
+- L'ordinateur ne marche pas partout : ses 2 Reels « accélère ton PC » font 67 400 et 157 000, sous son habitude de 294 000. Une piste, pas une règle.
 - Grille à essayer : sujet à 0 s, risque ou promesse avant 2 s, geste avant 5 s.
 - On ne reprend ni les textes, ni les images des autres comptes.
 
