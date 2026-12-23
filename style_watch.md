@@ -14,6 +14,8 @@ Tableau : https://claude.ai/artifact/8KWq8wrQPEyyXuHpe8sd84. Idées en attente d
 - La preuve (texte officiel surligné, vrai plan) entre 2,5 et 5 s : @unefille.ia, @le_raphine.
 - Contre-exemple : le faux colis fait par IA, sujet utile mais connu depuis mars. Les comptes de moins de 1 000 abonnés y font 22 à 134 vues au compteur public.
 - Notre faiblesse : des sujets sans date et une ouverture en énigme, avec le conseil après le départ des gens (6 à 7 s).
+- Suite de 12 h 45, le sujet compte plus que l'ouverture : la mascotte Muse de WhatsApp (que tout le monde a vue et que personne ne peut enlever) fait plus de 2 millions de vues chez un compte allemand de 235 000 abonnés et 254 000 chez @le_raphine. Aucun Reel trouvé sur la mise à jour iPhone. Limite : le seul compte de moins de 1 000 abonnés trouvé sur Muse fait 84 vues au compteur public.
+- Muse, à ne pas répéter : « il lit tous tes messages » (Meta dit le contraire). L'entraînement de l'IA sur les échanges en Europe est présenté différemment selon les sources : ne pas l'affirmer.
 - Méthode : dans le navigateur intégré, connecté à Instagram, la page `/reels/` donne les vues ; la vidéo se lit image par image avec un canvas. Le compteur des pages « embed » est 2 à 10 fois plus bas : ne pas mélanger les deux.
 
 ## Entraînement 2 du 22/12/2026, 15 h 23 (innover, 6 directions sur le sujet GPT-6.2 Cyber)
