@@ -4,6 +4,18 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement Reels du 23/12/2026, midi (tableau 2 : passer les 1 000 vues avec un compte neuf)
+
+Tableau : https://claude.ai/artifact/8KWq8wrQPEyyXuHpe8sd84. Idées en attente du tri de l'utilisateur. Chiffres lus dans l'application, vers 12 h 30.
+
+- **Le repère à notre taille : @sofianequiparle**, 317 abonnés, une astuce IA par jour. Médiane de ses 15 derniers Reels : 189 vues. Deux dépassent 1 000, et les deux portent sur une nouveauté du moment : l'IA de Samsung bientôt payante (1 405), la sortie de Fable 5.2 (1 279). Ses astuces sans date restent presque toutes sous 300. Un seul compte : un indice, pas une règle prouvée.
+- Une vérification à faire sur-le-champ : « Ton PC a été piraté ? Vérifie ça », @le_raphine, 819 000 vues, 36 fois son habitude.
+- Un danger précis avec son signe à reconnaître : @demotivateur, 17 600 envois pour 4 100 likes, sans personne face caméra.
+- La preuve (texte officiel surligné, vrai plan) entre 2,5 et 5 s : @unefille.ia, @le_raphine.
+- Contre-exemple : le faux colis fait par IA, sujet utile mais connu depuis mars. Les comptes de moins de 1 000 abonnés y font 22 à 134 vues au compteur public.
+- Notre faiblesse : des sujets sans date et une ouverture en énigme, avec le conseil après le départ des gens (6 à 7 s).
+- Méthode : dans le navigateur intégré, connecté à Instagram, la page `/reels/` donne les vues ; la vidéo se lit image par image avec un canvas. Le compteur des pages « embed » est 2 à 10 fois plus bas : ne pas mélanger les deux.
+
 ## Entraînement 2 du 22/12/2026, 15 h 23 (innover, 6 directions sur le sujet GPT-6.2 Cyber)
 
 Avis de l'utilisateur : « Les 5 premiers sont pas mal après à voir ce qui marche ». Test sur 10 carrousels (skill, étape 6 ; `templates/styles.css`). Planche : `examples/entrainement/2026-12-22-directions/planche.jpg`.
