@@ -108,6 +108,10 @@ Choisir **un à trois outils** selon le sujet, jamais tous par réflexe, et vari
 | Pointillés autour de la preuve | Un geste, un mot ou un détail prouve l'info : pour souligner |
 | Deux moitiés face à face (le vrai et l'IA, toi et la machine) | Pour la polémique : deux positions ou deux images qui s'opposent |
 | Visage connu | Seulement si la personne est liée à l'info, en vraie photo. Pas de « terrifiant » si la source ne le dit pas |
+| Retournement au milieu (« Mais ça ne suffit pas ») | La source donne une vraie suite au premier conseil. Vers 6 ou 7 s |
+| Scène vécue (la table de Noël, le message à 3 h) | Le sujet touche un moment que tout le monde connaît : le montrer, pas l'expliquer |
+| Première réponse avant 10 s | Le Reel promet un geste, un prix ou un exemple. Rien de vide au milieu : ni « enregistre la vidéo », ni alerte de plus |
+| Repère toujours écrit (numéro, titre fixe) | Il y a plusieurs étapes ou exemples |
 
 Chaque idée gardée dans un prochain tableau s'ajoute ici, chaque idée refusée va dans l'examen.
 

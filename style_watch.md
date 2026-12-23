@@ -4,9 +4,22 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement Reels du 23/12/2026, soir (tableau 4 : ce qui fait envoyer un Reel à quelqu'un)
+
+Tableau : https://claude.ai/artifact/87axiNN8JwFAU1AL69ygv3. Idées en attente du tri de l'utilisateur. 24 Reels de 5 comptes, envois pour 1 000 vues, compteur de l'application. Des indices, pas des preuves.
+
+- Prévenir d'un risque sur une appli que tout le monde a : 15 et 27 (@doktor_tech, Muse), contre 5 à 13 pour ses autres Reels. Contre-exemple : 2,2 chez @le_raphine sur le même sujet.
+- Un seul réglage ou une démarche que toute la famille peut faire : 13 et 12 (@doktor_tech), 9 (@hugodecrypte).
+- La démo qui épate, le jour d'une grosse sortie : 30 (@unefille.ia), le meilleur taux relevé.
+- Pari, sans chiffre : nommer la personne à prévenir et donner la raison. « À quelqu'un qui en a vraiment besoin » reste vague : 2,8 (@le_raphine).
+- À éviter pour les envois : le joli à regarder (1,7 et 1,1), le tutoriel pour soi (1,6).
+- Demander un commentaire n'a pas d'effet clair sur les envois.
+- Question à se poser avant de choisir un sujet : à qui l'enverrait-on ?
+- Méthode : page `/reels/<code>/` dans le navigateur intégré. Les quatre nombres sont les likes, commentaires, republications et envois. Prendre une capture d'abord : tant que l'onglet n'a pas été affiché, la page reste vide.
+
 ## Entraînement Reels du 23/12/2026, fin d'après-midi (tableau 3 : ce qui retient après l'ouverture)
 
-Tableau : https://claude.ai/artifact/EfpmFAHN8Gtrtm569EFASM. Idées en attente du tri de l'utilisateur. Une dizaine de Reels, sujets différents : des indices, pas des preuves.
+Tableau : https://claude.ai/artifact/EfpmFAHN8Gtrtm569EFASM. Tri de l'utilisateur (23/12, 18 h 05) : « on prend tout ». Une dizaine de Reels, sujets différents : des indices, pas des preuves.
 
 - Un retournement au milieu : vers 7 s, « Pas vraiment supprimé », @le_raphine, 254 000 vues, 11 fois son habitude.
 - La scène que tout le monde connaît : le numéro masqué, on décroche, personne. @demotivateur, 17 600 envois pour 4 100 likes.
