@@ -6,7 +6,7 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 ## Entraînement Reels du 23/12/2026, soir (tableau 4 : ce qui fait envoyer un Reel à quelqu'un)
 
-Tableau : https://claude.ai/artifact/87axiNN8JwFAU1AL69ygv3. Idées en attente du tri de l'utilisateur. 24 Reels de 5 comptes, envois pour 1 000 vues, compteur de l'application. Des indices, pas des preuves.
+Tableau : https://claude.ai/artifact/87axiNN8JwFAU1AL69ygv3. Idées en attente du tri de l'utilisateur. 27 Reels de 5 comptes, envois pour 1 000 vues, compteur de l'application. Des indices, pas des preuves.
 
 - Prévenir d'un risque sur une appli que tout le monde a : 15 et 27 (@doktor_tech, Muse), contre 5 à 13 pour ses autres Reels. Contre-exemple : 2,2 chez @le_raphine sur le même sujet.
 - Un seul réglage ou une démarche que toute la famille peut faire : 13 et 12 (@doktor_tech), 9 (@hugodecrypte).
