@@ -15,6 +15,7 @@ Tableau : https://claude.ai/artifact/1dcB6bck8dvcDxq4vnhm2A. Idées en attente d
 - Un personnage sans visage (le hibou à chapeau de @0xloucash) : meilleur rendement, un seul compte.
 - Une page qui se ressemble. Attention : c'est l'inverse du test des 5 styles en cours.
 - Ce qui fait passer 1 000 vues à un petit compte (@sofianequiparle, 317 abonnés, ses 72 Reels, classés par Claude d'après la légende) : argent, prix ou appareil, 8 sur 10 au-dessus de 1 000 vues, médiane 1 530 ; astuce ou mode d'emploi IA, 2 sur 27, médiane 197 ; publicité pour un outil de trading, 0 sur 5 ; le reste, 10 sur 30, médiane 330. Même style de couverture partout, donc le sujet compte plus que l'habillage. Un seul compte. Contre-exemple : @unefille.ia publie surtout des astuces et des outils, avec 281 000 abonnés.
+- Confirmé en partie chez @le_raphine (46 060 abonnés, 72 Reels récents, classés par Claude d'après la légende) : téléphone, PC ou WhatsApp, médiane 60 000 vues (19 Reels) ; outil ou nouveauté IA, médiane 6 860 (49 Reels). Trois cas à cheval et un Reel du jour laissés de côté. Donc partir de l'appareil ou de ce qu'on paie, puis amener l'IA.
 - On ne reprend ni le hibou, ni les textes, ni les images des autres comptes.
 
 ## Entraînement Reels du 23/12/2026, soir (tableau 4 : ce qui fait envoyer un Reel à quelqu'un)
