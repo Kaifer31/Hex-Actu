@@ -11,6 +11,12 @@
 - **10 h, validation** : les trois posts dans un seul message (aperçu vidéo, couverture, légende). Un « valider » vaut pour les posts montrés dans ce message, sauf ceux qu'il corrige ; un post corrigé est remontré. Un Reel ne part qu'après son accord sur la vidéo finale elle-même.
 - **12 h 30** Reel 1, **18 h** Reel 2, **21 h 30** carrousel, seulement après « valider » et avec le verrou de faits ouvert. Un post en retard ne décale pas les autres : il attend un créneau libre à 3 h d'écart, ou le lendemain. Si le Reel de 12 h 30 n'est pas validé à 12 h et que le carrousel l'est, le carrousel prend 12 h 30 et le Reel 21 h 30. Pas assez de bons sujets : moins de posts, jamais un Reel bâclé pour remplir un créneau.
 - **21 h 45, bilan** : posts en ligne, chiffres à 24 h, corrections du jour transformées en règles dans `lessons.md`, et trois lignes à l'utilisateur (ce qui a marché, ce qui a raté, ce qu'on garde). Proposer dans ce message le sujet et le texte de voix du Reel de 12 h 30 du lendemain. Un seul changement testé par semaine, choisi le lundi.
+- **Prédictions** (demande de l'utilisateur, 23/12/2026) : pour chaque Reel, écrire ce qu'il fera à 24 h, dans la feuille « Prédictions » de la base des trouvailles (hors du dépôt).
+  1. Avant la publication : vues et likes prévus, avec une fourchette et une raison courte.
+  2. Au relevé fait 1 h après : une deuxième ligne, avec les chiffres connus à ce moment.
+  3. À 24 h : le vrai résultat sur les deux lignes, et ce qu'on en apprend.
+
+  Une prédiction s'écrit avant de voir le résultat et ne se modifie jamais. Une mauvaise prédiction reste dans la feuille. Les prédictions et les résultats du jour figurent dans le bilan de 21 h 45.
 - **30/12** : comparer le Reel médian (vues, temps moyen regardé) et le carrousel médian, voir si les deux Reels du jour se font concurrence, puis demander à l'utilisateur s'il continue et à quel rythme.
 
 Le détail de chaque tâche est dans « À chaque passage ». Quand les deux se contredisent, cette section l'emporte.
