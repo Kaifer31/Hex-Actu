@@ -4,6 +4,18 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Apprentissage du 23/12/2026, 18 h 33 à 19 h (tableau 5 : ce qui fait qu'on s'abonne après un Reel)
+
+Tableau : https://claude.ai/artifact/1dcB6bck8dvcDxq4vnhm2A. Idées en attente du tri de l'utilisateur. Des indices, pas des preuves.
+
+- Rendement : abonnés divisés par les vues cumulées des Reels visibles. 0xloucash 9,7 pour 1 000 vues, @doktor_tech 4,9, @ninon.ia_officiel 4,8, @sofianequiparle 3,1, @le_raphine 2,3 (717 Reels). C'est un plafond : une partie des abonnés vient d'ailleurs. À notre taille, 0 abonné est donc normal, les vues passent d'abord.
+- Finir en se présentant (nom, promesse, « abonne-toi ») : 3 fins sur 3 chez @doktor_tech, 3 sur 4 chez @0xloucash, 1 sur 3 chez @ninon.ia_officiel. Fréquent, pas obligatoire.
+- Une bio qui promet un rythme. Contre-exemple : @sofianequiparle en a une et 317 abonnés, faute de vues.
+- Un personnage sans visage (le hibou à chapeau de @0xloucash) : meilleur rendement, un seul compte.
+- Une page qui se ressemble. Attention : c'est l'inverse du test des 5 styles en cours.
+- Ce qui fait passer 1 000 vues à un petit compte (@sofianequiparle, 317 abonnés, ses 72 Reels, classés par Claude d'après la légende) : argent, prix ou appareil, 8 sur 10 au-dessus de 1 000 vues, médiane 1 530 ; astuce ou mode d'emploi IA, 2 sur 27, médiane 197 ; publicité pour un outil de trading, 0 sur 5 ; le reste, 10 sur 30, médiane 330. Même style de couverture partout, donc le sujet compte plus que l'habillage. Un seul compte. Contre-exemple : @unefille.ia publie surtout des astuces et des outils, avec 281 000 abonnés.
+- On ne reprend ni le hibou, ni les textes, ni les images des autres comptes.
+
 ## Entraînement Reels du 23/12/2026, soir (tableau 4 : ce qui fait envoyer un Reel à quelqu'un)
 
 Tableau : https://claude.ai/artifact/87axiNN8JwFAU1AL69ygv3. Idées en attente du tri de l'utilisateur. 27 Reels de 5 comptes, envois pour 1 000 vues, compteur de l'application. Des indices, pas des preuves.
