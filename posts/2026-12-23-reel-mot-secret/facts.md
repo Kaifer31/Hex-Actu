@@ -10,8 +10,9 @@ https://lesbases.anct.gouv.fr/ressources/les-arnaques-a-l-ere-de-l-ia-ce-qu-il-f
 - « Personne n'a dit cette phrase », « ma voix, c'est une IA aussi » : tout le son parlé vient d'une voix clonée (ElevenLabs), écrite pour ce Reel. Étiquette IA obligatoire.
 
 ## Images
-- Téléphones filmés : Pexels 13863534 et 9558191. L'écran d'appel est dessiné et posé dedans, signalé « Reconstitution ». Aucun numéro affiché.
-- Femme au téléphone : photo Pexels 7544758, signalée « Image d'illustration ». Elle n'est liée à aucune arnaque réelle.
+- Vidéos Pexels : 13863534 et 9558191 (téléphones), 8871837 (regard), 6185447 (repas de Noël), 8944438 (enfant qui chuchote). Photos Pexels : 7544758 (première image), 8871519.
+- L'écran d'appel est dessiné et posé dans le téléphone filmé. Aucun numéro affiché.
+- « Appel reconstitué, images d'illustration » est écrit pendant tout l'appel, et rappelé dans la légende. Ces personnes ne sont liées à aucune arnaque réelle.
 - Aucune image générée par une IA.
 
 ## Réserves

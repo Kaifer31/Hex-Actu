@@ -27,6 +27,7 @@ Lis `CLAUDE.md` et `lessons.md` avant de commencer. Chaque étape produit un fic
    Avant d'écarter une piste faute de source, faire au moins deux recherches avec des mots différents.
    **Sujet de fond, pas anecdote** (règle de l'utilisateur, 23/12/2026) : pour un Reel, écrire en une ligne ce que le spectateur apprend et ce que ça change concrètement. Rien à écrire : écarter le sujet, même s'il surprend.
    - **Reel : le concept avant le montage.** Montrer d'abord pourquoi ce concept peut marcher (exemples récents du même type et leurs vues), puis monter un seul Reel. Un créneau libre n'est pas une raison de publier.
+   - **Reel : la première image d'abord** (retour de l'utilisateur, 23/12/2026). Un visage net avec une vraie émotion, une seule ambiance de couleurs, une typo fine sans contour. Montrer deux premières images à choisir avant le rendu complet. Une mise en scène se signale par une seule petite ligne lisible, pas par une étiquette sur chaque écran.
 3. Noter chaque sujet (grille de l'étape 3). Garder 6 à 10 sujets à 19 ou plus avec une taille d'au moins 3, et au plus un sujet sous le seuil, signalé comme tel.
 4. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` avec, du plus frais au plus ancien, pour chaque sujet : numéro, titre, **date de publication**, pilier, angle en une phrase, format, nombre de slides, score détaillé, source principale (lien), cadeau DM possible.
 5. Ajouter chaque sujet au suivi : `python scripts/tracker.py add --slug … --status Proposé …`.
