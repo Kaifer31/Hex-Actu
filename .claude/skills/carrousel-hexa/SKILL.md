@@ -25,6 +25,7 @@ Lis `CLAUDE.md` et `lessons.md` avant de commencer. Chaque étape produit un fic
    **Fraîcheur avant tout** (règle de l'utilisateur, 21/12/2026) : chercher la date de publication de chaque info, pas celle du post qui la reprend.
    Viser moins de 24 h, 48 h au plus. Au-delà, seulement avec un rebondissement récent, et le dire. Date introuvable : écrire « à confirmer ».
    Avant d'écarter une piste faute de source, faire au moins deux recherches avec des mots différents.
+   **Sujet de fond, pas anecdote** (règle de l'utilisateur, 23/12/2026) : pour un Reel, écrire en une ligne ce que le spectateur apprend et ce que ça change concrètement. Rien à écrire : écarter le sujet, même s'il surprend.
 3. Noter chaque sujet (grille de l'étape 3). Garder 6 à 10 sujets à 19 ou plus avec une taille d'au moins 3, et au plus un sujet sous le seuil, signalé comme tel.
 4. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` avec, du plus frais au plus ancien, pour chaque sujet : numéro, titre, **date de publication**, pilier, angle en une phrase, format, nombre de slides, score détaillé, source principale (lien), cadeau DM possible.
 5. Ajouter chaque sujet au suivi : `python scripts/tracker.py add --slug … --status Proposé …`.
