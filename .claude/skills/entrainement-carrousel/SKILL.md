@@ -124,6 +124,7 @@ Chaque idée gardée dans un prochain tableau s'ajoute ici, chaque idée refusé
 1. `style_watch.md` : une section datée en tête (thème, idées gardées et refusées, liens, ce qu'on ne reprend pas).
 2. `lessons.md` : ses réactions, mot pour mot, avec la règle qui en découle.
 3. `python scripts/ig_watch.py seen <liens étudiés>`.
-4. Bilan court dans le fil : ce qu'il a gardé, ce qui est construit, la faiblesse trouvée et le thème conseillé pour le prochain tableau.
-5. Les modèles de `templates/` ne changent qu'avec son accord.
-6. Committer sur une branche et ouvrir une pull request. Jamais `data/watch/`, ni une capture d'un autre compte.
+4. Base des trouvailles (tableur privé, hors du dépôt) : une ligne par trouvaille, avec le lien, les chiffres, le compteur utilisé, la date du relevé et le niveau de preuve. Reporter aussi son tri (gardé, refusé) et le résultat après un test. Emplacement et mode d'emploi : mémoire du projet, note « Base des trouvailles ». Ne jamais mettre ce tableur ni son export dans le dépôt, qui est public.
+5. Bilan court dans le fil : ce qu'il a gardé, ce qui est construit, la faiblesse trouvée et le thème conseillé pour le prochain tableau.
+6. Les modèles de `templates/` ne changent qu'avec son accord.
+7. Committer sur une branche et ouvrir une pull request. Jamais `data/watch/`, ni une capture d'un autre compte.
