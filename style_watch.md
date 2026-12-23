@@ -4,6 +4,17 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement Reels du 23/12/2026, fin d'après-midi (tableau 3 : ce qui retient après l'ouverture)
+
+Tableau : https://claude.ai/artifact/EfpmFAHN8Gtrtm569EFASM. Idées en attente du tri de l'utilisateur. Une dizaine de Reels, sujets différents : des indices, pas des preuves.
+
+- Un retournement au milieu : vers 7 s, « Pas vraiment supprimé », @le_raphine, 254 000 vues, 11 fois son habitude.
+- La scène que tout le monde connaît : le numéro masqué, on décroche, personne. @demotivateur, 17 600 envois pour 4 100 likes.
+- Une première réponse avant 10 s : « Windows + R » à 8 s, @le_raphine, 819 000 vues. Contre-exemple : @doktor_tech donne le geste à 32 s et dépasse 2 millions, grâce à des scènes vécues.
+- Un repère toujours écrit (titre fixe, numéros) : @unefille.ia, 1,5 million de vues.
+- À éviter : demander d'enregistrer la vidéo avant d'avoir rien appris (1 490 vues au compteur public), empiler les alertes avec le geste à 20 s (5 890 au compteur public).
+- Correction : nos 6 à 7 s sont le temps moyen regardé, pas le moment où les gens partent. Le vrai moment se lit sur la courbe de rétention, dans l'application.
+
 ## Entraînement Reels du 23/12/2026, midi (tableau 2 : passer les 1 000 vues avec un compte neuf)
 
 Tableau : https://claude.ai/artifact/8KWq8wrQPEyyXuHpe8sd84. Idées en attente du tri de l'utilisateur. Chiffres lus dans l'application, vers 12 h 30.
