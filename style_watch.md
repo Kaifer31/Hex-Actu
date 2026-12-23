@@ -6,7 +6,7 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 ## Apprentissage du 23/12/2026, 18 h 33 à 19 h (tableau 5 : ce qui fait qu'on s'abonne après un Reel)
 
-Tableau : https://claude.ai/artifact/1dcB6bck8dvcDxq4vnhm2A. Idées en attente du tri de l'utilisateur. Des indices, pas des preuves.
+Tableau : https://claude.ai/artifact/1dcB6bck8dvcDxq4vnhm2A. Les 6 idées sont gardées par l'utilisateur (23/12, 19 h 32). Des indices, pas des preuves.
 
 - Rendement : abonnés divisés par les vues cumulées des Reels visibles. 0xloucash 9,7 pour 1 000 vues, @doktor_tech 4,9, @ninon.ia_officiel 4,8, @sofianequiparle 3,1, @le_raphine 2,3 (717 Reels). C'est un plafond : une partie des abonnés vient d'ailleurs. À notre taille, 0 abonné est donc normal, les vues passent d'abord.
 - Des vues sans promesse ne rapportent presque rien : @intelligence.artificielle.fr a plus de 17 millions de vues sur 80 Reels visibles (99 en tout) et 6 329 abonnés, soit 0,4 pour 1 000 au mieux. Ses vidéos font la promotion d'une appli de drague.
