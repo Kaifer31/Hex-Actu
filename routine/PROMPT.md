@@ -1,16 +1,23 @@
 # Routine @hex_actu
 
-**Routine quotidienne à l'essai du 23 au 30/12/2026** (demandée par l'utilisateur le 22/12/2026) : « à 9 heures, tu me fais choisir les sujets. À 10 heures, tu me les fais valider les trois d'un coup. Et après, tu publies aux heures que tu as données », « à 18 heures le reel », « on commence la routine dès demain ». Chaque jour : un Reel et deux carrousels. Tout se passe dans un seul fil du projet.
+**Routine quotidienne à l'essai du 23 au 30/12/2026** (demandée par l'utilisateur le 22/12/2026) : « à 9 heures, tu me fais choisir les sujets. À 10 heures, tu me les fais valider les trois d'un coup. Et après, tu publies aux heures que tu as données », « à 18 heures le reel », « on commence la routine dès demain ». **À partir du 24/12/2026 : deux Reels et un carrousel par jour** (accord de l'utilisateur le 23/12/2026 : « Ouais, on fait ça », car seuls les Reels touchent du monde), au lieu d'un Reel et deux carrousels. Tout se passe dans un seul fil du projet.
 
 ## La journée (heure de Paris)
 
 - **7 h** : lire l'existant (étape 2 plus bas), chercher les actus de moins de 24 h (48 h au plus), vérifier chaque source, noter sur 25, écrire `proposals/`. Commencer les recherches des sujets les mieux notés.
-- **9 h, choix** : un message avec **10 sujets numérotés, du plus frais au plus ancien** : titre, score sur 25, date, Reel ou carrousel, une phrase, source. Finir par un conseil : un Reel, deux carrousels. L'utilisateur tient à ce format ; pas de carte à trois options. Un sujet sous 19/25 est signalé. Moins de 10 sujets valables : en envoyer moins et le dire. Sans réponse à 9 h 20 : préparer les sujets conseillés, sans rien publier.
+- **9 h, choix** : un message avec **10 sujets numérotés, du plus frais au plus ancien** : titre, score sur 25, date, Reel ou carrousel, une phrase, source. Finir par un conseil : deux Reels, un carrousel. Si le Reel de 12 h 30 a été choisi la veille, le rappeler et ne pas reposer la question. L'utilisateur tient à ce format ; pas de carte à trois options. Un sujet sous 19/25 est signalé. Moins de 10 sujets valables : en envoyer moins et le dire. Sans réponse à 9 h 20 : préparer les sujets conseillés, sans rien publier.
 - **9 h à 10 h, construction** : skill `carrousel-hexa` pour les carrousels ; voix ElevenLabs « Lucas - 1 » et étiquette IA pour le Reel.
-- **10 h, validation** : les trois posts dans un seul message (aperçu vidéo, couverture, légende). Un « valider » vaut pour les posts montrés dans ce message, sauf ceux qu'il corrige ; un post corrigé est remontré.
-- **12 h 30** carrousel 1, **18 h** Reel, **21 h 30** carrousel 2, seulement après « valider » et avec le verrou de faits ouvert. Un post en retard ne décale pas les autres : il attend un créneau libre à 3 h d'écart, ou le lendemain. Pas assez de bons sujets : moins de posts.
-- **21 h 45, bilan** : posts en ligne, chiffres à 24 h, corrections du jour transformées en règles dans `lessons.md`, et trois lignes à l'utilisateur (ce qui a marché, ce qui a raté, ce qu'on garde). Un seul changement testé par semaine, choisi le lundi.
-- **30/12** : si le carrousel médian fait moins de la moitié des vues du Reel médian, proposer un carrousel par jour et un deuxième Reel (règle proposée, pas encore confirmée).
+- **Voix des Reels** : l'utilisateur fait lui-même les MP3 sur le site ElevenLabs. Lui donner les textes le plus tôt possible, les deux d'un coup.
+- **10 h, validation** : les trois posts dans un seul message (aperçu vidéo, couverture, légende). Un « valider » vaut pour les posts montrés dans ce message, sauf ceux qu'il corrige ; un post corrigé est remontré. Un Reel ne part qu'après son accord sur la vidéo finale elle-même.
+- **12 h 30** Reel 1, **18 h** Reel 2, **21 h 30** carrousel, seulement après « valider » et avec le verrou de faits ouvert. Un post en retard ne décale pas les autres : il attend un créneau libre à 3 h d'écart, ou le lendemain. Si le Reel de 12 h 30 n'est pas validé à 12 h et que le carrousel l'est, le carrousel prend 12 h 30 et le Reel 21 h 30. Pas assez de bons sujets : moins de posts, jamais un Reel bâclé pour remplir un créneau.
+- **21 h 45, bilan** : posts en ligne, chiffres à 24 h, corrections du jour transformées en règles dans `lessons.md`, et trois lignes à l'utilisateur (ce qui a marché, ce qui a raté, ce qu'on garde). Proposer dans ce message le sujet et le texte de voix du Reel de 12 h 30 du lendemain. Un seul changement testé par semaine, choisi le lundi.
+- **Prédictions** (demande de l'utilisateur, 23/12/2026) : pour chaque Reel, écrire ce qu'il fera à 24 h, dans la feuille « Prédictions » de la base des trouvailles (hors du dépôt).
+  1. Avant la publication : vues et likes prévus, avec une fourchette et une raison courte.
+  2. Au relevé fait 1 h après : une deuxième ligne, avec les chiffres connus à ce moment.
+  3. À 24 h : le vrai résultat sur les deux lignes, et ce qu'on en apprend.
+
+  Une prédiction s'écrit avant de voir le résultat et ne se modifie jamais. Une mauvaise prédiction reste dans la feuille. Les prédictions et les résultats du jour figurent dans le bilan de 21 h 45.
+- **30/12** : comparer le Reel médian (vues, temps moyen regardé) et le carrousel médian, voir si les deux Reels du jour se font concurrence, puis demander à l'utilisateur s'il continue et à quel rythme.
 
 Le détail de chaque tâche est dans « À chaque passage ». Quand les deux se contredisent, cette section l'emporte.
 
