@@ -9,6 +9,7 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 Tableau : https://claude.ai/artifact/1dcB6bck8dvcDxq4vnhm2A. Idées en attente du tri de l'utilisateur. Des indices, pas des preuves.
 
 - Rendement : abonnés divisés par les vues cumulées des Reels visibles. 0xloucash 9,7 pour 1 000 vues, @doktor_tech 4,9, @ninon.ia_officiel 4,8, @sofianequiparle 3,1, @le_raphine 2,3 (717 Reels). C'est un plafond : une partie des abonnés vient d'ailleurs. À notre taille, 0 abonné est donc normal, les vues passent d'abord.
+- Des vues sans promesse ne rapportent presque rien : @intelligence.artificielle.fr a plus de 17 millions de vues sur 80 Reels visibles (99 en tout) et 6 329 abonnés, soit 0,4 pour 1 000 au mieux. Ses vidéos font la promotion d'une appli de drague.
 - Finir en se présentant (nom, promesse, « abonne-toi ») : 3 fins sur 3 chez @doktor_tech, 3 sur 4 chez @0xloucash, 1 sur 3 chez @ninon.ia_officiel. Fréquent, pas obligatoire.
 - Une bio qui promet un rythme. Contre-exemple : @sofianequiparle en a une et 317 abonnés, faute de vues.
 - Un personnage sans visage (le hibou à chapeau de @0xloucash) : meilleur rendement, un seul compte.
