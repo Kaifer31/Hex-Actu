@@ -85,8 +85,10 @@ def publish(post: Path):
     meta = json.loads((post / "meta.json").read_text(encoding="utf-8"))
 
     # Un essai précédent a pu aboutir malgré une erreur : ne jamais publier deux fois.
+    # meta.json « republie » : media_id de l'ancien Reel, resté en ligne avec la même légende. L'API renvoie
+    # les plus récents d'abord : si la copie est déjà partie, c'est elle qui est trouvée, pas l'ancien.
     live = ig.already_live(caption[:60])
-    if live:
+    if live and live["id"] != meta.get("republie"):
         media_id = live["id"]
     else:
         params = {"media_type": "REELS", "video_url": f"{base}/reel.mp4", "cover_url": f"{base}/couverture.jpg",

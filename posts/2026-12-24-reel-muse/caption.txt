@@ -1,0 +1,14 @@
+Tu as Muse, l'IA de Meta, dans WhatsApp ? Tu peux la déconnecter : ouvre sa discussion, touche sa photo, puis déconnecte-la.
+
+Si tu lui as aussi donné accès à ta boîte mail, ce geste ne suffit pas. Meta l'écrit : connecter tes mails peut permettre à Muse de lire les nouveaux mails que tu reçois.
+
+Pour couper cet accès : appli Muse, Paramètres, puis Connecteurs.
+
+Tes autres discussions WhatsApp ? Selon WhatsApp, Muse ne peut pas les lire, sauf si tu les partages avec elle.
+
+Muse est encore en test et n'est disponible que dans certains pays.
+
+Préviens tes proches. S'ils lui ont donné leurs mails, elle peut aussi lire les tiens.
+
+Sources : aides officielles de WhatsApp et de Meta, consultées le 23 décembre 2026.
+Voix générée par IA. Images d'illustration : Pexels.

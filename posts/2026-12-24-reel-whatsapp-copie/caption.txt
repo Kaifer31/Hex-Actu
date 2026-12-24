@@ -1,0 +1,12 @@
+Tu supprimes un message envoyé à Meta AI sur WhatsApp : il disparaît de ton téléphone. Pour effacer la copie gardée par Meta AI, WhatsApp demande une commande.
+
+Dans la discussion Meta AI, écris /reset-ai et envoie. C'est définitif.
+
+Pour toutes les discussions que tu as lancées avec l'IA, groupes compris : /reset-all-ais.
+
+Il s'agit seulement de tes échanges avec Meta AI, pas de tes conversations privées.
+
+Envoie ça à quelqu'un qui raconte tout à Meta AI.
+
+Source : aide officielle de WhatsApp, consultée le 23 décembre 2026.
+Voix générée par IA. Images d'illustration : Pexels.
