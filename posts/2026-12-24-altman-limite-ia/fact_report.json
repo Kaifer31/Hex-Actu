@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-24T11:10:44",
+ "empreinte": "12fb525094f66c89c1f8f5df920e3aba7a97dbd99b476484945510fd08b9cd0e",
+ "sources": [
+  {
+   "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "5d0f9e2c88b74201dffd2b4371c0d5a5de1391301b7c07d4739c4c6d6034846c"
+  },
+  {
+   "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "ad23393220510eee654fe118d25e3d1d45cec5cebd65a9f4689e3f27ffe6c4b4"
+  },
+  {
+   "url": "https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "a35d094129ae67ea7f35b0e544b5c69e2578f652c0c7b74e8842876a4965e1fa"
+  },
+  {
+   "url": "https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "7cc0253700c4a751e9599abe6bd2c5d6245ef5eb5bde98d251ef82a19323023f"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "abfd6ac821f3b5ba4759d98c1e8d272909a84f5908f5af00a489ed914edec8a4"
+  },
+  {
+   "url": "https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "c3678bc3e129edacc5537ded913eb45c9c4a2ec5eb773545cb523e3da8fe7d17"
+  }
+ ],
+ "problemes": []
+}

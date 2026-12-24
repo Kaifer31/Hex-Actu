@@ -1,0 +1,66 @@
+# Faits et sources
+
+Pages ouvertes par le verrou le 24/12/2026 (`fact_report.json`).
+
+- **hex_actu**
+  - « Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 620 664 463 % » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.09.25 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.12.26 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+- **Le prix de la RAM**
+  - « Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 620 664 463 % » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.09.25 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.12.26 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+- **+ 463 %**
+  - « Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 620 664 463 % » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.09.25 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.12.26 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+- **Même kit de 32 Go, septembre 2025 et décembre 2026, Allemagne.**
+  - « Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 620 664 463 % » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.09.25 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.12.26 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+- **Photo : Pexels**
+  - « Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 620 664 463 % » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.09.25 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.12.26 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+- **En France, encore**
+  - « DDR5 32 Go (303) 729 € +3,4 % +17,6 % » https://www.comparateur-gamer.fr/evolution-prix/ram
+- **+ 17 %**
+  - « DDR5 32 Go (303) 729 € +3,4 % +17,6 % » https://www.comparateur-gamer.fr/evolution-prix/ram
+- **en trois mois.**
+  - « DDR5 32 Go (303) 729 € +3,4 % +17,6 % » https://www.comparateur-gamer.fr/evolution-prix/ram
+- **Kits de 32 Go.**
+  - « Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 620 664 463 % » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.09.25 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.12.26 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+- **Source : Comparateur Gamer, 24/12/2026.**
+  - « DDR5 32 Go (303) 729 € +3,4 % +17,6 % » https://www.comparateur-gamer.fr/evolution-prix/ram
+- **La RAM part d'abord dans les serveurs de l'IA.**
+  - « la mémoire part en priorité vers les centres de données de l'intelligence artificielle » https://www.jechange.fr/telecom/internet/news/kit-32-go-ram-119-euros-414-euros-penurie-ia-mises-a-niveau
+  - « robust demand from AI applications has led memory manufacturers to tentatively plan cuts to PC DRAM supply in 2027 » https://www.trendforce.com/presscenter/news/20261111-13303.html
+- **Sources : JeChange, TrendForce.**
+  - « Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 620 664 463 % » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.09.25 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.12.26 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+- **Vérifiez : Ctrl + Maj + Échap.**
+  - « CTRL + Maj + Échap , qui permet d’ouvrir directement le Gestionnaire » https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/
+  - « L’onglet « Performance » permet » https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/
+- **Sur Windows, puis onglet « Performance ».**
+  - « CTRL + Maj + Échap , qui permet d’ouvrir directement le Gestionnaire » https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/
+  - « L’onglet « Performance » permet » https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/
+- **Le prix de la RAM a été multiplié par plus de cinq : le même kit de 32 Go est passé de 118 € à 664 € en quinze mois, en Allemagne.**
+  - « Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 620 664 463 % » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.09.25 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+  - « 15.12.26 » https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/
+- **En France, comptez 729 € pour 32 Go.**
+  - « DDR5 32 Go (303) 729 € +3,4 % +17,6 % » https://www.comparateur-gamer.fr/evolution-prix/ram
+- **Une des raisons : la RAM part en priorité vers les serveurs de l'IA.**
+  - « la mémoire part en priorité vers les centres de données de l'intelligence artificielle » https://www.jechange.fr/telecom/internet/news/kit-32-go-ram-119-euros-414-euros-penurie-ia-mises-a-niveau
+  - « robust demand from AI applications has led memory manufacturers to tentatively plan cuts to PC DRAM supply in 2027 » https://www.trendforce.com/presscenter/news/20261111-13303.html

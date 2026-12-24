@@ -1,0 +1,532 @@
+[
+ {
+  "texte": "hex_actu",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "620 664 463 %",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.09.25",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.12.26",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 463 % en France. Une seule référence, en Allemagne ; la moyenne relevée est de + 474 %, donc le chiffre n'est pas choisi pour gonfler."
+  },
+  "compte": {
+   "118": "Colonne 15.09.25 du tableau, ligne Corsair Vengeance grau 32GB.",
+   "664": "Colonne 15.12.26 du tableau, même ligne.",
+   "463": "Colonne Differenz du tableau ; (664 - 118) / 118 = 4,627, soit 463 %.",
+   "5": "664 divisé par 118 = 5,6, donc plus de cinq.",
+   "15": "Du 15 septembre 2025 au 15 décembre 2026, quinze mois.",
+   "2025": "Colonne 15.09.25 du tableau.",
+   "2026": "Colonne 15.12.26 du tableau."
+  }
+ },
+ {
+  "texte": "Le prix de la RAM",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "620 664 463 %",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.09.25",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.12.26",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 463 % en France. Une seule référence, en Allemagne ; la moyenne relevée est de + 474 %, donc le chiffre n'est pas choisi pour gonfler."
+  },
+  "compte": {
+   "118": "Colonne 15.09.25 du tableau, ligne Corsair Vengeance grau 32GB.",
+   "664": "Colonne 15.12.26 du tableau, même ligne.",
+   "463": "Colonne Differenz du tableau ; (664 - 118) / 118 = 4,627, soit 463 %.",
+   "5": "664 divisé par 118 = 5,6, donc plus de cinq.",
+   "15": "Du 15 septembre 2025 au 15 décembre 2026, quinze mois.",
+   "2025": "Colonne 15.09.25 du tableau.",
+   "2026": "Colonne 15.12.26 du tableau."
+  }
+ },
+ {
+  "texte": "+ 463 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "620 664 463 %",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.09.25",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.12.26",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 463 % en France. Une seule référence, en Allemagne ; la moyenne relevée est de + 474 %, donc le chiffre n'est pas choisi pour gonfler."
+  },
+  "compte": {
+   "118": "Colonne 15.09.25 du tableau, ligne Corsair Vengeance grau 32GB.",
+   "664": "Colonne 15.12.26 du tableau, même ligne.",
+   "463": "Colonne Differenz du tableau ; (664 - 118) / 118 = 4,627, soit 463 %.",
+   "5": "664 divisé par 118 = 5,6, donc plus de cinq.",
+   "15": "Du 15 septembre 2025 au 15 décembre 2026, quinze mois.",
+   "2025": "Colonne 15.09.25 du tableau.",
+   "2026": "Colonne 15.12.26 du tableau."
+  }
+ },
+ {
+  "texte": "Même kit de 32 Go, septembre 2025 et décembre 2026, Allemagne.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "620 664 463 %",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.09.25",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.12.26",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 463 % en France. Une seule référence, en Allemagne ; la moyenne relevée est de + 474 %, donc le chiffre n'est pas choisi pour gonfler."
+  },
+  "compte": {
+   "118": "Colonne 15.09.25 du tableau, ligne Corsair Vengeance grau 32GB.",
+   "664": "Colonne 15.12.26 du tableau, même ligne.",
+   "463": "Colonne Differenz du tableau ; (664 - 118) / 118 = 4,627, soit 463 %.",
+   "5": "664 divisé par 118 = 5,6, donc plus de cinq.",
+   "15": "Du 15 septembre 2025 au 15 décembre 2026, quinze mois.",
+   "2025": "Colonne 15.09.25 du tableau.",
+   "2026": "Colonne 15.12.26 du tableau."
+  }
+ },
+ {
+  "texte": "Photo : Pexels",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "620 664 463 %",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.09.25",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.12.26",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 463 % en France. Une seule référence, en Allemagne ; la moyenne relevée est de + 474 %, donc le chiffre n'est pas choisi pour gonfler."
+  },
+  "compte": {
+   "118": "Colonne 15.09.25 du tableau, ligne Corsair Vengeance grau 32GB.",
+   "664": "Colonne 15.12.26 du tableau, même ligne.",
+   "463": "Colonne Differenz du tableau ; (664 - 118) / 118 = 4,627, soit 463 %.",
+   "5": "664 divisé par 118 = 5,6, donc plus de cinq.",
+   "15": "Du 15 septembre 2025 au 15 décembre 2026, quinze mois.",
+   "2025": "Colonne 15.09.25 du tableau.",
+   "2026": "Colonne 15.12.26 du tableau."
+  }
+ },
+ {
+  "texte": "En France, encore",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.comparateur-gamer.fr/evolution-prix/ram",
+    "citation": "DDR5 32 Go (303) 729 € +3,4 % +17,6 %",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les kits coûteraient ce prix. C'est un prix médian, d'où « comptez »."
+  }
+ },
+ {
+  "texte": "+ 17 %",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.comparateur-gamer.fr/evolution-prix/ram",
+    "citation": "DDR5 32 Go (303) 729 € +3,4 % +17,6 %",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 17 %. La note précise : kits DDR5 de 32 Go."
+  },
+  "compte": {
+   "3": "Colonne « 3 mois » du tableau.",
+   "24": "Dernier point de la courbe, 24/12.",
+   "12": "Dernier point de la courbe, 24/12.",
+   "2026": "Année du relevé en cours.",
+   "17": "17,6 % dans la source, arrondi vers le bas."
+  }
+ },
+ {
+  "texte": "en trois mois.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.comparateur-gamer.fr/evolution-prix/ram",
+    "citation": "DDR5 32 Go (303) 729 € +3,4 % +17,6 %",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 17 %. La note précise : kits DDR5 de 32 Go."
+  },
+  "compte": {
+   "3": "Colonne « 3 mois » du tableau.",
+   "24": "Dernier point de la courbe, 24/12.",
+   "12": "Dernier point de la courbe, 24/12.",
+   "2026": "Année du relevé en cours.",
+   "17": "17,6 % dans la source, arrondi vers le bas."
+  }
+ },
+ {
+  "texte": "Kits de 32 Go.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "620 664 463 %",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.09.25",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.12.26",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 463 % en France. Une seule référence, en Allemagne ; la moyenne relevée est de + 474 %, donc le chiffre n'est pas choisi pour gonfler."
+  },
+  "compte": {
+   "118": "Colonne 15.09.25 du tableau, ligne Corsair Vengeance grau 32GB.",
+   "664": "Colonne 15.12.26 du tableau, même ligne.",
+   "463": "Colonne Differenz du tableau ; (664 - 118) / 118 = 4,627, soit 463 %.",
+   "5": "664 divisé par 118 = 5,6, donc plus de cinq.",
+   "15": "Du 15 septembre 2025 au 15 décembre 2026, quinze mois.",
+   "2025": "Colonne 15.09.25 du tableau.",
+   "2026": "Colonne 15.12.26 du tableau."
+  }
+ },
+ {
+  "texte": "Source : Comparateur Gamer, 24/12/2026.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.comparateur-gamer.fr/evolution-prix/ram",
+    "citation": "DDR5 32 Go (303) 729 € +3,4 % +17,6 %",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 17 %. La note précise : kits DDR5 de 32 Go."
+  },
+  "compte": {
+   "3": "Colonne « 3 mois » du tableau.",
+   "24": "Dernier point de la courbe, 24/12.",
+   "12": "Dernier point de la courbe, 24/12.",
+   "2026": "Année du relevé en cours.",
+   "17": "17,6 % dans la source, arrondi vers le bas."
+  }
+ },
+ {
+  "texte": "Pourquoi ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "La RAM part d'abord dans les serveurs de l'IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.jechange.fr/telecom/internet/news/kit-32-go-ram-119-euros-414-euros-penurie-ia-mises-a-niveau",
+    "citation": "la mémoire part en priorité vers les centres de données de l'intelligence artificielle",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.trendforce.com/presscenter/news/20261111-13303.html",
+    "citation": "robust demand from AI applications has led memory manufacturers to tentatively plan cuts to PC DRAM supply in 2027",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'IA serait la seule cause. La légende dit « une des raisons »."
+  }
+ },
+ {
+  "texte": "Sources : JeChange, TrendForce.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "620 664 463 %",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.09.25",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.12.26",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 463 % en France. Une seule référence, en Allemagne ; la moyenne relevée est de + 474 %, donc le chiffre n'est pas choisi pour gonfler."
+  },
+  "compte": {
+   "118": "Colonne 15.09.25 du tableau, ligne Corsair Vengeance grau 32GB.",
+   "664": "Colonne 15.12.26 du tableau, même ligne.",
+   "463": "Colonne Differenz du tableau ; (664 - 118) / 118 = 4,627, soit 463 %.",
+   "5": "664 divisé par 118 = 5,6, donc plus de cinq.",
+   "15": "Du 15 septembre 2025 au 15 décembre 2026, quinze mois.",
+   "2025": "Colonne 15.09.25 du tableau.",
+   "2026": "Colonne 15.12.26 du tableau."
+  }
+ },
+ {
+  "texte": "Votre RAM est pleine ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Vérifiez : Ctrl + Maj + Échap.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/",
+    "citation": "CTRL + Maj + Échap , qui permet d’ouvrir directement le Gestionnaire",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/",
+    "citation": "L’onglet « Performance » permet",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le raccourci marcherait sur Mac. La note dit « Sur Windows »."
+  }
+ },
+ {
+  "texte": "Sur Windows, puis onglet « Performance ».",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/",
+    "citation": "CTRL + Maj + Échap , qui permet d’ouvrir directement le Gestionnaire",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/",
+    "citation": "L’onglet « Performance » permet",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le raccourci marcherait sur Mac. La note dit « Sur Windows »."
+  }
+ },
+ {
+  "texte": "Vous changez de PC maintenant ou vous attendez ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Envoyez ce post à quelqu'un qui veut en acheter un.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Le prix de la RAM a été multiplié par plus de cinq : le même kit de 32 Go est passé de 118 € à 664 € en quinze mois, en Allemagne.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "Corsair Vengeance grau UDIMM 32GB DDR5 Kit 118",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "620 664 463 %",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.09.25",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+    "citation": "15.12.26",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toute la RAM aurait pris 463 % en France. Une seule référence, en Allemagne ; la moyenne relevée est de + 474 %, donc le chiffre n'est pas choisi pour gonfler."
+  },
+  "compte": {
+   "118": "Colonne 15.09.25 du tableau, ligne Corsair Vengeance grau 32GB.",
+   "664": "Colonne 15.12.26 du tableau, même ligne.",
+   "463": "Colonne Differenz du tableau ; (664 - 118) / 118 = 4,627, soit 463 %.",
+   "5": "664 divisé par 118 = 5,6, donc plus de cinq.",
+   "15": "Du 15 septembre 2025 au 15 décembre 2026, quinze mois.",
+   "2025": "Colonne 15.09.25 du tableau.",
+   "2026": "Colonne 15.12.26 du tableau."
+  }
+ },
+ {
+  "texte": "En France, comptez 729 € pour 32 Go.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.comparateur-gamer.fr/evolution-prix/ram",
+    "citation": "DDR5 32 Go (303) 729 € +3,4 % +17,6 %",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les kits coûteraient ce prix. C'est un prix médian, d'où « comptez »."
+  }
+ },
+ {
+  "texte": "Une des raisons : la RAM part en priorité vers les serveurs de l'IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.jechange.fr/telecom/internet/news/kit-32-go-ram-119-euros-414-euros-penurie-ia-mises-a-niveau",
+    "citation": "la mémoire part en priorité vers les centres de données de l'intelligence artificielle",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.trendforce.com/presscenter/news/20261111-13303.html",
+    "citation": "robust demand from AI applications has led memory manufacturers to tentatively plan cuts to PC DRAM supply in 2027",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'IA serait la seule cause. La légende dit « une des raisons »."
+  }
+ },
+ {
+  "texte": "Vous changez de PC maintenant, ou vous attendez ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sources : ComputerBase, Comparateur Gamer, JeChange, TrendForce.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photos : Pexels.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]
