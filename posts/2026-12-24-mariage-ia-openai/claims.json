@@ -1,6 +1,6 @@
 [
  {
-  "texte": "Photo d'illustration : Pexels",
+  "texte": "Capture du jeu : OpenAI",
   "type": "source",
   "sources": [],
   "relecture": {}
@@ -257,28 +257,13 @@
   }
  },
  {
-  "texte": "Source : OpenAI. Photo d'illustration : Pexels",
+  "texte": "Source et capture du jeu : OpenAI",
   "type": "source",
   "sources": [],
   "relecture": {}
  },
  {
-  "texte": "71",
-  "type": "fait",
-  "sources": [
-   {
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-    "citation": "The game allowed multiple marriages, and we found wedding rings associated with at least 71 of the 136 possible pairs of agents.",
-    "nature": "primaire"
-   }
-  ],
-  "relecture": {
-   "verdict": "confirmé",
-   "pire_lecture": "71 agents. La suite dit paires."
-  }
- },
- {
-  "texte": "paires d'agents mariées",
+  "texte": "71 paires d'agents mariées",
   "type": "fait",
   "sources": [
    {
@@ -294,7 +279,7 @@
   ],
   "relecture": {
    "verdict": "confirmé",
-   "pire_lecture": "Mariages légaux. Il s'agit d'un jeu."
+   "pire_lecture": "Mariages légaux ou 71 agents. Il s'agit de paires dans un jeu."
   }
  },
  {
@@ -333,7 +318,7 @@
   }
  },
  {
-  "texte": "Source : OpenAI, d'après les alliances trouvées dans le jeu",
+  "texte": "Source : OpenAI, d'après les alliances du jeu. Capture : OpenAI",
   "type": "source",
   "sources": [],
   "relecture": {}
@@ -626,7 +611,7 @@
   "relecture": {}
  },
  {
-  "texte": "Source : OpenAI, « A sonnet for another machine ». Photos d'illustration : Pexels.",
+  "texte": "Source : OpenAI, « A sonnet for another machine ». Images : captures du jeu créé par les agents, publiées par OpenAI, recadrées.",
   "type": "source",
   "sources": [],
   "relecture": {}

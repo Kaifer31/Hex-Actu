@@ -10,4 +10,4 @@ OpenAI a publié le 23 décembre son rapport complet sur EIM-1, un modèle d'int
 Des IA qui font la fête au travail : drôle ou inquiétant ? Envoyez ce post à un collègue qui parle à ChatGPT toute la journée.
 
 Crédits : carrousel préparé avec Claude, un modèle d'Anthropic, concurrent d'OpenAI.
-Source : OpenAI, « A sonnet for another machine ». Photos d'illustration : Pexels.
+Source : OpenAI, « A sonnet for another machine ». Images : captures du jeu créé par les agents, publiées par OpenAI, recadrées.
