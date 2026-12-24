@@ -199,6 +199,7 @@ Ton d'actu professionnel, comme un média d'information, pas de familiarité.
 - Vérifier chaque superlatif contre la source (exemple d'erreur corrigée : DeepSeek V4.1 Flash n'est pas le meilleur modèle ouvert chinois, Kimi K3.1 Pro est au-dessus).
 
 ## Écriture (veille du 21 décembre 2026, voir style_watch.md)
+- **Le mot que les gens disent** (retour de l'utilisateur, 24/12/2026, « personne dit mémoire de pc ça fait bizarre ») : « la RAM », pas « la mémoire de PC ». Se demander comment un ami le dirait à voix haute.
 
 L'utilisateur n'aime pas encore notre style d'écriture (lessons.md, 21/12/2026). Règles tirées des posts qui surperforment,
 dans notre ton d'actu professionnel :
