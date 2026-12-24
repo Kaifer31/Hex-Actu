@@ -1,13 +1,13 @@
 {
- "ok": false,
- "verifie_le": "2026-12-24T11:08:15",
- "empreinte": "4ede0e1d6161626448d1f4a5fae0b072e9d9fed7d76fa24bc4d979833c5bf0b8",
+ "ok": true,
+ "verifie_le": "2026-12-24T11:10:44",
+ "empreinte": "12fb525094f66c89c1f8f5df920e3aba7a97dbd99b476484945510fd08b9cd0e",
  "sources": [
   {
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
+   "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "5d0f9e2c88b74201dffd2b4371c0d5a5de1391301b7c07d4739c4c6d6034846c"
   },
   {
    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
@@ -17,315 +17,28 @@
   },
   {
    "url": "https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "a35d094129ae67ea7f35b0e544b5c69e2578f652c0c7b74e8842876a4965e1fa"
   },
   {
    "url": "https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
-  },
-  {
-   "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
-  },
-  {
-   "url": "https://www.washingtontechnology.com/companies/2026/12/openai-proposes-new-federal-agency-ai-oversight/417808/",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
-  },
-  {
-   "url": "https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "7cc0253700c4a751e9599abe6bd2c5d6245ef5eb5bde98d251ef82a19323023f"
   },
   {
    "url": "https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "abfd6ac821f3b5ba4759d98c1e8d272909a84f5908f5af00a489ed914edec8a4"
   },
   {
-   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
+   "url": "https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "c3678bc3e129edacc5537ded913eb45c9c4a2ec5eb773545cb523e3da8fe7d17"
   }
  ],
- "problemes": [
-  {
-   "phrase": "Le patron de",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Le patron de",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "ChatGPT veut",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "ChatGPT veut",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "ChatGPT veut",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "limiter l'intelligence",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "limiter l'intelligence",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "limiter l'intelligence",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "des IA.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "des IA.",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "des IA.",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "2023 : il demande une agence",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/"
-  },
-  {
-   "phrase": "2023 : il demande une agence",
-   "probleme": "chiffre absent des citations : 2023"
-  },
-  {
-   "phrase": "Devant le Sénat américain, Sam Altman propose une agence qui donnerait des licences aux IA les plus puissantes.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/"
-  },
-  {
-   "phrase": "2025 : il change d'avis",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/"
-  },
-  {
-   "phrase": "2025 : il change d'avis",
-   "probleme": "chiffre absent des citations : 2025"
-  },
-  {
-   "phrase": "Sur la scène de TED, il lâche son idée : « Je ne crois pas que ce soit tout à fait la bonne proposition. »",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/"
-  },
-  {
-   "phrase": "Sam Altman, sur X",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Sam Altman, sur X",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "Sam Altman, sur X",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "« À terme, nous pensons que cette agence devra fixer des limites à l'intelligence de l'IA par rapport aux humains. »",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "« À terme, nous pensons que cette agence devra fixer des limites à l'intelligence de l'IA par rapport aux humains. »",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "Aujourd'hui, il va plus loin",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Aujourd'hui, il va plus loin",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "Le 23 décembre, il redemande une agence américaine.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Le 23 décembre, il redemande une agence américaine.",
-   "probleme": "chiffre absent des citations : 23"
-  },
-  {
-   "phrase": "Selon lui, ces limites pourront monter avec le temps.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Ce qu'il propose",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Ce qu'il propose",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "Ce qu'il propose",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "L'agence viserait une poignée d'entreprises, celles des IA les plus avancées.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "L'agence viserait une poignée d'entreprises, celles des IA les plus avancées.",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "OpenAI en fait partie.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "OpenAI en fait partie.",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "Pour dépasser une limite, il faudrait d'abord passer des contrôles de sécurité.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control"
-  },
-  {
-   "phrase": "Elle pourrait inspecter le développement des IA.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control"
-  },
-  {
-   "phrase": "Pour l'instant, c'est une proposition, présentée aux élus américains.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.washingtontechnology.com/companies/2026/12/openai-proposes-new-federal-agency-ai-oversight/417808/"
-  },
-  {
-   "phrase": "« Celui qui gagne l'IA gagne. »",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13"
-  },
-  {
-   "phrase": "« Celui qui gagne l'IA gagne. »",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos"
-  },
-  {
-   "phrase": "En septembre, plusieurs patrons de l'IA appellent à ralentir.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos"
-  },
-  {
-   "phrase": "En septembre, plusieurs patrons de l'IA appellent à ralentir.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13"
-  },
-  {
-   "phrase": "Donald Trump écarte l'idée avec cette phrase.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13"
-  },
-  {
-   "phrase": "Donald Trump écarte l'idée avec cette phrase.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos"
-  },
-  {
-   "phrase": "En Europe, un gendarme existe",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models"
-  },
-  {
-   "phrase": "En Europe, un gendarme existe",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models"
-  },
-  {
-   "phrase": "Depuis le 2 août, Bruxelles peut demander le retrait d'une IA avancée et infliger jusqu'à 3 % du chiffre d'affaires mondial d'amende.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models"
-  },
-  {
-   "phrase": "Depuis le 2 août, Bruxelles peut demander le retrait d'une IA avancée et infliger jusqu'à 3 % du chiffre d'affaires mondial d'amende.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models"
-  },
-  {
-   "phrase": "Depuis le 2 août, Bruxelles peut demander le retrait d'une IA avancée et infliger jusqu'à 3 % du chiffre d'affaires mondial d'amende.",
-   "probleme": "chiffre absent des citations : 2, 3"
-  },
-  {
-   "phrase": "Le patron de ChatGPT veut une agence qui limiterait l'intelligence des IA.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Le patron de ChatGPT veut une agence qui limiterait l'intelligence des IA.",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "Sam Altman, patron d'OpenAI, l'a écrit le 23 décembre 2026.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Sam Altman, patron d'OpenAI, l'a écrit le 23 décembre 2026.",
-   "probleme": "chiffre absent des citations : 2026, 23"
-  },
-  {
-   "phrase": "Sam Altman, patron d'OpenAI, l'a écrit le 23 décembre 2026.",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "En 2023, il proposait déjà une agence américaine pour l'intelligence artificielle.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/"
-  },
-  {
-   "phrase": "En 2023, il proposait déjà une agence américaine pour l'intelligence artificielle.",
-   "probleme": "chiffre absent des citations : 2023"
-  },
-  {
-   "phrase": "En 2023, il proposait déjà une agence américaine pour l'intelligence artificielle.",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "En 2025, il n'y croyait plus.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/"
-  },
-  {
-   "phrase": "En 2025, il n'y croyait plus.",
-   "probleme": "chiffre absent des citations : 2025"
-  },
-  {
-   "phrase": "Le voilà qui y revient, avec une idée plus forte : fixer, à terme, un plafond par rapport aux humains.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Le voilà qui y revient, avec une idée plus forte : fixer, à terme, un plafond par rapport aux humains.",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "Le voilà qui y revient, avec une idée plus forte : fixer, à terme, un plafond par rapport aux humains.",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "Seules les IA les plus puissantes seraient visées, celles d'OpenAI comprises.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "phrase": "Seules les IA les plus puissantes seraient visées, celles d'OpenAI comprises.",
-   "probleme": "ni source primaire ni deuxième source indépendante"
-  },
-  {
-   "phrase": "Ce n'est qu'une proposition.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://www.washingtontechnology.com/companies/2026/12/openai-proposes-new-federal-agency-ai-oversight/417808/"
-  },
-  {
-   "phrase": "Ce n'est qu'une proposition.",
-   "probleme": "relecture : écrire la pire lecture possible"
-  },
-  {
-   "phrase": "En Europe, la Commission peut déjà demander le retrait d'une IA avancée.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models"
-  },
-  {
-   "phrase": "En Europe, la Commission peut déjà demander le retrait d'une IA avancée.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models"
-  }
- ]
+ "problemes": []
 }

@@ -108,6 +108,7 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 - Priorité des visuels : visuels de l'histoire elle-même, vraies vidéos, captures de la source, vraies photos des personnes, et en dernier une image générée sans texte ni chiffre (et alors `"ai_generated": true` dans `meta.json`).
 - Une idée par slide, en phrases courtes. Jamais plus de trois slides de texte d'affilée. Au moins trois slides avec un vrai visuel.
 - La couverture dit qui a fait quoi et pourquoi c'est important, avec une phrase en couleur d'accent.
+- **Très peu de texte** (retour de l'utilisateur, 24/12/2026, « Les gens […] se prennent pas la peine de lire tout ça ») : environ 5 slides, une photo et un seul texte en gros par slide (une phrase courte, deux très courtes au plus). Ni paragraphe, ni liste. Lues à la suite, les slides racontent quand même toute l'histoire. Légende de 3 lignes. Cette règle passe avant le nombre de slides des formats et avant la mise en page « image en haut, phrase de 4 lignes ». Modèle : `posts/2026-12-24-altman-limite-ia/slides.html`.
 - **La couverture d'abord** (retour de l'utilisateur, 24/12/2026, « dégueulasse ») : rendre et montrer la couverture seule, attendre son avis, puis construire les autres slides. Préférer une vraie photo nette d'une personne à des captures peu lisibles.
 - La slide 2 doit accrocher seule : Instagram remontre les carrousels à partir de la première slide non vue.
 - Si cadeau : avant-dernière slide « Commente MOT et on t'envoie … (message automatique) ».
