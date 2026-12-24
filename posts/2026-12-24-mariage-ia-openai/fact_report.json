@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-24T09:23:23",
+ "empreinte": "524fd34a5c73973a25ac618ba5e546022ab2409f62b25c6d17c4cfb7b89ab2d5",
+ "sources": [
+  {
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "e25e5909742588a82b4658dbbded6e871b1b3ed212bac9b268e40de187eee7dd"
+  }
+ ],
+ "problemes": []
+}
