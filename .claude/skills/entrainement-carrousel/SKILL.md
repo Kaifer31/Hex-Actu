@@ -83,6 +83,7 @@ On construit pour un sujet accepté ou un essai, **jamais en modifiant un post q
 - Un terme technique est traduit ou expliqué à côté ?
 - Le sujet n'ouvre aucun débat ? (« subtil mais polémique »)
 - Une phrase est plus forte que la source ?
+- Texte de voix ou titre : lu à voix haute d'une traite, un ami le dirait-il comme ça ? Le plus fort est-il dans la première phrase, avec une personne dedans ? Chaque phrase appelle-t-elle la suivante ?
 - Une autre leçon de `lessons.md` est oubliée ?
 
 Ajouter une ligne ici à chaque nouveau refus qui pourrait se répéter.

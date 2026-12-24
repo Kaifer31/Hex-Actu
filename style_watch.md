@@ -4,6 +4,17 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement écriture du 24/12/2026 (tableau 7 : les mots)
+
+Tableau : https://claude.ai/artifact/1fnWPfTZd3TQM6f3PC6b95. Idées en attente du tri de l'utilisateur. Sous-titres de 8 Reels français lus mot à mot (@le_raphine, @unefille.ia, @sofianequiparle), puis quatre de nos textes réécrits en trois versions. Des indices, pas des preuves.
+
+- Première phrase : une situation vécue ou un proche, l'outil ensuite. Le plus fort et prouvé d'abord, avec sa condition dans la phrase suivante.
+- Des phrases qui s'enchaînent (donc, du coup, et là, parce que). « Le mot secret » : 5 mots par phrase, aucun mot de liaison ; réécrit : 11,4 mots, 5 liaisons.
+- Des mots qu'on dit : « virer », « a lâché », « un truc perso ». Après chaque geste, ce que ça change pour la personne.
+- Titre : une idée, un contraste (« Supprimé chez toi. Pas chez Meta. »).
+- Limite : des Reels plus faibles des mêmes comptes parlent aussi bien. Le sujet décide.
+- On ne reprend ni les textes, ni les images des autres comptes.
+
 ## Entraînement Reels du 23/12/2026, 22 h 45 à 23 h 30 (tableau 6 : les 5 premières secondes)
 
 Tableau : https://claude.ai/artifact/RN9Yncjb5JQbo3zCYtJmHF. Idées en attente du tri de l'utilisateur. 60 Reels de 3 comptes, regardés à 0, 1, 2 et 3 s, puis les couvertures de 93 Reels de @doktor_tech. Des indices, pas des preuves.
