@@ -1,0 +1,662 @@
+[
+ {
+  "texte": "Photo : Steve Jurvetson, CC BY 2.0",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Le patron de",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il voudrait brider ChatGPT demain. La slide 4 précise « à terme »."
+  }
+ },
+ {
+  "texte": "ChatGPT veut",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Idem."
+  }
+ },
+ {
+  "texte": "limiter l'intelligence",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Idem."
+  }
+ },
+ {
+  "texte": "des IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Idem."
+  }
+ },
+ {
+  "texte": "2023 : il demande une agence",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/",
+    "citation": "Altman proposed the formation of a U.S. or global agency that would license the most powerful AI systems",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il aurait été le seul à la demander."
+  }
+ },
+ {
+  "texte": "Devant le Sénat américain, Sam Altman propose une agence qui donnerait des licences aux IA les plus puissantes.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/",
+    "citation": "Altman proposed the formation of a U.S. or global agency that would license the most powerful AI systems",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'agence aurait existé. Le texte dit « propose »."
+  }
+ },
+ {
+  "texte": "Source : Associated Press, 16 mai 2023. Photo du Capitole : Pexels",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "2025 : il change d'avis",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/",
+    "citation": "I don't think this is quite the right policy proposal",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il aurait refusé toute règle. Il parle de cette proposition-là."
+  }
+ },
+ {
+  "texte": "Sur la scène de TED, il lâche son idée : « Je ne crois pas que ce soit tout à fait la bonne proposition. »",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/",
+    "citation": "I don't think this is quite the right policy proposal",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il serait contre tout contrôle. Le même soir, il défend des tests de sécurité externes."
+  },
+  "traduction": true
+ },
+ {
+  "texte": "Propos traduits, avril 2025. Photo : Steve Jurvetson, CC BY 2.0",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Sam Altman, sur X",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune."
+  }
+ },
+ {
+  "texte": "« À terme, nous pensons que cette agence devra fixer des limites à l'intelligence de l'IA par rapport aux humains. »",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "La limite serait pour demain. « À terme » le dit."
+  },
+  "traduction": true
+ },
+ {
+  "texte": "Aujourd'hui, il va plus loin",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il voudrait arrêter l'IA. Il parle de limites."
+  }
+ },
+ {
+  "texte": "Le 23 décembre, il redemande une agence américaine.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "a new federal agency",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "La première demande de 2026 date du 15 décembre, par OpenAI. Le 23 est la date de son message."
+  }
+ },
+ {
+  "texte": "Selon lui, ces limites pourront monter avec le temps.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "these limits can go up over time as human capability increases",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Les limites seraient fixes. Non, elles montent."
+  }
+ },
+ {
+  "texte": "Message traduit, 23 décembre 2026. Source : TechCrunch",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Ce qu'il propose",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune."
+  }
+ },
+ {
+  "texte": "L'agence viserait une poignée d'entreprises, celles des IA les plus avancées.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "only on systems reasonably capable of causing catastrophic harm",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "the handful of companies developing the most advanced AI systems",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Toutes les IA seraient visées. Le texte dit le contraire."
+  }
+ },
+ {
+  "texte": "OpenAI en fait partie.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "only on systems reasonably capable of causing catastrophic harm",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "the handful of companies developing the most advanced AI systems",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "OpenAI serait nommée dans le texte. C'est une déduction : elle développe des IA de pointe et propose ces règles pour elle-même."
+  }
+ },
+ {
+  "texte": "Pour dépasser une limite, il faudrait d'abord passer des contrôles de sécurité.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+    "citation": "safety checkpoints",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un contrôle suffirait à tout permettre."
+  }
+ },
+ {
+  "texte": "Elle pourrait inspecter le développement des IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+    "citation": "inspect",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Elle le ferait déjà. Conditionnel."
+  }
+ },
+ {
+  "texte": "Pour l'instant, c'est une proposition, présentée aux élus américains.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.washingtontechnology.com/companies/2026/12/openai-proposes-new-federal-agency-ai-oversight/417808/",
+    "citation": "lawmakers",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Un vote serait prévu. Le texte dit « proposition »."
+  }
+ },
+ {
+  "texte": "Sources : OpenAI, 15 décembre 2026 ; message de Sam Altman, 23 décembre",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "« Celui qui gagne l'IA gagne. »",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13",
+    "citation": "whoever wins AI",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos",
+    "citation": "whoever wins AI wins",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il parlerait de Sam Altman. Il parle de la course avec la Chine."
+  },
+  "traduction": true
+ },
+ {
+  "texte": "En septembre, plusieurs patrons de l'IA appellent à ralentir.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos",
+    "citation": "slowdown",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13",
+    "citation": "must slow the pace at which we improve the capabilities of AI models",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Tous les patrons. « Plusieurs » le nuance."
+  }
+ },
+ {
+  "texte": "Donald Trump écarte l'idée avec cette phrase.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13",
+    "citation": "whoever wins AI",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos",
+    "citation": "whoever wins AI wins",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il réagirait au message du 23 décembre. Les dates sont affichées : septembre."
+  }
+ },
+ {
+  "texte": "Propos traduits, 13 septembre 2026. Source : Al Jazeera. Photo : Pexels",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "En Europe, un gendarme existe",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models",
+    "citation": "issuing fines of up to 3% of global annual turnover",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models",
+    "citation": "withdraw or recall the model",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "L'Europe limiterait l'intelligence des IA. Le texte dit ce qu'elle peut faire : retrait et amende."
+  }
+ },
+ {
+  "texte": "Depuis le 2 août, Bruxelles peut demander le retrait d'une IA avancée et infliger jusqu'à 3 % du chiffre d'affaires mondial d'amende.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models",
+    "citation": "issuing fines of up to 3% of global annual turnover",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models",
+    "citation": "withdraw or recall the model",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Le retrait serait automatique. « Peut demander »."
+  }
+ },
+ {
+  "texte": "Source : Commission européenne. Photo : J. A. J. Gutmann, CC0",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Limiter l'intelligence des IA : prudent ou perdu d'avance ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Envoyez ce post à un collègue qui trouve que l'IA va trop vite.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Suivez @hex_actu.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "L'actu IA, sans le bruit.",
+  "type": "appel",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Le patron de ChatGPT veut une agence qui limiterait l'intelligence des IA.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il voudrait brider ChatGPT demain. La slide 4 précise « à terme »."
+  }
+ },
+ {
+  "texte": "Sam Altman, patron d'OpenAI, l'a écrit le 23 décembre 2026.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "December 23, 2026",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune."
+  }
+ },
+ {
+  "texte": "En 2023, il proposait déjà une agence américaine pour l'intelligence artificielle.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/",
+    "citation": "Altman proposed the formation of a U.S. or global agency that would license the most powerful AI systems",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune."
+  }
+ },
+ {
+  "texte": "En 2025, il n'y croyait plus.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/",
+    "citation": "I don't think this is quite the right policy proposal",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Il ne croirait plus aux règles. Il s'agit de cette agence."
+  }
+ },
+ {
+  "texte": "Le voilà qui y revient, avec une idée plus forte : fixer, à terme, un plafond par rapport aux humains.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "place limits on how smart AI can be relative to people",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune."
+  }
+ },
+ {
+  "texte": "Seules les IA les plus puissantes seraient visées, celles d'OpenAI comprises.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "citation": "only on systems reasonably capable of causing catastrophic harm",
+    "nature": "presse"
+   },
+   {
+    "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+    "citation": "the handful of companies developing the most advanced AI systems",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "OpenAI serait nommée. Déduction, voir slide 5."
+  },
+  "contre": {
+   "recherche": "Recherche d'un passage où Altman ou OpenAI vise aussi les petites entreprises ou les modèles ordinaires.",
+   "resultat": "Rien trouvé : « exclusively on the handful of companies developing the most advanced AI systems »."
+  }
+ },
+ {
+  "texte": "Ce n'est qu'une proposition.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://www.washingtontechnology.com/companies/2026/12/openai-proposes-new-federal-agency-ai-oversight/417808/",
+    "citation": "propose",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune."
+  }
+ },
+ {
+  "texte": "En Europe, la Commission peut déjà demander le retrait d'une IA avancée.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models",
+    "citation": "issuing fines of up to 3% of global annual turnover",
+    "nature": "primaire"
+   },
+   {
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models",
+    "citation": "withdraw or recall the model",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Une IA aurait déjà été retirée. Le texte dit « peut »."
+  }
+ },
+ {
+  "texte": "Sources : TechCrunch, OpenAI, Associated Press, TED, Al Jazeera, Commission européenne.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Photos : Steve Jurvetson (CC BY 2.0), Johann A. J. Gutmann (CC0), Pexels.",
+  "type": "source",
+  "sources": [],
+  "relecture": {}
+ }
+]
