@@ -83,6 +83,7 @@ On construit pour un sujet accepté ou un essai, **jamais en modifiant un post q
 - Un terme technique est traduit ou expliqué à côté ?
 - Le sujet n'ouvre aucun débat ? (« subtil mais polémique »)
 - Une phrase est plus forte que la source ?
+- Texte de voix ou titre : lu à voix haute d'une traite, un ami le dirait-il comme ça ? Le plus fort est-il dans la première phrase, avec une personne dedans ? Chaque phrase appelle-t-elle la suivante ?
 - Une autre leçon de `lessons.md` est oubliée ?
 
 Ajouter une ligne ici à chaque nouveau refus qui pourrait se répéter.
@@ -108,6 +109,13 @@ Choisir **un à trois outils** selon le sujet, jamais tous par réflexe, et vari
 | Pointillés autour de la preuve | Un geste, un mot ou un détail prouve l'info : pour souligner |
 | Deux moitiés face à face (le vrai et l'IA, toi et la machine) | Pour la polémique : deux positions ou deux images qui s'opposent |
 | Visage connu | Seulement si la personne est liée à l'info, en vraie photo. Pas de « terrifiant » si la source ne le dit pas |
+| Retournement au milieu (« Mais ça ne suffit pas ») | La source donne une vraie suite au premier conseil. Vers 6 ou 7 s |
+| Scène vécue (la table de Noël, le message à 3 h) | Le sujet touche un moment que tout le monde connaît : le montrer, pas l'expliquer |
+| Première réponse avant 10 s | Le Reel promet un geste, un prix ou un exemple. Rien de vide au milieu : ni « enregistre la vidéo », ni alerte de plus |
+| Repère toujours écrit (numéro, titre fixe) | Il y a plusieurs étapes ou exemples |
+| Carte de fin de 2 s (nom, promesse, « abonne-toi ») | L'histoire est finie. Sans parole, jamais à la place de la conclusion |
+| La télé jaune (personnage) | Une réaction aide à comprendre l'info. Elle change de tête selon le moment |
+| Partir de l'argent ou de l'appareil, puis amener l'IA | Au choix du sujet : ce que le spectateur paie ou tient en main |
 
 Chaque idée gardée dans un prochain tableau s'ajoute ici, chaque idée refusée va dans l'examen.
 

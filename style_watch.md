@@ -4,6 +4,87 @@ Accroches et formats relevés sur les gros comptes, à relire avant d'écrire un
 
 - Evolving AI (21/12/2026) : photo plein écran du protagoniste, titre majuscules en bas, logo de la marque en médaillon ; slides intérieures = phrase courte + capture de tweet ou photo ; formules du type « X DÉVOILE Y, UN MODÈLE QUI PEUT… », « LES APPELS À … SE MULTIPLIENT », « TU RÉALISES CE QUI S'EST PASSÉ EN IA CES 7 DERNIERS JOURS ? ».
 
+## Entraînement écriture du 24/12/2026 (tableau 7 : les mots)
+
+Tableau : https://claude.ai/artifact/1fnWPfTZd3TQM6f3PC6b95. Idées en attente du tri de l'utilisateur. Sous-titres de 8 Reels français lus mot à mot (@le_raphine, @unefille.ia, @sofianequiparle), puis quatre de nos textes réécrits en trois versions. Des indices, pas des preuves.
+
+- Première phrase : une situation vécue ou un proche, l'outil ensuite. Le plus fort et prouvé d'abord, avec sa condition dans la phrase suivante.
+- Des phrases qui s'enchaînent (donc, du coup, et là, parce que). « Le mot secret » : 5 mots par phrase, aucun mot de liaison ; réécrit : 11,4 mots, 5 liaisons.
+- Des mots qu'on dit : « virer », « a lâché », « un truc perso ». Après chaque geste, ce que ça change pour la personne.
+- Titre : une idée, un contraste (« Supprimé chez toi. Pas chez Meta. »).
+- Limite : des Reels plus faibles des mêmes comptes parlent aussi bien. Le sujet décide.
+- On ne reprend ni les textes, ni les images des autres comptes.
+
+## Entraînement Reels du 23/12/2026, 22 h 45 à 23 h 30 (tableau 6 : les 5 premières secondes)
+
+Tableau : https://claude.ai/artifact/RN9Yncjb5JQbo3zCYtJmHF. Idées en attente du tri de l'utilisateur. 60 Reels de 3 comptes, regardés à 0, 1, 2 et 3 s, puis les couvertures de 93 Reels de @doktor_tech. Des indices, pas des preuves.
+
+- La forme aide, le sujet décide. Titre fixe dès la première seconde chez @le_raphine : 12 Reels sur 24 au-dessus de 50 000 vues, contre 1 sur 12 sans titre. Ne se confirme pas chez @sofianequiparle.
+- Nommer la chose (« GPT-6.3 Astra : démos », 1,5 million) plutôt qu'une étiquette vague (« on y est »), chez @unefille.ia. Contre-exemple : « j'étais la seule à ne pas savoir ça ? », 1,9 million.
+- Montrer le geste sur l'appareil avant 5 s : code de batterie à 4 s (1,9 million, 27 envois pour 1 000 vues), touche Windows à 5 s (605 000).
+- L'ordinateur est le sujet le plus régulier : 6 sur 6 au-dessus de 50 000 vues chez @le_raphine, contre 0 sur 5 pour les autres astuces de téléphone (hors WhatsApp). Vu aussi chez @unefille.ia et @sofianequiparle.
+- « X vient de tuer Y » : 1 Reel sur 5 décolle.
+- Part de hasard : le même Reel reposté fait 317 000 puis 4 355 vues. Ne pas juger une idée sur un seul essai.
+- Chez nous : « Le mot secret » ne dit « IA » qu'à 6 s, alors qu'on le regarde 5 s en moyenne.
+- Le plus net de la séance, chez @doktor_tech (93 Reels, classés par Claude d'après les couvertures) : une nouvelle fonction ou « après la mise à jour », médiane 821 500 vues, 9 Reels sur 12 au-dessus de 500 000 ; le reste, médiane 243 000, 21 sur 81. Son meilleur, 4,4 millions : la mascotte Muse dans WhatsApp, avec une flèche rouge dessus. Contre-exemple : « nouvelle fonction WhatsApp, sans numéro », 58 700. La nouveauté doit être déjà sur le téléphone des gens : un outil IA à essayer fait 5 850 vues d'habitude chez @le_raphine.
+- L'ordinateur ne marche pas partout : ses 2 Reels « accélère ton PC » font 67 400 et 157 000, sous son habitude de 294 000. Une piste, pas une règle.
+- À notre taille, le prix de la mémoire et du stockage : les 4 Reels de @sofianequiparle (317 abonnés) passent tous 1 000 vues (4 476, 2 468, 1 965, 1 749), contre 14 sur 59 pour ses autres Reels, médiane 273.
+- Refaire un sujet qui marche : 35 des 93 Reels de @doktor_tech reprennent 8 thèmes. D'un essai à l'autre, un même thème varie de 2 à 20 fois (« ton téléphone t'écoute » : 86 100, 1,3 million, 1,7 million).
+- Grille à essayer : sujet à 0 s, risque ou promesse avant 2 s, geste avant 5 s.
+- On ne reprend ni les textes, ni les images des autres comptes.
+
+## Apprentissage du 23/12/2026, 18 h 33 à 19 h (tableau 5 : ce qui fait qu'on s'abonne après un Reel)
+
+Tableau : https://claude.ai/artifact/1dcB6bck8dvcDxq4vnhm2A. Les 6 idées sont gardées par l'utilisateur (23/12, 19 h 32). Des indices, pas des preuves.
+
+- Rendement : abonnés divisés par les vues cumulées des Reels visibles. 0xloucash 9,7 pour 1 000 vues, @doktor_tech 4,9, @ninon.ia_officiel 4,8, @sofianequiparle 3,1, @le_raphine 2,3 (717 Reels). C'est un plafond : une partie des abonnés vient d'ailleurs. À notre taille, 0 abonné est donc normal, les vues passent d'abord.
+- Des vues sans promesse ne rapportent presque rien : @intelligence.artificielle.fr a plus de 17 millions de vues sur 80 Reels visibles (99 en tout) et 6 329 abonnés, soit 0,4 pour 1 000 au mieux. Ses vidéos font la promotion d'une appli de drague.
+- Finir en se présentant (nom, promesse, « abonne-toi ») : 3 fins sur 3 chez @doktor_tech, 3 sur 4 chez @0xloucash, 1 sur 3 chez @ninon.ia_officiel. Fréquent, pas obligatoire.
+- Une bio qui promet un rythme. Contre-exemple : @sofianequiparle en a une et 317 abonnés, faute de vues.
+- Un personnage sans visage (le hibou à chapeau de @0xloucash) : meilleur rendement, un seul compte.
+- Une page qui se ressemble. Attention : c'est l'inverse du test des 5 styles en cours.
+- Ce qui fait passer 1 000 vues à un petit compte (@sofianequiparle, 317 abonnés, ses 72 Reels, classés par Claude d'après la légende) : argent, prix ou appareil, 8 sur 10 au-dessus de 1 000 vues, médiane 1 530 ; astuce ou mode d'emploi IA, 2 sur 27, médiane 197 ; publicité pour un outil de trading, 0 sur 5 ; le reste, 10 sur 30, médiane 330. Même style de couverture partout, donc le sujet compte plus que l'habillage. Un seul compte. Contre-exemple : @unefille.ia publie surtout des astuces et des outils, avec 281 000 abonnés.
+- Confirmé en partie chez @le_raphine (46 060 abonnés, 72 Reels récents, classés par Claude d'après la légende) : téléphone, PC ou WhatsApp, médiane 60 000 vues (19 Reels) ; outil ou nouveauté IA, médiane 6 860 (49 Reels). Trois cas à cheval et un Reel du jour laissés de côté. Donc partir de l'appareil ou de ce qu'on paie, puis amener l'IA.
+- On ne reprend ni le hibou, ni les textes, ni les images des autres comptes.
+
+## Entraînement Reels du 23/12/2026, soir (tableau 4 : ce qui fait envoyer un Reel à quelqu'un)
+
+Tableau : https://claude.ai/artifact/87axiNN8JwFAU1AL69ygv3. Idées en attente du tri de l'utilisateur. 27 Reels de 5 comptes, envois pour 1 000 vues, compteur de l'application. Des indices, pas des preuves.
+
+- Prévenir d'un risque sur une appli que tout le monde a : 15 et 27 (@doktor_tech, Muse), contre 5 à 13 pour ses autres Reels. Contre-exemple : 2,2 chez @le_raphine sur le même sujet.
+- Un seul réglage ou une démarche que toute la famille peut faire : 13 et 12 (@doktor_tech), 9 (@hugodecrypte).
+- La démo qui épate, le jour d'une grosse sortie : 30 (@unefille.ia), le meilleur taux relevé.
+- Pari, sans chiffre : nommer la personne à prévenir et donner la raison. « À quelqu'un qui en a vraiment besoin » reste vague : 2,8 (@le_raphine).
+- À éviter pour les envois : le joli à regarder (1,7 et 1,1), le tutoriel pour soi (1,6).
+- Demander un commentaire n'a pas d'effet clair sur les envois.
+- Question à se poser avant de choisir un sujet : à qui l'enverrait-on ?
+- Méthode : page `/reels/<code>/` dans le navigateur intégré. Les quatre nombres sont les likes, commentaires, republications et envois. Prendre une capture d'abord : tant que l'onglet n'a pas été affiché, la page reste vide.
+
+## Entraînement Reels du 23/12/2026, fin d'après-midi (tableau 3 : ce qui retient après l'ouverture)
+
+Tableau : https://claude.ai/artifact/EfpmFAHN8Gtrtm569EFASM. Tri de l'utilisateur (23/12, 18 h 05) : « on prend tout ». Une dizaine de Reels, sujets différents : des indices, pas des preuves.
+
+- Un retournement au milieu : vers 7 s, « Pas vraiment supprimé », @le_raphine, 254 000 vues, 11 fois son habitude.
+- La scène que tout le monde connaît : le numéro masqué, on décroche, personne. @demotivateur, 17 600 envois pour 4 100 likes.
+- Une première réponse avant 10 s : « Windows + R » à 8 s, @le_raphine, 819 000 vues. Contre-exemple : @doktor_tech donne le geste à 32 s et dépasse 2 millions, grâce à des scènes vécues.
+- Un repère toujours écrit (titre fixe, numéros) : @unefille.ia, 1,5 million de vues.
+- À éviter : demander d'enregistrer la vidéo avant d'avoir rien appris (1 490 vues au compteur public), empiler les alertes avec le geste à 20 s (5 890 au compteur public).
+- Correction : nos 6 à 7 s sont le temps moyen regardé, pas le moment où les gens partent. Le vrai moment se lit sur la courbe de rétention, dans l'application.
+
+## Entraînement Reels du 23/12/2026, midi (tableau 2 : passer les 1 000 vues avec un compte neuf)
+
+Tableau : https://claude.ai/artifact/8KWq8wrQPEyyXuHpe8sd84. Idées en attente du tri de l'utilisateur. Chiffres lus dans l'application, vers 12 h 30.
+
+- **Le repère à notre taille : @sofianequiparle**, 317 abonnés, une astuce IA par jour. Médiane de ses 15 derniers Reels : 189 vues. Deux dépassent 1 000, et les deux portent sur une nouveauté du moment : l'IA de Samsung bientôt payante (1 405), la sortie de Fable 5.2 (1 279). Ses astuces sans date restent presque toutes sous 300. Un seul compte : un indice, pas une règle prouvée.
+- Une vérification à faire sur-le-champ : « Ton PC a été piraté ? Vérifie ça », @le_raphine, 819 000 vues, 36 fois son habitude.
+- Un danger précis avec son signe à reconnaître : @demotivateur, 17 600 envois pour 4 100 likes, sans personne face caméra.
+- La preuve (texte officiel surligné, vrai plan) entre 2,5 et 5 s : @unefille.ia, @le_raphine.
+- Contre-exemple : le faux colis fait par IA, sujet utile mais connu depuis mars. Les comptes de moins de 1 000 abonnés y font 22 à 134 vues au compteur public.
+- Notre faiblesse : des sujets sans date et une ouverture en énigme, avec le conseil après le départ des gens (6 à 7 s).
+- Suite de 12 h 45, le sujet compte plus que l'ouverture : la mascotte Muse de WhatsApp (que tout le monde a vue et dont l'icône reste même après déconnexion) fait plus de 2 millions de vues chez un compte allemand de 235 000 abonnés et 254 000 chez @le_raphine. Aucun Reel trouvé sur la mise à jour iPhone. Limite : le seul compte de moins de 1 000 abonnés trouvé sur Muse fait 84 vues au compteur public.
+- Muse, à ne pas répéter : « il lit tous tes messages » (Meta dit le contraire). L'entraînement de l'IA sur les échanges en Europe est présenté différemment selon les sources : ne pas l'affirmer.
+- Méthode : dans le navigateur intégré, connecté à Instagram, la page `/reels/` donne les vues ; la vidéo se lit image par image avec un canvas. Le compteur des pages « embed » est 2 à 10 fois plus bas : ne pas mélanger les deux.
+
 ## Entraînement 2 du 22/12/2026, 15 h 23 (innover, 6 directions sur le sujet GPT-6.2 Cyber)
 
 Avis de l'utilisateur : « Les 5 premiers sont pas mal après à voir ce qui marche ». Test sur 10 carrousels (skill, étape 6 ; `templates/styles.css`). Planche : `examples/entrainement/2026-12-22-directions/planche.jpg`.
