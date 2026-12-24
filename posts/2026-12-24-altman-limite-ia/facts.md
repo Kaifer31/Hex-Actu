@@ -1,0 +1,41 @@
+# Faits et sources
+
+Toutes les pages ont été ouvertes par le verrou le 24/12/2026 (`fact_report.json`).
+
+- **Le patron de**
+  - « Establish limits on the capabilities of the most powerful AI systems » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+  - « Eventually, we believe this agency will have to place limits on how smart AI can be relative to people » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+- **ChatGPT veut**
+  - « Establish limits on the capabilities of the most powerful AI systems » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+  - « Eventually, we believe this agency will have to place limits on how smart AI can be relative to people » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+- **limiter l'intelligence**
+  - « Establish limits on the capabilities of the most powerful AI systems » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+  - « Eventually, we believe this agency will have to place limits on how smart AI can be relative to people » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+- **des IA.**
+  - « Establish limits on the capabilities of the most powerful AI systems » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+  - « Eventually, we believe this agency will have to place limits on how smart AI can be relative to people » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+- **En 2023, il demande une agence pour contrôler l'IA.**
+  - « calls for new federal agency to regulate AI » https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/
+  - « Altman proposed the formation of a U.S. or global agency that would license the most powerful AI systems » https://www.militarytimes.com/home/2023/05/16/chatgpts-chief-calls-for-new-federal-agency-to-regulate-ai/
+  - « You testified in the Senate, I think you said basically that we should form a new safety agency » https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/
+- **En 2025, il change d'avis.**
+  - « Live at TED2025 » https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/
+  - « I don’t think this is quite the right policy proposal » https://singjupost.com/transcript-of-openais-sam-altman-on-the-future-of-ai-safety-and-power-live-at-ted2025/
+- **Cette semaine, il la redemande.**
+  - « In a new post on X, OpenAI CEO Sam Altman has called for a dedicated federal agency » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+  - « We believe the United States would benefit from a new federal agency » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+- **Son but : limiter l'IA par rapport à l'humain.**
+  - « Establish limits on the capabilities of the most powerful AI systems » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+  - « Eventually, we believe this agency will have to place limits on how smart AI can be relative to people » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+- **Donald Trump, lui, refuse de ralentir.**
+  - « Trump dismisses calls for AI slowdown from leading tech CEOs » https://www.aljazeera.com/economy/2026/9/13/trump-dismisses-calls-for-ai-slowdown-from-leading-tech-ceos
+  - « whoever wins AI, wins » https://www.businesstoday.in/technology/story/whoever-wins-ai-wins-trump-rejects-tech-bosses-slowdown-call-warns-of-china-555317-2026-09-13
+- **Le patron de ChatGPT veut une agence qui limiterait l'intelligence des IA.**
+  - « Establish limits on the capabilities of the most powerful AI systems » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+  - « Eventually, we believe this agency will have to place limits on how smart AI can be relative to people » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+- **Sam Altman l'a écrit cette semaine.**
+  - « In a new post on X, OpenAI CEO Sam Altman has called for a dedicated federal agency » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+  - « We believe the United States would benefit from a new federal agency » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+- **Ces limites viendraient « à terme », et ce n'est qu'une proposition.**
+  - « Establish limits on the capabilities of the most powerful AI systems » https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+  - « Eventually, we believe this agency will have to place limits on how smart AI can be relative to people » https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/

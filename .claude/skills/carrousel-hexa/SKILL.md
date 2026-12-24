@@ -25,10 +25,11 @@ Lis `CLAUDE.md` et `lessons.md` avant de commencer. Chaque étape produit un fic
    **Fraîcheur avant tout** (règle de l'utilisateur, 21/12/2026) : chercher la date de publication de chaque info, pas celle du post qui la reprend.
    Viser moins de 24 h, 48 h au plus. Au-delà, seulement avec un rebondissement récent, et le dire. Date introuvable : écrire « à confirmer ».
    Avant d'écarter une piste faute de source, faire au moins deux recherches avec des mots différents.
-   **Sujet de fond, pas anecdote** (règle de l'utilisateur, 23/12/2026) : pour un Reel, écrire en une ligne ce que le spectateur apprend et ce que ça change concrètement. Rien à écrire : écarter le sujet, même s'il surprend.
+   **Sujet de fond, pas anecdote** (règle de l'utilisateur, 23/12/2026) : pour un Reel comme pour un carrousel (24/12/2026, « y a rien d'intéressant »), écrire en une ligne ce que le spectateur apprend et ce que ça change concrètement. Rien à écrire : écarter le sujet, même s'il surprend.
    - **Reel : le concept avant le montage.** Montrer d'abord pourquoi ce concept peut marcher (exemples récents du même type et leurs vues), puis monter un seul Reel. Un créneau libre n'est pas une raison de publier.
    - **Reel : la première image d'abord** (retour de l'utilisateur, 23/12/2026). Un visage net avec une vraie émotion, une seule ambiance de couleurs, une typo fine sans contour. Montrer deux premières images à choisir avant le rendu complet. Une mise en scène se signale par une seule petite ligne lisible, pas par une étiquette sur chaque écran.
    - **Reel : très peu de mots** (retour de l'utilisateur, 23/12/2026 : « trop de texte, trop fouillis »). Un seul élément à regarder par plan, deux lignes courtes au plus, mentions dans la légende. Vérifier chaque plan en image fixe avant le rendu. Alléger l'écran, jamais le récit : lus à la suite sans le son, les textes racontent toute l'histoire en phrases complètes (« ça n'a aucun sens », même jour).
+   - **Reel : l'ouverture se montre en vidéo** (24/12/2026, « horrible fait mieux ») : une ou deux propositions de 3 s, vraie vidéo plein cadre, mouvement dès la première image, geste et gain visibles. Pas d'images fixes avec du noir vide. La voix raconte une histoire comme à un ami, avec une seule comparaison de prix, jamais une liste de modèles. La couverture se fabrique à part, jamais une image prise dans la vidéo : un seul objet désirable, fond sombre, un chiffre énorme, quatre mots au plus, comparée en vignette 3:4 à nos autres couvertures.
 3. Noter chaque sujet (grille de l'étape 3). Garder 6 à 10 sujets à 19 ou plus avec une taille d'au moins 3, et au plus un sujet sous le seuil, signalé comme tel.
 4. Écrire `proposals/AAAA-MM-JJ-HHhMM.md` avec, du plus frais au plus ancien, pour chaque sujet : numéro, titre, **date de publication**, pilier, angle en une phrase, format, nombre de slides, score détaillé, source principale (lien), cadeau DM possible.
 5. Ajouter chaque sujet au suivi : `python scripts/tracker.py add --slug … --status Proposé …`.
@@ -108,7 +109,8 @@ Site bloqué par le réseau : regrouper les sites à autoriser dans une seule de
 - Priorité des visuels : visuels de l'histoire elle-même, vraies vidéos, captures de la source, vraies photos des personnes, et en dernier une image générée sans texte ni chiffre (et alors `"ai_generated": true` dans `meta.json`).
 - Une idée par slide, en phrases courtes. Jamais plus de trois slides de texte d'affilée. Au moins trois slides avec un vrai visuel.
 - La couverture dit qui a fait quoi et pourquoi c'est important, avec une phrase en couleur d'accent.
-- **La couverture d'abord** (retour de l'utilisateur, 24/12/2026, « dégueulasse ») : rendre et montrer la couverture seule, attendre son avis, puis construire les autres slides. Préférer une vraie photo nette d'une personne à des captures peu lisibles.
+- **Très peu de texte** (retour de l'utilisateur, 24/12/2026, « Les gens […] se prennent pas la peine de lire tout ça ») : environ 5 slides, une photo et un seul texte en gros par slide (une phrase courte, deux très courtes au plus). Ni paragraphe, ni liste. Lues à la suite, les slides racontent quand même toute l'histoire. Légende de 3 lignes. Cette règle passe avant le nombre de slides des formats et avant la mise en page « image en haut, phrase de 4 lignes ». Modèle : `posts/2026-12-24-altman-limite-ia/slides.html`.
+- **La couverture d'abord** (retour de l'utilisateur, 24/12/2026, « dégueulasse ») : rendre et montrer la couverture seule, attendre son avis, puis construire les autres slides. Préférer une vraie photo nette d'une personne à des captures peu lisibles. Une photo simple et sombre, sans logos ni inscriptions, UN gros élément, une ligne courte au plus, les précisions en petit en bas (« difficile à lire surchargée », même jour). Réduire l'image à 130 px de large : si elle ne se lit pas en une seconde, la refaire.
 - La slide 2 doit accrocher seule : Instagram remontre les carrousels à partir de la première slide non vue.
 - Si cadeau : avant-dernière slide « Commente MOT et on t'envoie … (message automatique) ».
 - Dernière slide : une question ouverte et neutre, l'appel de fin attribué au post (étape 9), puis « Suivez @hex_actu. » et la phrase signature (voir Identité).
@@ -198,6 +200,8 @@ Ton d'actu professionnel, comme un média d'information, pas de familiarité.
 - Vérifier chaque superlatif contre la source (exemple d'erreur corrigée : DeepSeek V4.1 Flash n'est pas le meilleur modèle ouvert chinois, Kimi K3.1 Pro est au-dessus).
 
 ## Écriture (veille du 21 décembre 2026, voir style_watch.md)
+- **Le mot que les gens disent** (retour de l'utilisateur, 24/12/2026, « personne dit mémoire de pc ça fait bizarre ») : « la RAM », pas « la mémoire de PC ». Se demander comment un ami le dirait à voix haute.
+- **Une hausse se dit en pourcentage** (24/12/2026, « un pourcentage serait plus parlant ») : « + 463 % », pas « + 546 € ». Les prix de départ et d'arrivée vont en légende.
 
 L'utilisateur n'aime pas encore notre style d'écriture (lessons.md, 21/12/2026). Règles tirées des posts qui surperforment,
 dans notre ton d'actu professionnel :

@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-24T12:58:15",
+ "empreinte": "fb693543efe0912cfaac2c8d5dac7f930e0c3c1d4cb54decc04b72c7fbee761f",
+ "sources": [
+  {
+   "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "9777bb71dbef142a77db91f44637073a619e84a104a2760b6630c2da13db7c60"
+  },
+  {
+   "url": "https://www.comparateur-gamer.fr/evolution-prix/ram",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "359af23811166282eef30740fce66c431b454c458a233aa3bcdcc0849cffe059"
+  },
+  {
+   "url": "https://www.jechange.fr/telecom/internet/news/kit-32-go-ram-119-euros-414-euros-penurie-ia-mises-a-niveau",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "97c8ce6ce8661a5ed74eb4110f4ebcae6bed36cefa0a08c4b3a4243ce16034b9"
+  },
+  {
+   "url": "https://www.trendforce.com/presscenter/news/20261111-13303.html",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "9b1ac776060faf0c44f40ed1386d2fcf1d20bc7d88eb87408e5af8ed49e70535"
+  },
+  {
+   "url": "https://www.justgeek.fr/windows-gestionnaire-taches-astuces-135354/",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "df9a3f48c8f25b71ea8037ba9707eca9f777158f9225b4459cd4e8f865927dfd"
+  }
+ ],
+ "problemes": []
+}
