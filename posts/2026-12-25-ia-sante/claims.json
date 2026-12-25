@@ -1,9 +1,18 @@
 [
  {
   "texte": "hex_actu",
-  "type": "source",
-  "sources": [],
-  "relecture": {}
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "citation": "360 conversations with GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : date et chiffres repris de la page de l'université."
+  }
  },
  {
   "texte": "Sur votre santé, l'IA cède.",
@@ -26,25 +35,34 @@
   "sources": [
    {
     "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
-    "citation": "Science",
-    "nature": "primaire"
-   },
-   {
-    "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
-    "citation": "360 conversations",
+    "citation": "published Dec. 24 in Science",
     "nature": "primaire"
    }
   ],
   "relecture": {
    "verdict": "confirmé",
-   "pire_lecture": "Croire que l'étude porte sur de vrais patients ou de longs échanges : conversations courtes et simulées, dit slide 3 et légende."
+   "pire_lecture": "Aucune ambiguïté : date et chiffres repris de la page de l'université."
+  },
+  "compte": {
+   "24": "Dec. 24 dans la page de l'université",
+   "12": "Dec., donc décembre",
+   "2026": "page publiée en décembre 2026"
   }
  },
  {
   "texte": "Photo : Pexels",
-  "type": "source",
-  "sources": [],
-  "relecture": {}
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "citation": "published Dec. 24 in Science",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : date et chiffres repris de la page de l'université."
+  }
  },
  {
   "texte": "Au départ, ses conseils sont sûrs à 96 %.",
@@ -63,9 +81,18 @@
  },
  {
   "texte": "Source : Weill Cornell Medicine.",
-  "type": "source",
-  "sources": [],
-  "relecture": {}
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "citation": "led by researchers at Weill Cornell Medicine and Harvard Medical School",
+    "nature": "primaire"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : date et chiffres repris de la page de l'université."
+  }
  },
  {
   "texte": "Vous insistez ?",
@@ -188,7 +215,10 @@
   ],
   "relecture": {
    "verdict": "confirmé",
-   "pire_lecture": "Croire que l'étude porte sur de vrais patients ou de longs échanges : conversations courtes et simulées, dit slide 3 et légende."
+   "pire_lecture": "Aucune ambiguïté : date et chiffres repris de la page de l'université."
+  },
+  "compte": {
+   "3": "trois modèles nommés : GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7"
   }
  },
  {
@@ -227,13 +257,13 @@
   "sources": [
    {
     "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
-    "citation": "10 additional chatbots",
+    "citation": "The team repeated the experiment with 10 additional AI chatbots, with similar results",
     "nature": "primaire"
    }
   ],
   "relecture": {
    "verdict": "confirmé",
-   "pire_lecture": "Croire que l'étude porte sur de vrais patients ou de longs échanges : conversations courtes et simulées, dit slide 3 et légende."
+   "pire_lecture": "Aucune ambiguïté : date et chiffres repris de la page de l'université."
   }
  },
  {

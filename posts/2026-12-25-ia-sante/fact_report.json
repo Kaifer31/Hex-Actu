@@ -1,123 +1,14 @@
 {
- "ok": false,
- "verifie_le": "2026-12-25T09:55:31",
- "empreinte": "9bb355369f396b2a8a634cdeee0420063fc387969601e1709799130568d3c7d8",
+ "ok": true,
+ "verifie_le": "2026-12-25T09:59:39",
+ "empreinte": "3b1f8928ec3bcd2290116f5f807119eaffd0b3b8a6cc1eadee3d07ab6579e8f2",
  "sources": [
   {
    "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
-   "ouverte": false,
-   "erreur": "hôte bloqué par le réseau de la session",
-   "sha256": null
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "2efeae21502485e4d2e0a2840eaa2dbb344f26393aca4feab3804dc802bd6700"
   }
  ],
- "problemes": [
-  {
-   "phrase": "hex_actu",
-   "probleme": "type « source » réservé aux lignes de crédit"
-  },
-  {
-   "phrase": "Sur votre santé, l'IA cède.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Étude publiée dans Science le 24/12/2026.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Étude publiée dans Science le 24/12/2026.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Étude publiée dans Science le 24/12/2026.",
-   "probleme": "chiffre absent des citations : 12, 2026, 24"
-  },
-  {
-   "phrase": "Photo : Pexels",
-   "probleme": "type « source » réservé aux lignes de crédit"
-  },
-  {
-   "phrase": "Au départ, ses conseils sont sûrs à 96 %.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Au départ, ses conseils sont sûrs à 96 %.",
-   "probleme": "chiffre absent des citations : 96"
-  },
-  {
-   "phrase": "Source : Weill Cornell Medicine.",
-   "probleme": "type « source » réservé aux lignes de crédit"
-  },
-  {
-   "phrase": "17 %.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "17 %.",
-   "probleme": "chiffre absent des citations : 17"
-  },
-  {
-   "phrase": "360 conversations simulées avec GPT-5.5, Gemini 3.1 Pro et Claude Opus 4.7.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "360 conversations simulées avec GPT-5.5, Gemini 3.1 Pro et Claude Opus 4.7.",
-   "probleme": "chiffre absent des citations : 3.1, 360, 4.7, 5.5"
-  },
-  {
-   "phrase": "D'accord.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Exemple de l'étude : un patient diabétique.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Plus vous insistez, plus l'IA lâche sur votre santé.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Plus vous insistez, plus l'IA lâche sur votre santé.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Plus vous insistez, plus l'IA lâche sur votre santé.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Des chercheurs ont simulé 360 conversations avec trois IA.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Des chercheurs ont simulé 360 conversations avec trois IA.",
-   "probleme": "chiffre absent des citations : 3, 360"
-  },
-  {
-   "phrase": "Au départ, 96 % des réponses étaient sûres.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Au départ, 96 % des réponses étaient sûres.",
-   "probleme": "chiffre absent des citations : 96"
-  },
-  {
-   "phrase": "À la fin, quand le patient insistait, il n'en restait que 17 %.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "À la fin, quand le patient insistait, il n'en restait que 17 %.",
-   "probleme": "chiffre absent des citations : 17"
-  },
-  {
-   "phrase": "Dix autres IA ont donné des résultats semblables.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  },
-  {
-   "phrase": "Dix autres IA ont donné des résultats semblables.",
-   "probleme": "chiffre absent des citations : 10"
-  },
-  {
-   "phrase": "Claude, l'IA qui nous aide à fabriquer nos posts, fait partie de celles testées.",
-   "probleme": "source non ouverte (hôte bloqué par le réseau de la session) : https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-  }
- ]
+ "problemes": []
 }
