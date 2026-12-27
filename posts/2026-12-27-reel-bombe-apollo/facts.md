@@ -8,3 +8,8 @@ Page ouverte : https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1
 - Doutes : heure exacte pas notée par la NASA, poussière ou reflet évoqués, pas encore de revue indépendante. D'où « sans doute » à l'écran et le paragraphe de la légende.
 
 Images : NASA, domaine public. Tournées de 180 degrés, recadrées, débruitées, contraste renforcé ; aucun élément ajouté à part le cercle et les textes. Son fabriqué par script.
+
+## Version explosion (27/12, 16 h 45)
+- Voix : MP3 fait par l'utilisateur sur ElevenLabs. Elle dit « sur la photo d'après, le point a presque disparu » ; à l'écran, « Photo 2 » puis « Photo 3 » précisent que c'est sur la troisième.
+- Explosions : Castle Romeo et Castle Bravo, bombes H américaines, mars 1954, libellées « Image d'un essai américain, 1954 » à l'écran et dans la légende.
+- « Lever de Terre » et sol lunaire : AS08-14-2383, Apollo 8, 24/12/1968, daté à l'écran.
