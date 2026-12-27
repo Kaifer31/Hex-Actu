@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "verifie_le": "2026-12-27T16:10:45",
+ "empreinte": "3b1f8928ec3bcd2290116f5f807119eaffd0b3b8a6cc1eadee3d07ab6579e8f2",
+ "sources": [
+  {
+   "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "2efeae21502485e4d2e0a2840eaa2dbb344f26393aca4feab3804dc802bd6700"
+  }
+ ],
+ "problemes": []
+}

@@ -1,0 +1,50 @@
+{
+  "_note": "Identité validée par l'utilisateur le 21 décembre 2026.",
+  "handle": "@hex_actu",
+  "signatures": {
+    "principale": "L'actu IA, sans le bruit.",
+    "courte": "L'essentiel de l'IA.",
+    "regle": "Alterner les deux. Adapter la formule quand le contexte s'y prête, en gardant le même esprit (sobre, sans jeu de mots)."
+  },
+  "colors": {
+    "background": "#0B0D10",
+    "surface": "#15181D",
+    "text": "#F2F3F5",
+    "muted": "#9AA0A8",
+    "brand_blue": "#4F7CFF",
+    "proof_yellow": "#FFD23F",
+    "alert_red": "#FF4D3D"
+  },
+  "color_roles": {
+    "brand_blue": "Mot clé des titres et des phrases, sur chaque post.",
+    "proof_yellow": "Uniquement le surlignage des citations dans les captures de sources.",
+    "alert_red": "Uniquement un badge URGENT sur une info urgente. Sur ces slides, aucun mot en bleu : jamais de bleu et de rouge ensemble sur une slide, pour éviter l'effet drapeau."
+  },
+  "fonts": {
+    "titles": "Anton",
+    "text": "Inter",
+    "files": "templates/fonts/ (licence SIL OFL 1.1, chargées par brand.css et par render.py)"
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1350
+  },
+  "layout": {
+    "side_margin_px": 60,
+    "reserved_bottom_px": 150,
+    "accent_per_slide": 1
+  },
+  "logo": "templates/logo.png (copie de brand/photo-profil-hexa.png : HEXA dans un hexagone bleu, souligné en jaune)",
+  "cover": {
+    "elements": [
+      "photo nette ≥ 1080 × 1350",
+      "titre Anton ≤ 10 mots",
+      "logo + hex_actu en haut à gauche"
+    ],
+    "interdit": [
+      "sous-titre",
+      "ligne de marque",
+      "swipe"
+    ]
+  }
+}
