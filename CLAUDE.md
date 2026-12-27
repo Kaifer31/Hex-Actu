@@ -49,6 +49,7 @@ Statuts dans le suivi : Proposé, Accepté, Refusé, En construction, Pour valid
 
 - Chaque brique est un script qui se lance et se vérifie, pas un long prompt.
 - Lire `lessons.md` avant chaque carrousel.
+- Après chaque recherche ou relevé de chiffres (veille, entraînement, bilan) : ajouter les trouvailles à la base privée, en une seule fois à la fin. Mode d'emploi : mémoire du projet, note « Base des trouvailles ». Elle reste hors du dépôt, qui est public.
 - Écrire dans le suivi uniquement via `scripts/tracker.py`, jamais à la main. Ne jamais toucher la colonne `notes_utilisateur`.
 - Après chaque correction de l'utilisateur : ajouter une entrée dans `lessons.md` et mettre à jour l'étape de la skill qui aurait évité l'erreur.
 
