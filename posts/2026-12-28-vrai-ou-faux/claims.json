@@ -5,7 +5,17 @@
   "sources": [
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "not all of them work",
+    "citation": "GPT-6.3 Astra",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "People have shared many such tricks since OpenAI released the model on 11 December.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "social media clips claimed it could read silent lips",
     "nature": "presse"
    }
   ],
@@ -28,6 +38,11 @@
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
     "citation": "Someone altered it, a director at the company told InterGame, and the ball in the original landed on another number.",
     "nature": "presse"
+   },
+   {
+    "url": "https://www.intergameonline.com/land-based-gaming/news/gaming-supplies-deflates-roulette-video-hoax",
+    "citation": "he recognised it as a doctored version of a video his company had made",
+    "nature": "primaire"
    }
   ],
   "relecture": {
@@ -43,6 +58,11 @@
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
     "citation": "Someone altered it, a director at the company told InterGame, and the ball in the original landed on another number.",
     "nature": "presse"
+   },
+   {
+    "url": "https://www.intergameonline.com/land-based-gaming/news/gaming-supplies-deflates-roulette-video-hoax",
+    "citation": "he recognised it as a doctored version of a video his company had made",
+    "nature": "primaire"
    }
   ],
   "relecture": {
@@ -56,7 +76,17 @@
   "sources": [
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "not all of them work",
+    "citation": "GPT-6.3 Astra",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "People have shared many such tricks since OpenAI released the model on 11 December.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "social media clips claimed it could read silent lips",
     "nature": "presse"
    }
   ],
@@ -77,12 +107,22 @@
   "sources": [
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "Matt Beton filmed the grooves as the record turned. The AI model then wrote the software that turned those images into music",
+    "citation": "The AI model then wrote the software that turned those images into music",
     "nature": "presse"
    },
    {
+    "url": "https://mattbeton.com/blog/vinyl-reconstruction.html",
+    "citation": "using only the pixels from these images we can reconstruct a recognizable sound",
+    "nature": "primaire"
+   },
+   {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
-    "citation": "Hart filmed himself writing short sentences without showing the page, and Astra read them back word for word, several times.",
+    "citation": "Astra read them back word for word, several times.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "Astra reconstructed short handwritten sentences from pen movements alone.",
     "nature": "presse"
    }
   ],
@@ -97,8 +137,13 @@
   "sources": [
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "Matt Beton filmed the grooves as the record turned. The AI model then wrote the software that turned those images into music",
+    "citation": "The AI model then wrote the software that turned those images into music",
     "nature": "presse"
+   },
+   {
+    "url": "https://mattbeton.com/blog/vinyl-reconstruction.html",
+    "citation": "this was performed by GPT 6.3 Astra",
+    "nature": "primaire"
    }
   ],
   "relecture": {
@@ -118,7 +163,12 @@
   "sources": [
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
-    "citation": "Hart filmed himself writing short sentences without showing the page, and Astra read them back word for word, several times.",
+    "citation": "Astra read them back word for word, several times.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "Astra reconstructed short handwritten sentences from pen movements alone.",
     "nature": "presse"
    }
   ],
@@ -143,8 +193,18 @@
     "nature": "presse"
    },
    {
+    "url": "https://www.businesstoday.in/technology/news/story/from-reconstructing-shredded-jeffrey-epstein-documents-to-detecting-passwords-from-hand-movements-heres-what-openais-astra-6-3-can-do-574037-2026-12-18",
+    "citation": "correctly guessed a phone password in 4 out of 5 videos",
+    "nature": "presse"
+   },
+   {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
     "citation": "own PIN tests went nowhere.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "passcode videos produced guesses barely better than random",
     "nature": "presse"
    }
   ],
@@ -160,6 +220,11 @@
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
     "citation": "Astra found the right code within 10 guesses in four of five videos with the phone screen hidden.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.businesstoday.in/technology/news/story/from-reconstructing-shredded-jeffrey-epstein-documents-to-detecting-passwords-from-hand-movements-heres-what-openais-astra-6-3-can-do-574037-2026-12-18",
+    "citation": "correctly guessed a phone password in 4 out of 5 videos",
     "nature": "presse"
    }
   ],
@@ -180,6 +245,11 @@
     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
     "citation": "own PIN tests went nowhere.",
     "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "passcode videos produced guesses barely better than random",
+    "nature": "presse"
    }
   ],
   "relecture": {
@@ -195,14 +265,8 @@
  },
  {
   "texte": "Cherchez qui",
-  "type": "fait",
-  "sources": [
-   {
-    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "not all of them work",
-    "nature": "presse"
-   }
-  ],
+  "type": "appel",
+  "sources": [],
   "relecture": {
    "verdict": "confirmé",
    "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
@@ -210,14 +274,8 @@
  },
  {
   "texte": "l'a vérifiée.",
-  "type": "fait",
-  "sources": [
-   {
-    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "not all of them work",
-    "nature": "presse"
-   }
-  ],
+  "type": "appel",
+  "sources": [],
   "relecture": {
    "verdict": "confirmé",
    "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
@@ -225,14 +283,8 @@
  },
  {
   "texte": "Envoyez-le à celui qui partage tout sans vérifier.",
-  "type": "fait",
-  "sources": [
-   {
-    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "not all of them work",
-    "nature": "presse"
-   }
-  ],
+  "type": "appel",
+  "sources": [],
   "relecture": {
    "verdict": "confirmé",
    "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
@@ -244,7 +296,17 @@
   "sources": [
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "GPT-6.3 Astra",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
     "citation": "People have shared many such tricks since OpenAI released the model on 11 December.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "social media clips claimed it could read silent lips",
     "nature": "presse"
    }
   ],
@@ -259,13 +321,26 @@
   "sources": [
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "GPT-6.3 Astra",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
     "citation": "People have shared many such tricks since OpenAI released the model on 11 December.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "social media clips claimed it could read silent lips",
     "nature": "presse"
    }
   ],
   "relecture": {
    "verdict": "confirmé",
    "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  },
+  "compte": {
+   "4": "quatre vidéos triées dans les slides 1 à 4"
   }
  },
  {
@@ -276,6 +351,11 @@
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
     "citation": "Someone altered it, a director at the company told InterGame, and the ball in the original landed on another number.",
     "nature": "presse"
+   },
+   {
+    "url": "https://www.intergameonline.com/land-based-gaming/news/gaming-supplies-deflates-roulette-video-hoax",
+    "citation": "he recognised it as a doctored version of a video his company had made",
+    "nature": "primaire"
    }
   ],
   "relecture": {
@@ -289,12 +369,22 @@
   "sources": [
    {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "Matt Beton filmed the grooves as the record turned. The AI model then wrote the software that turned those images into music",
+    "citation": "The AI model then wrote the software that turned those images into music",
     "nature": "presse"
    },
    {
+    "url": "https://mattbeton.com/blog/vinyl-reconstruction.html",
+    "citation": "using only the pixels from these images we can reconstruct a recognizable sound",
+    "nature": "primaire"
+   },
+   {
     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
-    "citation": "Hart filmed himself writing short sentences without showing the page, and Astra read them back word for word, several times.",
+    "citation": "Astra read them back word for word, several times.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "Astra reconstructed short handwritten sentences from pen movements alone.",
     "nature": "presse"
    }
   ],
@@ -313,8 +403,8 @@
     "nature": "presse"
    },
    {
-    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
-    "citation": "Astra found the right code within 10 guesses in four of five videos with the phone screen hidden.",
+    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
+    "citation": "passcode videos produced guesses barely better than random",
     "nature": "presse"
    }
   ],
@@ -331,14 +421,8 @@
  },
  {
   "texte": "Envoyez ce post à celui qui partage tout sans vérifier.",
-  "type": "fait",
-  "sources": [
-   {
-    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-    "citation": "not all of them work",
-    "nature": "presse"
-   }
-  ],
+  "type": "appel",
+  "sources": [],
   "relecture": {
    "verdict": "confirmé",
    "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
