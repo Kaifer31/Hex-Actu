@@ -1,0 +1,347 @@
+[
+ {
+  "texte": "hex_actu",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "not all of them work",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "ChatGPT devine la roulette ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Faux.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "Someone altered it, a director at the company told InterGame, and the ball in the original landed on another number.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Croire que toute prédiction de roulette est jugée : on parle de la vidéo virale, dit la ligne du bas."
+  }
+ },
+ {
+  "texte": "La vidéo a été truquée, selon le propriétaire des images.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "Someone altered it, a director at the company told InterGame, and the ball in the original landed on another number.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "Photo : Pexels",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "not all of them work",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "Jouer un vinyle avec un iPhone ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Vrai.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "Matt Beton filmed the grooves as the record turned. The AI model then wrote the software that turned those images into music",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "Hart filmed himself writing short sentences without showing the page, and Astra read them back word for word, several times.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "GPT-6.3 Astra a écrit le programme.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "Matt Beton filmed the grooves as the record turned. The AI model then wrote the software that turned those images into music",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "Lire ce que vous écrivez, sans voir la feuille ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Des phrases courtes, testées par The Verge.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "Hart filmed himself writing short sentences without showing the page, and Astra read them back word for word, several times.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Croire que cela marche sur tout texte : phrases courtes, précisé."
+  }
+ },
+ {
+  "texte": "Trouver le code de votre téléphone ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Exagéré.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "Astra found the right code within 10 guesses in four of five videos with the phone screen hidden.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "own PIN tests went nowhere.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Croire que cela ne marche jamais : la ligne du bas donne aussi le résultat favorable de la start-up."
+  }
+ },
+ {
+  "texte": "4 vidéos sur 5 selon une start-up.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "Astra found the right code within 10 guesses in four of five videos with the phone screen hidden.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  },
+  "compte": {
+   "4": "four",
+   "5": "five"
+  }
+ },
+ {
+  "texte": "The Verge n'y est pas arrivé.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "own PIN tests went nowhere.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Croire à une impossibilité : il s’agit des essais d’un journaliste."
+  }
+ },
+ {
+  "texte": "Une vidéo vous épate ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Cherchez qui",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "not all of them work",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "l'a vérifiée.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "not all of them work",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "Envoyez-le à celui qui partage tout sans vérifier.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "not all of them work",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "La nouvelle IA de ChatGPT, GPT-6.3 Astra, remplit les réseaux de vidéos incroyables.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "People have shared many such tricks since OpenAI released the model on 11 December.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "On en a trié quatre.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "People have shared many such tricks since OpenAI released the model on 11 December.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "La roulette est truquée.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "Someone altered it, a director at the company told InterGame, and the ball in the original landed on another number.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "Le vinyle et l'écriture tiennent la route.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "Matt Beton filmed the grooves as the record turned. The AI model then wrote the software that turned those images into music",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "Hart filmed himself writing short sentences without showing the page, and Astra read them back word for word, several times.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Croire à une qualité parfaite : le son est seulement reconnaissable selon son auteur ; un essai simplifié a été décevant."
+  }
+ },
+ {
+  "texte": "Le code de téléphone, beaucoup moins.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "own PIN tests went nowhere.",
+    "nature": "presse"
+   },
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+    "citation": "Astra found the right code within 10 guesses in four of five videos with the phone screen hidden.",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ },
+ {
+  "texte": "Laquelle aviez-vous crue ?",
+  "type": "question",
+  "sources": [],
+  "relecture": {}
+ },
+ {
+  "texte": "Envoyez ce post à celui qui partage tout sans vérifier.",
+  "type": "fait",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+    "citation": "not all of them work",
+    "nature": "presse"
+   }
+  ],
+  "relecture": {
+   "verdict": "confirmé",
+   "pire_lecture": "Aucune ambiguïté : reprend la source ou relève du conseil."
+  }
+ }
+]

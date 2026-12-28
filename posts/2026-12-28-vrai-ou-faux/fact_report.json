@@ -1,0 +1,117 @@
+{
+ "ok": false,
+ "verifie_le": "2026-12-28T09:24:34",
+ "empreinte": "d21abdc7975b27062fe2e5f019bda10013fe33211e7d12005f0038d6c32b6e16",
+ "sources": [
+  {
+   "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "7596cefb18c418db55b1bdc059279d8e45352c4024321d37b8daab205e057cd3"
+  },
+  {
+   "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+   "ouverte": true,
+   "erreur": null,
+   "sha256": "dc33aee6a3d15f6c74f11eeb705215adf5ae4dae5477409c8d513f486904bedc"
+  }
+ ],
+ "problemes": [
+  {
+   "phrase": "hex_actu",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Faux.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "La vidéo a été truquée, selon le propriétaire des images.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Photo : Pexels",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Vrai.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "GPT-6.3 Astra a écrit le programme.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "GPT-6.3 Astra a écrit le programme.",
+   "probleme": "chiffre absent des citations : 6.3"
+  },
+  {
+   "phrase": "Des phrases courtes, testées par The Verge.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Exagéré.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "4 vidéos sur 5 selon une start-up.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "The Verge n'y est pas arrivé.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Cherchez qui",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "l'a vérifiée.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Envoyez-le à celui qui partage tout sans vérifier.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Envoyez-le à celui qui partage tout sans vérifier.",
+   "probleme": "mot absolu « sans » : chercher le contraire et remplir « contre »"
+  },
+  {
+   "phrase": "La nouvelle IA de ChatGPT, GPT-6.3 Astra, remplit les réseaux de vidéos incroyables.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "La nouvelle IA de ChatGPT, GPT-6.3 Astra, remplit les réseaux de vidéos incroyables.",
+   "probleme": "chiffre absent des citations : 6.3"
+  },
+  {
+   "phrase": "On en a trié quatre.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "On en a trié quatre.",
+   "probleme": "chiffre absent des citations : 4"
+  },
+  {
+   "phrase": "La roulette est truquée.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Le vinyle et l'écriture tiennent la route.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Le code de téléphone, beaucoup moins.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Envoyez ce post à celui qui partage tout sans vérifier.",
+   "probleme": "ni source primaire ni deuxième source indépendante"
+  },
+  {
+   "phrase": "Envoyez ce post à celui qui partage tout sans vérifier.",
+   "probleme": "mot absolu « sans » : chercher le contraire et remplir « contre »"
+  }
+ ]
+}
