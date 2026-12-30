@@ -1,6 +1,6 @@
 {
  "ok": true,
- "verifie_le": "2026-12-28T10:50:13",
+ "verifie_le": "2026-12-30T06:53:04",
  "empreinte": "390cd4e44147977720d1850bd84a4ab0bab4ddbbae30fa4d5876d0ef94a88c08",
  "sources": [
   {
@@ -13,13 +13,13 @@
    "url": "https://www.techjuice.pk/gpt-6-3-astra-viral-demos-tested/",
    "ouverte": true,
    "erreur": null,
-   "sha256": "4f637385d61818bdf7f667fef275180bffe3cb5177f16b4b6db7fe40a93327ac"
+   "sha256": "e9a227171f8ce178d0715b08c9c5fb4e63b1016ff89a52350044c2c09d215ac5"
   },
   {
    "url": "https://www.intergameonline.com/land-based-gaming/news/gaming-supplies-deflates-roulette-video-hoax",
    "ouverte": true,
    "erreur": null,
-   "sha256": "3a2d8087bc26dab124c36bd5c9896963b2f59e20b6cda8794e20aa0399221389"
+   "sha256": "725707bfed16363cea8fc33b43bcbb73ce7b7f9bb601dc42be3474667445398a"
   },
   {
    "url": "https://mattbeton.com/blog/vinyl-reconstruction.html",
